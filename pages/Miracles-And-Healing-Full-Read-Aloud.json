@@ -1,0 +1,580 @@
+{
+ "slug": "miracles-and-healing",
+ "title": "Miracles and Healing",
+ "duration": 2223.26,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 555.24
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1255.67
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1960.17
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "Miracles and Healing"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 2.87
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 61.32
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 133.28
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 196.5
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 271.84
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 347.04
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 413.45
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "p",
+   "start": 481.35
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 557.23,
+   "text": "Jesus' Healings Were Signs of God's Kingdom"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 561.55
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 564.22
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 569.49
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 613.11
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 650.08
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 674.52
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 698.97
+  },
+  {
+   "sel": "[data-r=\"s1p9\"]",
+   "tag": "p",
+   "start": 704.39
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "h3",
+   "start": 728.6,
+   "text": "The Apostles Healed in Jesus' Name"
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 732.35
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 734.67
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 739.06
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 774.73
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 818.15
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 854.04
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "p",
+   "start": 873.28
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "p",
+   "start": 877.47
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "h3",
+   "start": 900.65,
+   "text": "Even Paul Was Not Always Healed"
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 904.35
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 907.49
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 912.21
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 948.71
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 987.35
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 1026.89
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 1055.59
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "p",
+   "start": 1060.49
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "h3",
+   "start": 1080.74,
+   "text": "Fake Healers Have Been Exposed"
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 1084.01
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 1087.53
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 1100.98
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 1121.51
+  },
+  {
+   "sel": "[data-r=\"s1p39\"]",
+   "tag": "p",
+   "start": 1172.4
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "p",
+   "start": 1209.76
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "p",
+   "start": 1232.14
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 1236.81
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1257.41,
+   "text": "If God Made Nature, He Can Act Within It"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1261.51
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1264.5
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "p",
+   "start": 1269.2
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "p",
+   "start": 1301.52
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "p",
+   "start": 1334.53
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1368.38
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1399.28
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1403.93
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "h3",
+   "start": 1424.56,
+   "text": "God Heals in Many Ways"
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "p",
+   "start": 1427.8
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 1431.52
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1441.71
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 1475.68
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1506.2
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 1543.99
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "p",
+   "start": 1584.68
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 1589.48
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "h3",
+   "start": 1611.51,
+   "text": "Trust God's Goodness When Healing Doesn't Come"
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 1615.63
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 1619.2
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 1629.49
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 1653.49
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 1687.94
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "p",
+   "start": 1729.03
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 1760.0
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1764.32
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "h3",
+   "start": 1786.78,
+   "text": "A Real Work of God Points to Jesus, Not to a Person or Money"
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 1792.37
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 1795.39
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 1802.36
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 1837.1
+  },
+  {
+   "sel": "[data-r=\"s2p39\"]",
+   "tag": "p",
+   "start": 1878.99
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "p",
+   "start": 1905.59
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 1932.99
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 1938.56
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1963.01
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1981.92,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1984.39
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1990.49
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1996.46
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 2010.82
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 2016.67
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 2022.99
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 2036.2
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 2041.85
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 2047.22
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 2058.48
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 2063.93
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 2072.0
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 2083.93
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 2090.68
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 2096.72
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 2109.66
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 2115.66
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 2122.23
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 2138.64,
+   "text": "Read It in Context: 2 Corinthians 12:9 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 2144.51
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 2161.97
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 2174.43
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 2184.05
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 2196.76
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 2207.88
+  }
+ ]
+}
