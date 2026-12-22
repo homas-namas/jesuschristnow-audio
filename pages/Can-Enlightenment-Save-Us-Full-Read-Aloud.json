@@ -1,7 +1,7 @@
 {
  "slug": "can-enlightenment-save-us",
  "title": "Can enlightenment save us?",
- "duration": 2075.55,
+ "duration": 2070.09,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 555.74
+   "start": 553.13
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1099.06
+   "start": 1095.17
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1692.54
+   "start": 1687.09
   }
  ],
  "marks": [
@@ -54,567 +54,567 @@
   {
    "sel": "[data-r=\"s0p5\"]",
    "tag": "p",
-   "start": 270.34
+   "start": 269.0
   },
   {
    "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
-   "start": 336.98
+   "start": 335.63
   },
   {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 417.74
+   "start": 416.4
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "p",
-   "start": 480.17
+   "start": 478.82
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 557.74,
+   "start": 555.12,
    "text": "No, enlightenment cannot save us, because insight cannot pay for sin or undo death."
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 564.41
+   "start": 561.79
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 573.75
+   "start": 571.14
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 580.75
+   "start": 578.13
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 611.65
+   "start": 609.04
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 644.38
+   "start": 641.77
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 660.91
+   "start": 657.03
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 667.81
+   "start": 663.92
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "h3",
-   "start": 690.71,
+   "start": 686.82,
    "text": "The Buddha was a man who sought awakening and pointed his followers to his teaching, not to himself as a savior."
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 698.95
+   "start": 695.07
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 702.82
+   "start": 698.94
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 712.44
+   "start": 708.56
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 759.53
+   "start": 755.64
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 783.08
+   "start": 779.2
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 799.72
+   "start": 795.83
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 805.31
+   "start": 801.43
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 832.51,
+   "start": 828.62,
    "text": "In Buddhism, enlightenment is reached by walking the Eightfold Path until the fires of craving are blown out."
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 840.75
+   "start": 836.87
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 844.35
+   "start": 840.46
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 850.44
+   "start": 846.56
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 876.64
+   "start": 872.76
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 902.47
+   "start": 898.59
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 931.55
+   "start": 927.67
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 939.59
+   "start": 935.71
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "h3",
-   "start": 964.54,
+   "start": 960.66,
    "text": "Many Buddhists have looked for help beyond their own effort, which shows a deep need for a Savior."
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 971.46
+   "start": 967.58
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 975.08
+   "start": 971.2
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 979.83
+   "start": 975.94
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1006.29
+   "start": 1002.4
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1034.45
+   "start": 1030.56
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1065.32
+   "start": 1061.43
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1072.81
+   "start": 1068.92
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1100.8,
+   "start": 1096.92,
    "text": "No, knowing the truth cannot save us, because seeing a wrong clearly does not forgive it."
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1107.47
+   "start": 1103.59
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1110.74
+   "start": 1106.86
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1115.94
+   "start": 1112.05
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1122.38
+   "start": 1118.5
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1129.5
+   "start": 1125.62
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "li",
-   "start": 1138.05
+   "start": 1134.16
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1143.92
+   "start": 1140.03
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1166.97
+   "start": 1163.09
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1197.27
+   "start": 1193.39
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1224.37
+   "start": 1218.91
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "p",
-   "start": 1232.81
+   "start": 1227.35
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "h3",
-   "start": 1252.46,
+   "start": 1247.01,
    "text": "A rescue that depends on our own effort can never give us certainty that we are rescued."
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1259.36
+   "start": 1253.9
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1262.15
+   "start": 1256.7
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1268.75
+   "start": 1263.29
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 1275.39
+   "start": 1269.94
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "li",
-   "start": 1283.16
+   "start": 1277.71
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "li",
-   "start": 1290.81
+   "start": 1285.35
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1295.88
+   "start": 1290.42
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1315.23
+   "start": 1309.78
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1344.98
+   "start": 1339.53
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1366.08
+   "start": 1360.63
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1371.78
+   "start": 1366.32
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "h3",
-   "start": 1395.48,
+   "start": 1390.02,
    "text": "Only someone who has gone through death and come back can lead us through it."
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1400.9
+   "start": 1395.44
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1404.14
+   "start": 1398.69
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 1410.64
+   "start": 1405.18
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "li",
-   "start": 1418.06
+   "start": 1412.6
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "li",
-   "start": 1426.1
+   "start": 1420.65
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "li",
-   "start": 1432.75
+   "start": 1427.29
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1438.77
+   "start": 1433.31
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1459.0
+   "start": 1453.54
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1495.6
+   "start": 1490.14
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1515.93
+   "start": 1510.47
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1522.32
+   "start": 1516.87
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "h3",
-   "start": 1550.22,
+   "start": 1544.77,
    "text": "If there is one Creator, then rescue must come from Him, not from inside us."
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1556.39
+   "start": 1550.94
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1559.19
+   "start": 1553.73
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "li",
-   "start": 1565.11
+   "start": 1559.65
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "li",
-   "start": 1571.28
+   "start": 1565.82
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "li",
-   "start": 1579.3
+   "start": 1573.84
   },
   {
    "sel": "[data-r=\"s2p49\"]",
    "tag": "li",
-   "start": 1584.94
+   "start": 1579.49
   },
   {
    "sel": "[data-r=\"s2p50\"]",
    "tag": "p",
-   "start": 1591.51
+   "start": 1586.06
   },
   {
    "sel": "[data-r=\"s2p51\"]",
    "tag": "p",
-   "start": 1611.22
+   "start": 1605.76
   },
   {
    "sel": "[data-r=\"s2p52\"]",
    "tag": "p",
-   "start": 1644.07
+   "start": 1638.61
   },
   {
    "sel": "[data-r=\"s2p53\"]",
    "tag": "p",
-   "start": 1660.33
+   "start": 1654.87
   },
   {
    "sel": "[data-r=\"s2p54\"]",
    "tag": "p",
-   "start": 1668.72
+   "start": 1663.26
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1695.39
+   "start": 1689.93
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1715.32,
+   "start": 1709.87,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1717.79
+   "start": 1712.34
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1724.29
+   "start": 1718.83
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1730.78
+   "start": 1725.33
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1756.51
+   "start": 1751.05
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1763.98
+   "start": 1758.52
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1770.92
+   "start": 1765.47
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1798.15
+   "start": 1792.69
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1804.37
+   "start": 1798.91
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1810.59
+   "start": 1805.13
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1836.28
+   "start": 1830.83
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1842.78
+   "start": 1837.32
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1850.35
+   "start": 1844.89
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1873.56
+   "start": 1868.1
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1879.45
+   "start": 1874.0
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1887.55
+   "start": 1882.09
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1913.72
+   "start": 1908.27
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1920.74
+   "start": 1915.29
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1927.71
+   "start": 1922.26
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1950.07,
+   "start": 1944.62,
    "text": "Read It in Context: Titus 3:5 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1955.24
+   "start": 1949.79
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1975.16
+   "start": 1969.7
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1991.62
+   "start": 1986.16
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2010.37
+   "start": 2004.92
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2036.58
+   "start": 2031.13
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2057.99
+   "start": 2052.54
   }
  ]
 }
