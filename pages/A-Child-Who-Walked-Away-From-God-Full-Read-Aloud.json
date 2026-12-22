@@ -1,0 +1,660 @@
+{
+ "slug": "a-child-who-walked-away-from-god",
+ "title": "A Child Who Walked Away From God",
+ "duration": 2046.61,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 320.03
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1069.65
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1786.37
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "A Child Who Walked Away From God"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.57
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 50.74
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 86.84
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 128.56
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 165.83
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 199.69
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 239.45
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "p",
+   "start": 278.54
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 322.03,
+   "text": "The Father Ran to Meet His Returning Son"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 325.97
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 328.59
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 335.39
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 358.32
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 397.38
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 423.98
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 454.79
+  },
+  {
+   "sel": "[data-r=\"s1p9\"]",
+   "tag": "p",
+   "start": 470.25
+  },
+  {
+   "sel": "[data-r=\"s1p10\"]",
+   "tag": "p",
+   "start": 487.26
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "p",
+   "start": 491.5
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "h3",
+   "start": 505.79,
+   "text": "A Young Man Who Quit Later Became Useful to Paul"
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 510.38
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 512.43
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 517.97
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 544.2
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "p",
+   "start": 580.9
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "p",
+   "start": 618.79
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "p",
+   "start": 631.41
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 652.29
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 665.55
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 672.44
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "h3",
+   "start": 689.77,
+   "text": "The Shepherd Goes After the One That Is Lost"
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 693.79
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 696.41
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 701.28
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "p",
+   "start": 727.61
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 755.85
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 794.97
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 819.45
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 836.48
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 858.04
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 863.13
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "h3",
+   "start": 880.34,
+   "text": "A Mother Prayed for Years for Her Wandering Son"
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "p",
+   "start": 884.56
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 887.53
+  },
+  {
+   "sel": "[data-r=\"s1p43\"]",
+   "tag": "p",
+   "start": 891.4
+  },
+  {
+   "sel": "[data-r=\"s1p44\"]",
+   "tag": "p",
+   "start": 914.91
+  },
+  {
+   "sel": "[data-r=\"s1p45\"]",
+   "tag": "p",
+   "start": 947.38
+  },
+  {
+   "sel": "[data-r=\"s1p46\"]",
+   "tag": "p",
+   "start": 966.93
+  },
+  {
+   "sel": "[data-r=\"s1p47\"]",
+   "tag": "p",
+   "start": 1014.2
+  },
+  {
+   "sel": "[data-r=\"s1p48\"]",
+   "tag": "p",
+   "start": 1031.39
+  },
+  {
+   "sel": "[data-r=\"s1p49\"]",
+   "tag": "p",
+   "start": 1050.65
+  },
+  {
+   "sel": "[data-r=\"s1p50\"]",
+   "tag": "p",
+   "start": 1054.89
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1071.4,
+   "text": "Proverbs Are Wise Patterns, Not Guarantees"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1075.59
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1079.44
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "p",
+   "start": 1083.81
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "p",
+   "start": 1104.17
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "p",
+   "start": 1133.29
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1160.52
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1183.72
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1204.1
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1224.58
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "p",
+   "start": 1229.7
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "h3",
+   "start": 1245.84,
+   "text": "Love Without Compromise Keeps the Door Open"
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1249.96
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 1253.05
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1257.77
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 1286.37
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "p",
+   "start": 1309.77
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 1337.7
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 1357.13
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1379.76
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 1407.47
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 1412.57
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "h3",
+   "start": 1429.9,
+   "text": "Prayer Keeps Working When Words Stop Working"
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 1433.92
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "p",
+   "start": 1436.67
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 1441.16
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1460.94
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 1488.51
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 1518.09
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 1555.78
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 1570.08
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 1580.69
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 1585.26
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "h3",
+   "start": 1602.52,
+   "text": "When a Child Turns Back, Welcome Matters More Than Being Right"
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 1607.72
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 1610.29
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "p",
+   "start": 1617.33
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "p",
+   "start": 1649.48
+  },
+  {
+   "sel": "[data-r=\"s2p45\"]",
+   "tag": "p",
+   "start": 1680.16
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "p",
+   "start": 1706.33
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "p",
+   "start": 1732.33
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "p",
+   "start": 1749.29
+  },
+  {
+   "sel": "[data-r=\"s2p49\"]",
+   "tag": "p",
+   "start": 1761.57
+  },
+  {
+   "sel": "[data-r=\"s2p50\"]",
+   "tag": "p",
+   "start": 1765.84
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1789.22
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1810.45,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1812.92
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1818.57
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1824.39
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1840.18
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 1846.27
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1851.34
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1866.85
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1872.7
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1878.69
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1888.63
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 1894.13
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1901.47
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1918.19
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1923.86
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 1929.48
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1940.69
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 1946.16
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 1950.18
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 1960.37,
+   "text": "Read It in Context: Luke 15:20 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 1965.54
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 1988.69
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 1998.26
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 2006.62
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 2019.21
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 2031.23
+  }
+ ]
+}

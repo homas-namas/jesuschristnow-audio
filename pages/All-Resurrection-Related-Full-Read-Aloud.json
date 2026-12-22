@@ -1,0 +1,887 @@
+{
+ "slug": "all-resurrection-related",
+ "title": "All Resurrection Related",
+ "duration": 2122.38,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 253.66
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1250.87
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1802.87
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "All Resurrection Related"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.19
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 7.54
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 46.69
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 81.97
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 111.08
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 147.01
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 189.24
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "p",
+   "start": 218.04
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 255.66,
+   "text": "Roman and Jewish Writers Confirm That Jesus Was Executed"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 260.96
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 263.98
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 276.92
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 304.6
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 331.23
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 348.04
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 352.98
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "h3",
+   "start": 368.17,
+   "text": "A Medical Study Concluded Jesus Was Dead Before the Spear"
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 373.54
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 379.26
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 395.08
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 415.12
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 446.45
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 460.66
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 465.78
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "h3",
+   "start": 483.76,
+   "text": "A Crucified Man Was Found in a Jerusalem Family Tomb"
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 489.03
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 494.25
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 507.72
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 529.41
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 551.36
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 570.62
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 575.34
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "h3",
+   "start": 593.21,
+   "text": "A Named Council Member Buried Jesus"
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 597.1
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 600.25
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 613.04
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 643.27
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 665.71
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 680.94
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 685.26
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "h3",
+   "start": 699.49,
+   "text": "Paul Checked the Witness List With Peter and James"
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 703.66
+  },
+  {
+   "sel": "[data-r=\"s1p43\"]",
+   "tag": "p",
+   "start": 708.11
+  },
+  {
+   "sel": "[data-r=\"s1p44\"]",
+   "tag": "p",
+   "start": 721.15
+  },
+  {
+   "sel": "[data-r=\"s1p45\"]",
+   "tag": "p",
+   "start": 749.41
+  },
+  {
+   "sel": "[data-r=\"s1p46\"]",
+   "tag": "p",
+   "start": 777.11
+  },
+  {
+   "sel": "[data-r=\"s1p47\"]",
+   "tag": "p",
+   "start": 794.4
+  },
+  {
+   "sel": "[data-r=\"s1p48\"]",
+   "tag": "p",
+   "start": 798.52
+  },
+  {
+   "sel": "[data-r=\"s1p51\"]",
+   "tag": "h3",
+   "start": 813.45,
+   "text": "The Brother Who Doubted Jesus Died Leading His Church"
+  },
+  {
+   "sel": "[data-r=\"s1p52\"]",
+   "tag": "p",
+   "start": 818.0
+  },
+  {
+   "sel": "[data-r=\"s1p53\"]",
+   "tag": "p",
+   "start": 821.79
+  },
+  {
+   "sel": "[data-r=\"s1p54\"]",
+   "tag": "p",
+   "start": 834.01
+  },
+  {
+   "sel": "[data-r=\"s1p55\"]",
+   "tag": "p",
+   "start": 855.57
+  },
+  {
+   "sel": "[data-r=\"s1p56\"]",
+   "tag": "p",
+   "start": 887.23
+  },
+  {
+   "sel": "[data-r=\"s1p57\"]",
+   "tag": "p",
+   "start": 903.71
+  },
+  {
+   "sel": "[data-r=\"s1p58\"]",
+   "tag": "p",
+   "start": 909.18
+  },
+  {
+   "sel": "[data-r=\"s1p61\"]",
+   "tag": "h3",
+   "start": 924.57,
+   "text": "The Church's Fiercest Enemy Became Its Greatest Missionary"
+  },
+  {
+   "sel": "[data-r=\"s1p62\"]",
+   "tag": "p",
+   "start": 929.76
+  },
+  {
+   "sel": "[data-r=\"s1p63\"]",
+   "tag": "p",
+   "start": 932.36
+  },
+  {
+   "sel": "[data-r=\"s1p64\"]",
+   "tag": "p",
+   "start": 943.05
+  },
+  {
+   "sel": "[data-r=\"s1p65\"]",
+   "tag": "p",
+   "start": 967.91
+  },
+  {
+   "sel": "[data-r=\"s1p66\"]",
+   "tag": "p",
+   "start": 993.85
+  },
+  {
+   "sel": "[data-r=\"s1p67\"]",
+   "tag": "p",
+   "start": 1007.91
+  },
+  {
+   "sel": "[data-r=\"s1p68\"]",
+   "tag": "p",
+   "start": 1012.73
+  },
+  {
+   "sel": "[data-r=\"s1p71\"]",
+   "tag": "h3",
+   "start": 1035.74,
+   "text": "An Early Letter From Rome Says Peter and Paul Died for Their Witness"
+  },
+  {
+   "sel": "[data-r=\"s1p72\"]",
+   "tag": "p",
+   "start": 1041.36
+  },
+  {
+   "sel": "[data-r=\"s1p73\"]",
+   "tag": "p",
+   "start": 1045.26
+  },
+  {
+   "sel": "[data-r=\"s1p74\"]",
+   "tag": "p",
+   "start": 1055.03
+  },
+  {
+   "sel": "[data-r=\"s1p75\"]",
+   "tag": "p",
+   "start": 1080.89
+  },
+  {
+   "sel": "[data-r=\"s1p76\"]",
+   "tag": "p",
+   "start": 1092.85
+  },
+  {
+   "sel": "[data-r=\"s1p77\"]",
+   "tag": "p",
+   "start": 1112.26
+  },
+  {
+   "sel": "[data-r=\"s1p78\"]",
+   "tag": "p",
+   "start": 1116.8
+  },
+  {
+   "sel": "[data-r=\"s1p81\"]",
+   "tag": "h3",
+   "start": 1134.03,
+   "text": "No One Expected One Man to Rise Before the End of the World"
+  },
+  {
+   "sel": "[data-r=\"s1p82\"]",
+   "tag": "p",
+   "start": 1139.28
+  },
+  {
+   "sel": "[data-r=\"s1p83\"]",
+   "tag": "p",
+   "start": 1143.12
+  },
+  {
+   "sel": "[data-r=\"s1p84\"]",
+   "tag": "p",
+   "start": 1155.42
+  },
+  {
+   "sel": "[data-r=\"s1p85\"]",
+   "tag": "p",
+   "start": 1176.58
+  },
+  {
+   "sel": "[data-r=\"s1p86\"]",
+   "tag": "p",
+   "start": 1200.34
+  },
+  {
+   "sel": "[data-r=\"s1p87\"]",
+   "tag": "p",
+   "start": 1226.39
+  },
+  {
+   "sel": "[data-r=\"s1p88\"]",
+   "tag": "p",
+   "start": 1231.39
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1252.62,
+   "text": "Jesus Did Not Just Faint on the Cross"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1256.34
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1259.31
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 1264.43
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 1274.05
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 1284.24
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1292.09
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1310.82
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1329.08
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1333.95
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "h3",
+   "start": 1349.81,
+   "text": "The Women Did Not Go to the Wrong Tomb"
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 1353.53
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1356.85
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "li",
+   "start": 1362.1
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "li",
+   "start": 1368.69
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "li",
+   "start": 1375.14
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "p",
+   "start": 1386.21
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 1402.62
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 1415.46
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1420.08
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "h3",
+   "start": 1434.24,
+   "text": "The Disciples Did Not Steal the Body"
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 1437.84
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 1440.71
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "li",
+   "start": 1453.28
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "li",
+   "start": 1465.5
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "li",
+   "start": 1472.12
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 1481.11
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1497.74
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 1512.13
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 1516.33
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "h3",
+   "start": 1532.99,
+   "text": "The Appearances Were Not Visions or Hallucinations"
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 1537.66
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 1540.78
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "li",
+   "start": 1545.3
+  },
+  {
+   "sel": "[data-r=\"s2p39\"]",
+   "tag": "li",
+   "start": 1552.37
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "li",
+   "start": 1561.56
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 1568.26
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 1586.27
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "p",
+   "start": 1601.18
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "p",
+   "start": 1606.03
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "h3",
+   "start": 1621.12,
+   "text": "The Resurrection Was Not a Legend That Grew Over Time"
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "p",
+   "start": 1625.91
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "p",
+   "start": 1628.98
+  },
+  {
+   "sel": "[data-r=\"s2p49\"]",
+   "tag": "li",
+   "start": 1635.25
+  },
+  {
+   "sel": "[data-r=\"s2p50\"]",
+   "tag": "li",
+   "start": 1641.27
+  },
+  {
+   "sel": "[data-r=\"s2p51\"]",
+   "tag": "li",
+   "start": 1649.39
+  },
+  {
+   "sel": "[data-r=\"s2p52\"]",
+   "tag": "p",
+   "start": 1656.89
+  },
+  {
+   "sel": "[data-r=\"s2p53\"]",
+   "tag": "p",
+   "start": 1676.27
+  },
+  {
+   "sel": "[data-r=\"s2p54\"]",
+   "tag": "p",
+   "start": 1689.96
+  },
+  {
+   "sel": "[data-r=\"s2p55\"]",
+   "tag": "p",
+   "start": 1694.55
+  },
+  {
+   "sel": "[data-r=\"s2p57\"]",
+   "tag": "h3",
+   "start": 1708.17,
+   "text": "The Resurrection Is the Best Explanation of All the Facts"
+  },
+  {
+   "sel": "[data-r=\"s2p58\"]",
+   "tag": "p",
+   "start": 1713.11
+  },
+  {
+   "sel": "[data-r=\"s2p59\"]",
+   "tag": "p",
+   "start": 1715.93
+  },
+  {
+   "sel": "[data-r=\"s2p60\"]",
+   "tag": "li",
+   "start": 1725.43
+  },
+  {
+   "sel": "[data-r=\"s2p61\"]",
+   "tag": "li",
+   "start": 1734.12
+  },
+  {
+   "sel": "[data-r=\"s2p62\"]",
+   "tag": "li",
+   "start": 1739.49
+  },
+  {
+   "sel": "[data-r=\"s2p63\"]",
+   "tag": "p",
+   "start": 1746.56
+  },
+  {
+   "sel": "[data-r=\"s2p64\"]",
+   "tag": "p",
+   "start": 1760.65
+  },
+  {
+   "sel": "[data-r=\"s2p65\"]",
+   "tag": "p",
+   "start": 1778.69
+  },
+  {
+   "sel": "[data-r=\"s2p66\"]",
+   "tag": "p",
+   "start": 1784.66
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1805.71
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1824.65,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1827.12
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1834.59
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1840.23
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1858.62
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 1865.61
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1871.98
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1893.17
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1900.04
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1906.18
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1923.37
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 1929.86
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1936.01
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1954.37
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1960.21
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 1965.93
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1986.39
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 1992.64
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 1999.08
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 2017.49,
+   "text": "Read It in Context: 1 Corinthians 15:6 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 2023.29
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 2042.43
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 2056.29
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 2070.24
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 2087.88
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 2106.99
+  }
+ ]
+}
