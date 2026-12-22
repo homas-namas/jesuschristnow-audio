@@ -1,0 +1,540 @@
+{
+ "slug": "infertility",
+ "title": "Infertility",
+ "duration": 2044.22,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 349.31
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1064.78
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1784.86
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "Infertility"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 2.47
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 49.35
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 97.76
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 135.18
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 173.9
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 215.48
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 258.4
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "p",
+   "start": 303.09
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 351.3,
+   "text": "Hannah Poured Out Her Soul Year After Year"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 354.67
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 357.52
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 361.54
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 404.23
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 459.36
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 508.16
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 512.58
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "h3",
+   "start": 544.75,
+   "text": "Elizabeth and Zechariah Were Blameless and Childless"
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 549.52
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 551.69
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 555.91
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 588.37
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 643.19
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 688.63
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 694.55
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "h3",
+   "start": 723.65,
+   "text": "God Promised a Name Better Than Sons and Daughters"
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 728.27
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 730.96
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 735.51
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 771.91
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 813.6
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 863.09
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 868.74
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "h3",
+   "start": 893.62,
+   "text": "Jesus Said His Family Is Everyone Who Does God's Will"
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 898.46
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 900.81
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 905.93
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 935.91
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 988.52
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 1036.31
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 1041.8
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1066.52,
+   "text": "Suffering Is Not Always Someone's Fault"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1070.29
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1072.61
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "p",
+   "start": 1077.96
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "p",
+   "start": 1108.34
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "p",
+   "start": 1175.46
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1222.96
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1227.51
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "h3",
+   "start": 1252.23,
+   "text": "Jesus Lived a Full Life Without Children of His Own"
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 1256.98
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "p",
+   "start": 1259.6
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 1266.19
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1300.98
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 1347.12
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1395.62
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 1400.04
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "h3",
+   "start": 1421.64,
+   "text": "Walk This Road With Your Doctor and Your Church"
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1425.79
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 1428.91
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 1432.93
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 1470.75
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 1510.36
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 1569.15
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 1574.44
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "h3",
+   "start": 1596.15,
+   "text": "God's Love Is Proven at the Cross, Not by What We Receive"
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 1601.42
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 1603.89
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 1610.13
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 1664.34
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 1704.78
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 1750.76
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 1756.26
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1787.71
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1807.52,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1809.99
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1815.63
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1821.3
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1839.09
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 1844.76
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1850.73
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1870.14
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1875.16
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1880.63
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1894.54
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 1900.38
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1906.23
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1921.49
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1926.96
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 1932.03
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1943.52
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 1949.61
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 1954.61
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 1967.57,
+   "text": "Read It in Context: 1 Samuel 1:10 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 1973.04
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 1989.05
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 1998.02
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 2005.38
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 2018.0
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 2028.84
+  }
+ ]
+}
