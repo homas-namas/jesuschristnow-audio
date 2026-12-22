@@ -1,0 +1,586 @@
+{
+ "slug": "how-many-mosques-are-there-in-the-usa",
+ "title": "How many mosques are there in the USA?",
+ "duration": 1550.46,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "State by State: 2,769 Mosques",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 369.1
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 508.56
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 932.64
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s4\"]",
+   "start": 1234.98
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "How many mosques are there in the USA?"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.82
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 79.44
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 176.7
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 281.55
+  },
+  {
+   "sel": "[data-r=\"s1p0\"]",
+   "tag": "p",
+   "start": 374.35
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "p",
+   "start": 417.18
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 421.12
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 424.39
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 427.81
+  },
+  {
+   "sel": "[data-r=\"s1p9\"]",
+   "tag": "h3",
+   "start": 430.63,
+   "text": "The 15 states with the most mosques: 2020 beside 2010"
+  },
+  {
+   "sel": "[data-r=\"s1p10\"]",
+   "tag": "li",
+   "start": 436.63
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "li",
+   "start": 439.7
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "h3",
+   "start": 442.49,
+   "text": "Every state: the survey's full table"
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 446.36
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 496.99
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 510.55,
+   "text": "Three Mosque Counts, Twenty Years Apart"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 514.45
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 518.69
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "p",
+   "start": 527.54
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "p",
+   "start": 552.67
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "p",
+   "start": 567.29
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 573.18
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 579.03
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "h3",
+   "start": 607.48,
+   "text": "New York, California and Texas Lead the Map"
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 611.5
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "p",
+   "start": 614.69
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 622.24
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 650.65
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 677.38
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 684.08
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 689.77
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "h3",
+   "start": 710.68,
+   "text": "Most American Mosques Meet in Buildings Made for Something Else"
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 715.95
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 721.67
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 726.31
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 756.37
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 775.08
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 784.6
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 794.34
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "h3",
+   "start": 822.92,
+   "text": "Behind the Buildings, About Four Million at Eid"
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 827.32
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 830.49
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 836.43
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 863.97
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 884.61
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 891.25
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 899.57
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 934.39,
+   "text": "Counting Buildings Is Not Counting Beliefs"
+  },
+  {
+   "sel": "[data-r=\"s3p2\"]",
+   "tag": "p",
+   "start": 938.33
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 941.05
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "li",
+   "start": 946.2
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "li",
+   "start": 952.29
+  },
+  {
+   "sel": "[data-r=\"s3p6\"]",
+   "tag": "li",
+   "start": 959.96
+  },
+  {
+   "sel": "[data-r=\"s3p7\"]",
+   "tag": "p",
+   "start": 966.23
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 979.85
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 995.36
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1004.43
+  },
+  {
+   "sel": "[data-r=\"s3p11\"]",
+   "tag": "p",
+   "start": 1009.12
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "h3",
+   "start": 1028.2,
+   "text": "Hold the Growth and the Scale Together"
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1031.92
+  },
+  {
+   "sel": "[data-r=\"s3p16\"]",
+   "tag": "p",
+   "start": 1034.94
+  },
+  {
+   "sel": "[data-r=\"s3p17\"]",
+   "tag": "li",
+   "start": 1038.26
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "li",
+   "start": 1043.18
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "li",
+   "start": 1048.65
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1054.92
+  },
+  {
+   "sel": "[data-r=\"s3p21\"]",
+   "tag": "p",
+   "start": 1071.68
+  },
+  {
+   "sel": "[data-r=\"s3p22\"]",
+   "tag": "p",
+   "start": 1082.54
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1089.09
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1097.73
+  },
+  {
+   "sel": "[data-r=\"s3p27\"]",
+   "tag": "h3",
+   "start": 1130.01,
+   "text": "A Map of Mosques Is a Map of Neighbors"
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1133.98
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 1136.7
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "li",
+   "start": 1140.32
+  },
+  {
+   "sel": "[data-r=\"s3p31\"]",
+   "tag": "li",
+   "start": 1145.94
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "li",
+   "start": 1151.46
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 1158.13
+  },
+  {
+   "sel": "[data-r=\"s3p34\"]",
+   "tag": "p",
+   "start": 1175.65
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 1192.86
+  },
+  {
+   "sel": "[data-r=\"s3p36\"]",
+   "tag": "p",
+   "start": 1200.85
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 1206.45
+  },
+  {
+   "sel": "[data-r=\"s4p0\"]",
+   "tag": "p",
+   "start": 1237.82
+  },
+  {
+   "sel": "[data-r=\"s4p1\"]",
+   "tag": "h3",
+   "start": 1257.28,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s4p3\"]",
+   "tag": "p",
+   "start": 1259.75
+  },
+  {
+   "sel": "[data-r=\"s4p4\"]",
+   "tag": "p",
+   "start": 1267.67
+  },
+  {
+   "sel": "[data-r=\"s4p5\"]",
+   "tag": "p",
+   "start": 1273.87
+  },
+  {
+   "sel": "[data-r=\"s4p8\"]",
+   "tag": "p",
+   "start": 1292.75
+  },
+  {
+   "sel": "[data-r=\"s4p9\"]",
+   "tag": "p",
+   "start": 1298.9
+  },
+  {
+   "sel": "[data-r=\"s4p10\"]",
+   "tag": "p",
+   "start": 1306.74
+  },
+  {
+   "sel": "[data-r=\"s4p13\"]",
+   "tag": "p",
+   "start": 1325.93
+  },
+  {
+   "sel": "[data-r=\"s4p14\"]",
+   "tag": "p",
+   "start": 1332.02
+  },
+  {
+   "sel": "[data-r=\"s4p15\"]",
+   "tag": "p",
+   "start": 1339.34
+  },
+  {
+   "sel": "[data-r=\"s4p18\"]",
+   "tag": "p",
+   "start": 1358.63
+  },
+  {
+   "sel": "[data-r=\"s4p19\"]",
+   "tag": "p",
+   "start": 1365.12
+  },
+  {
+   "sel": "[data-r=\"s4p20\"]",
+   "tag": "p",
+   "start": 1371.19
+  },
+  {
+   "sel": "[data-r=\"s4p23\"]",
+   "tag": "p",
+   "start": 1385.75
+  },
+  {
+   "sel": "[data-r=\"s4p24\"]",
+   "tag": "p",
+   "start": 1392.0
+  },
+  {
+   "sel": "[data-r=\"s4p25\"]",
+   "tag": "p",
+   "start": 1399.99
+  },
+  {
+   "sel": "[data-r=\"s4p28\"]",
+   "tag": "p",
+   "start": 1419.38
+  },
+  {
+   "sel": "[data-r=\"s4p29\"]",
+   "tag": "p",
+   "start": 1424.4
+  },
+  {
+   "sel": "[data-r=\"s4p30\"]",
+   "tag": "p",
+   "start": 1431.02
+  },
+  {
+   "sel": "[data-r=\"s4p32\"]",
+   "tag": "h3",
+   "start": 1449.65,
+   "text": "Read It in Context: Acts 1:8 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s4p33\"]",
+   "tag": "p",
+   "start": 1454.52
+  },
+  {
+   "sel": "[data-r=\"s4p35\"]",
+   "tag": "p",
+   "start": 1475.09
+  },
+  {
+   "sel": "[data-r=\"s4p37\"]",
+   "tag": "p",
+   "start": 1487.38
+  },
+  {
+   "sel": "[data-r=\"s4p39\"]",
+   "tag": "p",
+   "start": 1500.89
+  },
+  {
+   "sel": "[data-r=\"s4p41\"]",
+   "tag": "p",
+   "start": 1515.4
+  },
+  {
+   "sel": "[data-r=\"s4p42\"]",
+   "tag": "p",
+   "start": 1535.08
+  }
+ ]
+}
