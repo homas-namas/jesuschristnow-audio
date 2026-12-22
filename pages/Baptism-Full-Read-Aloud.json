@@ -1,7 +1,7 @@
 {
  "slug": "baptism",
  "title": "Baptism",
- "duration": 1968.54,
+ "duration": 1959.53,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 294.23
+   "start": 293.06
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 992.07
+   "start": 984.13
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1670.73
+   "start": 1662.79
   }
  ],
  "marks": [
@@ -49,562 +49,562 @@
   {
    "sel": "[data-r=\"s0p4\"]",
    "tag": "p",
-   "start": 124.79
+   "start": 123.62
   },
   {
    "sel": "[data-r=\"s0p5\"]",
    "tag": "p",
-   "start": 164.31
+   "start": 163.14
   },
   {
    "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
-   "start": 203.8
+   "start": 202.63
   },
   {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 240.4
+   "start": 239.23
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "p",
-   "start": 264.18
+   "start": 263.01
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 296.23,
+   "start": 295.06,
    "text": "Jesus Commanded His Followers to Be Baptized"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 300.52
+   "start": 299.35
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 303.09
+   "start": 301.92
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 309.98
+   "start": 308.81
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 351.33
+   "start": 350.16
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 370.38
+   "start": 369.21
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 421.43
+   "start": 417.75
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 441.22
+   "start": 437.53
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 446.66
+   "start": 442.98
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "h3",
-   "start": 467.14,
+   "start": 463.46,
    "text": "In Acts, New Believers Were Baptized Right Away"
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 471.64
+   "start": 467.95
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 474.61
+   "start": 470.92
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 480.5
+   "start": 476.82
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 511.7
+   "start": 506.42
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 543.92
+   "start": 538.64
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 594.68
+   "start": 586.74
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 623.95
+   "start": 616.01
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 629.05
+   "start": 621.1
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "h3",
-   "start": 651.05,
+   "start": 643.11,
    "text": "Baptism Pictures Dying and Rising With Christ"
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 655.45
+   "start": 647.5
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 657.92
+   "start": 649.97
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 666.61
+   "start": 658.66
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 697.94
+   "start": 690.0
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 720.27
+   "start": 712.33
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 744.72
+   "start": 736.77
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 772.12
+   "start": 764.18
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 792.78
+   "start": 784.83
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 797.4
+   "start": 789.45
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "h3",
-   "start": 826.05,
+   "start": 818.1,
    "text": "One of the Earliest Christian Writings Gives Baptism Instructions"
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 831.49
+   "start": 823.55
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 833.46
+   "start": 825.52
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 840.81
+   "start": 832.86
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 867.31
+   "start": 859.37
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 891.77
+   "start": 883.82
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 921.08
+   "start": 913.14
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 943.94
+   "start": 936.0
   },
   {
    "sel": "[data-r=\"s1p43\"]",
    "tag": "p",
-   "start": 966.35
+   "start": 958.4
   },
   {
    "sel": "[data-r=\"s1p44\"]",
    "tag": "p",
-   "start": 970.19
+   "start": 962.25
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 993.82,
+   "start": 985.87,
    "text": "Faith Saves, and Baptism Is How Faith Goes Public"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 998.51
+   "start": 990.57
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1002.68
+   "start": 994.74
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1007.45
+   "start": 999.51
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1050.42
+   "start": 1042.48
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1081.95
+   "start": 1074.0
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1119.75
+   "start": 1111.8
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1134.75
+   "start": 1126.81
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1141.77
+   "start": 1133.83
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1149.54
+   "start": 1141.6
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "h3",
-   "start": 1175.92,
+   "start": 1167.98,
    "text": "Christians Differ on Details, but Agree on the Main Thing"
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1181.04
+   "start": 1173.1
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1184.31
+   "start": 1176.37
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1188.56
+   "start": 1180.61
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1223.01
+   "start": 1215.07
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1248.54
+   "start": 1240.6
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1270.32
+   "start": 1262.38
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1307.62
+   "start": 1299.68
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1316.66
+   "start": 1308.72
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1320.36
+   "start": 1312.41
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "h3",
-   "start": 1337.79,
+   "start": 1329.84,
    "text": "A Sign Jesus Chose Is Worth Keeping"
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1341.66
+   "start": 1333.71
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1344.43
+   "start": 1336.48
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1351.05
+   "start": 1343.1
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1375.89
+   "start": 1367.95
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1409.22
+   "start": 1401.27
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1434.94
+   "start": 1427.0
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1456.05
+   "start": 1448.1
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1479.68
+   "start": 1471.73
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1485.17
+   "start": 1477.23
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "h3",
-   "start": 1505.88,
+   "start": 1497.94,
    "text": "If You Believe, Baptism Is Your Next Step"
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1509.85
+   "start": 1501.91
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1512.67
+   "start": 1504.73
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1520.99
+   "start": 1513.05
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1545.56
+   "start": 1537.62
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1576.28
+   "start": 1568.33
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1600.58
+   "start": 1592.63
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1627.12
+   "start": 1619.18
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1645.63
+   "start": 1637.69
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 1653.12
+   "start": 1645.18
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1673.58
+   "start": 1665.63
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1692.54,
+   "start": 1684.59,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1695.01
+   "start": 1687.06
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1700.85
+   "start": 1692.91
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1706.77
+   "start": 1698.83
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1722.36
+   "start": 1714.42
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1729.38
+   "start": 1721.44
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1736.93
+   "start": 1728.98
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1755.22
+   "start": 1747.27
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1761.46
+   "start": 1753.52
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1769.56
+   "start": 1761.61
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1790.66
+   "start": 1782.72
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1797.13
+   "start": 1789.19
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1803.68
+   "start": 1795.73
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1818.94
+   "start": 1811.0
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1826.41
+   "start": 1818.47
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1832.56
+   "start": 1824.61
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1847.32
+   "start": 1839.37
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1852.81
+   "start": 1844.87
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1860.23
+   "start": 1852.29
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1874.87,
+   "start": 1866.93,
    "text": "Read It in Context: Romans 6:4 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1880.07
+   "start": 1872.12
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1903.1
+   "start": 1895.16
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1913.39
+   "start": 1905.45
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1924.78
+   "start": 1916.84
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1939.64
+   "start": 1930.63
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1953.16
+   "start": 1944.14
   }
  ]
 }
