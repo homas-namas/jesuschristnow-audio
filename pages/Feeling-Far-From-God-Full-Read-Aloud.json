@@ -1,0 +1,650 @@
+{
+ "slug": "feeling-far-from-god",
+ "title": "Feeling Far From God",
+ "duration": 1998.18,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 278.86
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1018.92
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1734.57
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "Feeling Far From God"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.04
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 36.85
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 70.45
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 114.95
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 150.08
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 185.45
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 215.32
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "p",
+   "start": 241.44
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 280.86,
+   "text": "A Psalm for When God Seems to Hide"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 284.48
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 287.17
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 292.44
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 326.74
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 346.04
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 386.76
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 418.76
+  },
+  {
+   "sel": "[data-r=\"s1p9\"]",
+   "tag": "p",
+   "start": 433.96
+  },
+  {
+   "sel": "[data-r=\"s1p10\"]",
+   "tag": "p",
+   "start": 446.85
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "p",
+   "start": 452.09
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "h3",
+   "start": 466.93,
+   "text": "Jesus Cried Out as One Forsaken"
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 470.62
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 473.54
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 478.26
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 505.39
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "p",
+   "start": 545.71
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "p",
+   "start": 564.96
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "p",
+   "start": 592.33
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 621.54
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 629.68
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 634.25
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "h3",
+   "start": 649.99,
+   "text": "The Father Ran to Meet the Son Who Wandered"
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 653.83
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 656.45
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 661.2
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "p",
+   "start": 678.43
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 715.92
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 742.59
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 774.63
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 791.53
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 820.5
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 824.8
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "h3",
+   "start": 844.38,
+   "text": "A Poet Named the Dry Season a Dark Night"
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "p",
+   "start": 848.35
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 851.04
+  },
+  {
+   "sel": "[data-r=\"s1p43\"]",
+   "tag": "p",
+   "start": 857.36
+  },
+  {
+   "sel": "[data-r=\"s1p44\"]",
+   "tag": "p",
+   "start": 875.32
+  },
+  {
+   "sel": "[data-r=\"s1p45\"]",
+   "tag": "p",
+   "start": 902.39
+  },
+  {
+   "sel": "[data-r=\"s1p46\"]",
+   "tag": "p",
+   "start": 927.9
+  },
+  {
+   "sel": "[data-r=\"s1p47\"]",
+   "tag": "p",
+   "start": 950.36
+  },
+  {
+   "sel": "[data-r=\"s1p48\"]",
+   "tag": "p",
+   "start": 978.0
+  },
+  {
+   "sel": "[data-r=\"s1p49\"]",
+   "tag": "p",
+   "start": 996.01
+  },
+  {
+   "sel": "[data-r=\"s1p50\"]",
+   "tag": "p",
+   "start": 1001.06
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1020.66,
+   "text": "Your Feelings Are Real but Not Reliable Reporters"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1025.56
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1028.45
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "p",
+   "start": 1035.15
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "p",
+   "start": 1056.82
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "p",
+   "start": 1083.02
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1124.61
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1144.06
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1175.6
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1181.85
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "h3",
+   "start": 1198.93,
+   "text": "Keep Showing Up Where God Has Promised to Meet You"
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 1203.12
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1206.27
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 1211.59
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1234.79
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 1254.25
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "p",
+   "start": 1278.65
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 1298.1
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 1325.5
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1345.63
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 1350.0
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "h3",
+   "start": 1367.25,
+   "text": "God Is Closer Than Your Feelings Say"
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 1370.99
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 1373.64
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "p",
+   "start": 1377.48
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 1400.49
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1425.64
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 1467.98
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 1485.11
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 1520.16
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 1524.4
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "h3",
+   "start": 1541.18,
+   "text": "Sometimes the Next Step Is Rest, Not More Effort"
+  },
+  {
+   "sel": "[data-r=\"s2p39\"]",
+   "tag": "p",
+   "start": 1545.68
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "p",
+   "start": 1548.62
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 1554.07
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 1589.36
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "p",
+   "start": 1620.77
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "p",
+   "start": 1642.3
+  },
+  {
+   "sel": "[data-r=\"s2p45\"]",
+   "tag": "p",
+   "start": 1669.0
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "p",
+   "start": 1682.3
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "p",
+   "start": 1708.85
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "p",
+   "start": 1713.59
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1737.41
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1757.85,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1760.32
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1765.34
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1770.71
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1784.12
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 1789.77
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1796.11
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1810.85
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1816.95
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1822.42
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1836.08
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 1841.93
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1847.7
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1863.31
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1869.55
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 1875.25
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1889.21
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 1894.88
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 1900.2
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 1914.56,
+   "text": "Read It in Context: Psalm 13:1 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 1919.43
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 1938.09
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 1948.78
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 1961.14
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 1972.38
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 1982.8
+  }
+ ]
+}
