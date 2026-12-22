@@ -1,0 +1,765 @@
+{
+ "slug": "christian-conflicts",
+ "title": "Christian Questions & Conflicts",
+ "duration": 2923.05,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 987.52
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1755.67
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 2631.73
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "Christian Questions & Conflicts"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.47
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 8.67
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "li",
+   "start": 34.94
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "li",
+   "start": 45.55
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "li",
+   "start": 56.31
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "li",
+   "start": 66.47
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "li",
+   "start": 75.64
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "li",
+   "start": 86.93
+  },
+  {
+   "sel": "[data-r=\"s0p9\"]",
+   "tag": "li",
+   "start": 95.02
+  },
+  {
+   "sel": "[data-r=\"s0p10\"]",
+   "tag": "li",
+   "start": 107.26
+  },
+  {
+   "sel": "[data-r=\"s0p11\"]",
+   "tag": "li",
+   "start": 117.15
+  },
+  {
+   "sel": "[data-r=\"s0p12\"]",
+   "tag": "li",
+   "start": 127.51
+  },
+  {
+   "sel": "[data-r=\"s0p13\"]",
+   "tag": "li",
+   "start": 135.18
+  },
+  {
+   "sel": "[data-r=\"s0p14\"]",
+   "tag": "li",
+   "start": 145.27
+  },
+  {
+   "sel": "[data-r=\"s0p15\"]",
+   "tag": "li",
+   "start": 159.87
+  },
+  {
+   "sel": "[data-r=\"s0p16\"]",
+   "tag": "li",
+   "start": 169.39
+  },
+  {
+   "sel": "[data-r=\"s0p17\"]",
+   "tag": "li",
+   "start": 181.8
+  },
+  {
+   "sel": "[data-r=\"s0p18\"]",
+   "tag": "li",
+   "start": 195.86
+  },
+  {
+   "sel": "[data-r=\"s0p19\"]",
+   "tag": "li",
+   "start": 208.5
+  },
+  {
+   "sel": "[data-r=\"s0p20\"]",
+   "tag": "li",
+   "start": 217.67
+  },
+  {
+   "sel": "[data-r=\"s0p21\"]",
+   "tag": "li",
+   "start": 230.63
+  },
+  {
+   "sel": "[data-r=\"s0p22\"]",
+   "tag": "li",
+   "start": 241.39
+  },
+  {
+   "sel": "[data-r=\"s0p23\"]",
+   "tag": "li",
+   "start": 255.18
+  },
+  {
+   "sel": "[data-r=\"s0p24\"]",
+   "tag": "li",
+   "start": 265.12
+  },
+  {
+   "sel": "[data-r=\"s0p25\"]",
+   "tag": "li",
+   "start": 277.16
+  },
+  {
+   "sel": "[data-r=\"s0p26\"]",
+   "tag": "li",
+   "start": 292.29
+  },
+  {
+   "sel": "[data-r=\"s0p27\"]",
+   "tag": "li",
+   "start": 308.45
+  },
+  {
+   "sel": "[data-r=\"s0p28\"]",
+   "tag": "li",
+   "start": 322.36
+  },
+  {
+   "sel": "[data-r=\"s0p29\"]",
+   "tag": "li",
+   "start": 333.65
+  },
+  {
+   "sel": "[data-r=\"s0p30\"]",
+   "tag": "p",
+   "start": 350.84
+  },
+  {
+   "sel": "[data-r=\"s0p31\"]",
+   "tag": "p",
+   "start": 423.63
+  },
+  {
+   "sel": "[data-r=\"s0p32\"]",
+   "tag": "p",
+   "start": 508.89
+  },
+  {
+   "sel": "[data-r=\"s0p33\"]",
+   "tag": "p",
+   "start": 585.17
+  },
+  {
+   "sel": "[data-r=\"s0p34\"]",
+   "tag": "p",
+   "start": 667.89
+  },
+  {
+   "sel": "[data-r=\"s0p35\"]",
+   "tag": "p",
+   "start": 745.05
+  },
+  {
+   "sel": "[data-r=\"s0p36\"]",
+   "tag": "p",
+   "start": 819.6
+  },
+  {
+   "sel": "[data-r=\"s0p37\"]",
+   "tag": "p",
+   "start": 904.39
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 989.52,
+   "text": "Yes, the faith can still be true: Christians disagree on some questions, but they agree on who Jesus is and how we are saved."
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 998.86
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 1007.03
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 1013.23
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 1063.05
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 1106.82
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 1145.41
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 1151.16
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "h3",
+   "start": 1182.77,
+   "text": "The first Christians argued sharply about circumcision, and the apostles settled it by protecting salvation by grace."
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 1191.49
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 1195.46
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 1202.55
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 1245.62
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 1295.59
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 1334.01
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 1340.48
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "h3",
+   "start": 1365.13,
+   "text": "For seventeen centuries, the main branches of Christianity have confessed the same core faith in the Nicene Creed."
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 1373.8
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 1381.15
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 1389.04
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 1428.6
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 1480.74
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 1516.04
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 1523.05
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "h3",
+   "start": 1553.5,
+   "text": "Paul and Barnabas split over John Mark, yet Paul later called Mark useful, so believers can disagree and still be reconciled."
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 1563.17
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 1573.32
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 1580.04
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 1636.59
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 1677.91
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 1721.37
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 1727.47
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1757.41,
+   "text": "Not every question carries the same weight, so disagreeing on minor questions does not split the faith."
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1765.21
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1768.58
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 1773.12
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 1782.67
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 1790.49
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "li",
+   "start": 1798.83
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1805.2
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1832.27
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1902.33
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "p",
+   "start": 1937.13
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 1945.09
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "h3",
+   "start": 1973.57,
+   "text": "Honest readers differing on details is what we should expect from a real book about a real God."
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 1981.04
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1985.43
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "li",
+   "start": 1993.63
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "li",
+   "start": 2000.87
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "li",
+   "start": 2008.92
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "li",
+   "start": 2016.39
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 2023.33
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 2066.67
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 2126.68
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 2163.82
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 2168.87
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "h3",
+   "start": 2193.5,
+   "text": "The real test of Christianity is whether Jesus is who He said He is, not whether His followers agree on everything."
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 2202.74
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 2206.04
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "li",
+   "start": 2214.76
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "li",
+   "start": 2222.38
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "li",
+   "start": 2230.62
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "li",
+   "start": 2238.22
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 2245.99
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 2285.92
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 2339.88
+  },
+  {
+   "sel": "[data-r=\"s2p39\"]",
+   "tag": "p",
+   "start": 2376.6
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "p",
+   "start": 2381.87
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "h3",
+   "start": 2414.42,
+   "text": "Unity is not the same as everyone agreeing, so believers can differ and still be one body in Christ."
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "p",
+   "start": 2422.42
+  },
+  {
+   "sel": "[data-r=\"s2p45\"]",
+   "tag": "p",
+   "start": 2425.31
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "li",
+   "start": 2430.33
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "li",
+   "start": 2439.28
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "li",
+   "start": 2446.22
+  },
+  {
+   "sel": "[data-r=\"s2p49\"]",
+   "tag": "li",
+   "start": 2451.47
+  },
+  {
+   "sel": "[data-r=\"s2p50\"]",
+   "tag": "p",
+   "start": 2457.96
+  },
+  {
+   "sel": "[data-r=\"s2p51\"]",
+   "tag": "p",
+   "start": 2484.41
+  },
+  {
+   "sel": "[data-r=\"s2p52\"]",
+   "tag": "p",
+   "start": 2555.28
+  },
+  {
+   "sel": "[data-r=\"s2p53\"]",
+   "tag": "p",
+   "start": 2590.88
+  },
+  {
+   "sel": "[data-r=\"s2p54\"]",
+   "tag": "p",
+   "start": 2596.73
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 2634.58
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 2653.99,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 2656.46
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 2662.55
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 2670.72
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 2687.14
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 2692.98
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 2700.2
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 2713.77
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 2721.24
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 2728.51
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 2747.04
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 2753.51
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 2759.73
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 2774.82
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 2780.32
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 2785.89
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 2800.55
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 2808.3
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 2814.74
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 2829.2,
+   "text": "Read It in Context: Ephesians 4:3 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 2834.55
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 2850.54
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 2862.25
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 2873.96
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 2892.15
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 2907.67
+  }
+ ]
+}
