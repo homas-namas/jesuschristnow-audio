@@ -1,7 +1,7 @@
 {
  "slug": "addiction",
  "title": "Addiction",
- "duration": 2185.17,
+ "duration": 2176.45,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 353.17
+   "start": 352.1
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1139.41
+   "start": 1133.54
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1921.83
+   "start": 1913.11
   }
  ],
  "marks": [
@@ -49,607 +49,607 @@
   {
    "sel": "[data-r=\"s0p4\"]",
    "tag": "p",
-   "start": 121.72
+   "start": 120.65
   },
   {
    "sel": "[data-r=\"s0p5\"]",
    "tag": "p",
-   "start": 165.42
+   "start": 164.35
   },
   {
    "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
-   "start": 211.26
+   "start": 210.19
   },
   {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 252.65
+   "start": 251.58
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "p",
-   "start": 297.69
+   "start": 296.62
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 355.16,
+   "start": 354.09,
    "text": "Paul Knew What It Is to Do What You Hate"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 358.86
+   "start": 357.79
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 361.4
+   "start": 360.33
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 365.75
+   "start": 364.68
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 396.32
+   "start": 395.25
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 433.81
+   "start": 431.52
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 452.89
+   "start": 450.6
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 489.21
+   "start": 485.8
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 510.66
+   "start": 507.25
   },
   {
    "sel": "[data-r=\"s1p10\"]",
    "tag": "p",
-   "start": 515.98
+   "start": 512.57
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "h3",
-   "start": 541.96,
+   "start": 538.55,
    "text": "The Corinthian Church Was Full of Changed People"
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 546.35
+   "start": 542.94
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 549.15
+   "start": 545.74
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 556.24
+   "start": 552.83
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 569.55
+   "start": 566.14
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 587.94
+   "start": 584.53
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 623.43
+   "start": 620.02
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 645.86
+   "start": 642.45
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "p",
-   "start": 665.79
+   "start": 662.38
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 691.21
+   "start": 687.8
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 699.43
+   "start": 696.02
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 703.72
+   "start": 700.31
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "h3",
-   "start": 734.04,
+   "start": 730.63,
    "text": "Two Struggling Men Started a Fellowship in 1935"
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 739.31
+   "start": 735.9
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 743.18
+   "start": 739.77
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 751.23
+   "start": 747.82
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 783.82
+   "start": 779.22
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 817.52
+   "start": 812.92
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 852.23
+   "start": 847.63
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 890.48
+   "start": 884.6
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 907.66
+   "start": 901.79
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 912.43
+   "start": 906.56
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "h3",
-   "start": 939.06,
+   "start": 933.19,
    "text": "Free, Private Help Is One Phone Call Away"
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 943.16
+   "start": 937.28
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 947.1
+   "start": 941.23
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 957.57
+   "start": 951.7
   },
   {
    "sel": "[data-r=\"s1p43\"]",
    "tag": "p",
-   "start": 1000.77
+   "start": 994.9
   },
   {
    "sel": "[data-r=\"s1p44\"]",
    "tag": "p",
-   "start": 1027.15
+   "start": 1021.28
   },
   {
    "sel": "[data-r=\"s1p45\"]",
    "tag": "p",
-   "start": 1046.26
+   "start": 1040.38
   },
   {
    "sel": "[data-r=\"s1p46\"]",
    "tag": "p",
-   "start": 1076.85
+   "start": 1070.98
   },
   {
    "sel": "[data-r=\"s1p47\"]",
    "tag": "p",
-   "start": 1099.55
+   "start": 1093.68
   },
   {
    "sel": "[data-r=\"s1p48\"]",
    "tag": "p",
-   "start": 1107.77
+   "start": 1101.89
   },
   {
    "sel": "[data-r=\"s1p49\"]",
    "tag": "p",
-   "start": 1112.11
+   "start": 1106.24
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1141.16,
+   "start": 1135.28,
    "text": "You Are More Than Your Addiction"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1144.43
+   "start": 1138.55
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1147.1
+   "start": 1141.22
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1151.19
+   "start": 1145.32
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1167.48
+   "start": 1161.6
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1207.49
+   "start": 1200.17
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1245.7
+   "start": 1238.38
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1274.89
+   "start": 1267.57
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1301.69
+   "start": 1294.37
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1313.43
+   "start": 1306.11
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1317.85
+   "start": 1310.53
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 1342.28,
+   "start": 1334.96,
    "text": "A Setback Is a Reason to Reach Out, Not Give Up"
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1346.7
+   "start": 1339.38
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1349.49
+   "start": 1342.17
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1354.99
+   "start": 1347.67
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1375.47
+   "start": 1368.15
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1395.24
+   "start": 1387.92
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1430.39
+   "start": 1423.07
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1454.08
+   "start": 1446.76
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1476.83
+   "start": 1469.51
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1502.41
+   "start": 1495.09
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1506.48
+   "start": 1499.16
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 1532.1,
+   "start": 1524.78,
    "text": "God Provides a Way Out, and Wise Help Is Part of It"
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1536.77
+   "start": 1529.45
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1541.26
+   "start": 1533.94
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1546.81
+   "start": 1539.49
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1567.92
+   "start": 1560.6
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1595.63
+   "start": 1588.31
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1620.96
+   "start": 1613.64
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1658.43
+   "start": 1651.11
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1678.53
+   "start": 1671.21
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1695.92
+   "start": 1688.6
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1701.69
+   "start": 1694.37
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "h3",
-   "start": 1723.99,
+   "start": 1716.67,
    "text": "God Runs to Meet the One Who Comes Home"
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1727.91
+   "start": 1720.59
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1730.33
+   "start": 1723.01
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1736.92
+   "start": 1729.6
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1755.26
+   "start": 1747.94
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1784.76
+   "start": 1777.44
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 1822.54
+   "start": 1815.22
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "p",
-   "start": 1844.91
+   "start": 1837.59
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "p",
-   "start": 1868.83
+   "start": 1860.11
   },
   {
    "sel": "[data-r=\"s2p49\"]",
    "tag": "p",
-   "start": 1889.61
+   "start": 1880.89
   },
   {
    "sel": "[data-r=\"s2p50\"]",
    "tag": "p",
-   "start": 1894.38
+   "start": 1885.66
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1924.67
+   "start": 1915.96
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1944.98,
+   "start": 1936.27,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1947.45
+   "start": 1938.74
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1953.55
+   "start": 1944.83
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1958.84
+   "start": 1950.13
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1973.63
+   "start": 1964.92
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1979.48
+   "start": 1970.76
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1984.72
+   "start": 1976.01
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1996.49
+   "start": 1987.77
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2002.98
+   "start": 1994.27
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2009.3
+   "start": 2000.58
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2022.39
+   "start": 2013.67
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2027.56
+   "start": 2018.84
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2033.15
+   "start": 2024.44
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2042.92
+   "start": 2034.2
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2048.59
+   "start": 2039.87
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2054.16
+   "start": 2045.44
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2067.92
+   "start": 2059.21
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2073.39
+   "start": 2064.68
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2078.26
+   "start": 2069.55
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2091.6,
+   "start": 2082.89,
    "text": "Read It in Context: 1 Corinthians 10:13 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2097.55
+   "start": 2088.83
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2125.53
+   "start": 2116.81
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2134.79
+   "start": 2126.08
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2142.88
+   "start": 2134.17
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2159.05
+   "start": 2150.33
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2169.79
+   "start": 2161.07
   }
  ]
 }

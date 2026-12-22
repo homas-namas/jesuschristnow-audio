@@ -1,7 +1,7 @@
 {
  "slug": "abraham-and-the-early-empires",
  "title": "Abraham and the Early Empires",
- "duration": 2114.89,
+ "duration": 2113.32,
  "sections": [
   {
    "heading": null,
@@ -21,7 +21,7 @@
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1841.41
+   "start": 1839.84
   }
  ],
  "marks": [
@@ -424,175 +424,175 @@
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1725.73
+   "start": 1724.16
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1733.82
+   "start": 1732.25
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1740.02
+   "start": 1738.45
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "h3",
-   "start": 1758.5,
+   "start": 1756.93,
    "text": "God Bent His Brothers' Evil Into Good"
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1762.5
+   "start": 1760.93
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1766.54
+   "start": 1764.97
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "li",
-   "start": 1775.44
+   "start": 1773.87
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "li",
-   "start": 1780.66
+   "start": 1779.09
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 1787.5
+   "start": 1785.93
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1794.02
+   "start": 1792.45
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1812.31
+   "start": 1810.74
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1818.96
+   "start": 1817.39
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1824.25
+   "start": 1822.68
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1844.25
+   "start": 1842.68
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1864.89,
+   "start": 1863.32,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1867.36
+   "start": 1865.79
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1873.6
+   "start": 1872.03
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1879.95
+   "start": 1878.38
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1896.53
+   "start": 1894.96
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1903.08
+   "start": 1901.51
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1911.15
+   "start": 1909.58
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1929.23
+   "start": 1927.66
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1934.25
+   "start": 1932.68
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1940.9
+   "start": 1939.33
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1970.63
+   "start": 1969.06
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1976.85
+   "start": 1975.28
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1985.24
+   "start": 1983.67
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "h3",
-   "start": 2006.65,
+   "start": 2005.08,
    "text": "Read It in Context: Genesis 12:3 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2012.02
+   "start": 2010.45
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2030.54
+   "start": 2028.97
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 2042.33
+   "start": 2040.76
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2053.49
+   "start": 2051.92
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 2077.78
+   "start": 2076.21
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 2099.51
+   "start": 2097.94
   }
  ]
 }
