@@ -1,0 +1,601 @@
+{
+ "slug": "the-separation",
+ "title": "The Separation",
+ "duration": 1660.03,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 237.41
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 898.04
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1341.75
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "The Separation"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 2.44
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 44.18
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 102.79
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 139.58
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 189.69
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 239.4,
+   "text": "Our Sins, Not God's Distance, Separate Us From Him"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 244.2
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 247.17
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 255.64
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 284.27
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 315.76
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 345.69
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 353.43
+  },
+  {
+   "sel": "[data-r=\"s1p10\"]",
+   "tag": "h3",
+   "start": 376.61,
+   "text": "Every Person Has Sinned; No One Is Left Out"
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "p",
+   "start": 380.98
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 384.2
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 388.3
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 424.3
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 449.59
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 478.19
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 484.73
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "h3",
+   "start": 511.36,
+   "text": "Sin Earns Death"
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "p",
+   "start": 514.0
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "p",
+   "start": 517.6
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 525.87
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 551.29
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 588.11
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 614.74
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 619.51
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "h3",
+   "start": 641.49,
+   "text": "Cultures All Over the World Knew Something Was Broken With God"
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 646.94
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 650.38
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "p",
+   "start": 654.68
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 682.46
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 708.76
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 736.4
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 742.37
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "h3",
+   "start": 764.6,
+   "text": "The Oldest Law Codes Already Named Wrongs and Penalties"
+  },
+  {
+   "sel": "[data-r=\"s1p39\"]",
+   "tag": "p",
+   "start": 769.77
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "p",
+   "start": 773.67
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "p",
+   "start": 784.56
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 815.1
+  },
+  {
+   "sel": "[data-r=\"s1p43\"]",
+   "tag": "p",
+   "start": 841.11
+  },
+  {
+   "sel": "[data-r=\"s1p44\"]",
+   "tag": "p",
+   "start": 867.89
+  },
+  {
+   "sel": "[data-r=\"s1p45\"]",
+   "tag": "p",
+   "start": 874.08
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 899.79,
+   "text": "Being Cut Off From God Means Being Cut Off From Life"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 904.53
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 907.8
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 913.67
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 920.52
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 926.39
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 935.86
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 970.75
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 987.33
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "h3",
+   "start": 991.5,
+   "text": "Our Separation From God Is a Fact, Not a Feeling"
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 996.35
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "p",
+   "start": 999.17
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "li",
+   "start": 1007.01
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "li",
+   "start": 1015.56
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "li",
+   "start": 1022.05
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1032.17
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 1052.98
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "p",
+   "start": 1073.59
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 1082.0
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "h3",
+   "start": 1104.49,
+   "text": "A Just God Cannot Simply Ignore Sin"
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 1108.36
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 1113.08
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "li",
+   "start": 1122.17
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "li",
+   "start": 1135.07
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "li",
+   "start": 1142.64
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 1150.83
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "p",
+   "start": 1173.16
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 1195.84
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1201.06
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "h3",
+   "start": 1220.57,
+   "text": "We Already Believe Wrong Deserves a Penalty, So We Cannot Excuse Ourselves"
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 1226.76
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 1230.16
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "li",
+   "start": 1237.73
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "li",
+   "start": 1247.62
+  },
+  {
+   "sel": "[data-r=\"s2p39\"]",
+   "tag": "li",
+   "start": 1252.66
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "p",
+   "start": 1262.33
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 1292.73
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 1307.5
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "p",
+   "start": 1314.89
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1344.59
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1364.55,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1367.02
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1375.59
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1382.29
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1397.8
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 1403.65
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1411.02
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1430.73
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1438.2
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1443.54
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1461.4
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 1467.7
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1474.07
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1495.1
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1499.75
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 1505.79
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1523.08
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 1530.1
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 1538.42
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 1555.23,
+   "text": "Read It in Context: Romans 6:23 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 1560.75
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 1578.09
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 1588.88
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 1605.03
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 1631.03
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 1644.65
+  }
+ ]
+}

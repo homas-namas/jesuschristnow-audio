@@ -1,0 +1,695 @@
+{
+ "slug": "the-gospel-of-jesus",
+ "title": "The Gospel of Jesus",
+ "duration": 2916.19,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 910.41
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1681.29
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 2482.25
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "The Gospel of Jesus"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.07
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 6.44
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "li",
+   "start": 42.49
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "li",
+   "start": 53.45
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "li",
+   "start": 66.79
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "li",
+   "start": 79.47
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "li",
+   "start": 91.73
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "li",
+   "start": 108.92
+  },
+  {
+   "sel": "[data-r=\"s0p9\"]",
+   "tag": "li",
+   "start": 123.58
+  },
+  {
+   "sel": "[data-r=\"s0p10\"]",
+   "tag": "li",
+   "start": 138.86
+  },
+  {
+   "sel": "[data-r=\"s0p11\"]",
+   "tag": "li",
+   "start": 150.3
+  },
+  {
+   "sel": "[data-r=\"s0p12\"]",
+   "tag": "li",
+   "start": 164.74
+  },
+  {
+   "sel": "[data-r=\"s0p13\"]",
+   "tag": "li",
+   "start": 178.25
+  },
+  {
+   "sel": "[data-r=\"s0p14\"]",
+   "tag": "li",
+   "start": 193.56
+  },
+  {
+   "sel": "[data-r=\"s0p15\"]",
+   "tag": "li",
+   "start": 205.08
+  },
+  {
+   "sel": "[data-r=\"s0p16\"]",
+   "tag": "p",
+   "start": 218.47
+  },
+  {
+   "sel": "[data-r=\"s0p17\"]",
+   "tag": "p",
+   "start": 301.11
+  },
+  {
+   "sel": "[data-r=\"s0p18\"]",
+   "tag": "p",
+   "start": 384.62
+  },
+  {
+   "sel": "[data-r=\"s0p19\"]",
+   "tag": "p",
+   "start": 471.78
+  },
+  {
+   "sel": "[data-r=\"s0p20\"]",
+   "tag": "p",
+   "start": 556.98
+  },
+  {
+   "sel": "[data-r=\"s0p21\"]",
+   "tag": "p",
+   "start": 642.28
+  },
+  {
+   "sel": "[data-r=\"s0p22\"]",
+   "tag": "p",
+   "start": 732.43
+  },
+  {
+   "sel": "[data-r=\"s0p23\"]",
+   "tag": "p",
+   "start": 817.5
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 912.4,
+   "text": "The gospel of Jesus is the good news that Christ died for our sins, was buried and rose again, so that everyone who trusts Him is saved."
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 922.65
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 927.57
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 941.61
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 983.42
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 1032.81
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 1073.21
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 1079.93
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "h3",
+   "start": 1112.23,
+   "text": "The word gospel means good news, and in the Roman world it was used for big public announcements."
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 1119.63
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 1123.07
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 1127.57
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 1158.27
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 1206.84
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 1256.6
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 1264.24
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "h3",
+   "start": 1294.02,
+   "text": "The core of the gospel was being taught within a few years of the cross, and Roman history confirms its central event."
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 1302.49
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 1306.39
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 1315.18
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 1366.02
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 1402.05
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 1451.71
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 1458.1
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "h3",
+   "start": 1485.49,
+   "text": "The gospel was promised long before Jesus came, and a copy of Isaiah dated about 125 BC proves the promise was written first."
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 1496.46
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 1500.35
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 1510.95
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 1559.24
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 1607.42
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 1648.94
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 1655.08
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1683.03,
+   "text": "A good God cannot simply ignore sin, so the cross is the only way He can be both fair and forgiving."
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1691.1
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1694.5
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 1699.22
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 1706.71
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 1715.33
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "li",
+   "start": 1723.92
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1735.49
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1773.88
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1824.14
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "p",
+   "start": 1853.14
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 1858.76
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "h3",
+   "start": 1888.3,
+   "text": "Only Someone who is both God and man could bring God and people back together."
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1894.65
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 1897.34
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "li",
+   "start": 1903.26
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "li",
+   "start": 1908.13
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "li",
+   "start": 1914.98
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "li",
+   "start": 1920.35
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 1930.57
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1951.45
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 2022.25
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 2050.75
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 2056.19
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "h3",
+   "start": 2084.28,
+   "text": "The gospel can be tested, because it rests on a public event: Jesus rose from the dead or He did not."
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 2092.45
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "p",
+   "start": 2095.77
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "li",
+   "start": 2101.14
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "li",
+   "start": 2107.73
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "li",
+   "start": 2116.28
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "li",
+   "start": 2124.42
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 2132.22
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 2159.53
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 2214.47
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 2248.61
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 2255.31
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "h3",
+   "start": 2281.79,
+   "text": "Salvation must be a free gift, because a gift you earn is no longer a gift."
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 2288.11
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "p",
+   "start": 2291.48
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "li",
+   "start": 2295.87
+  },
+  {
+   "sel": "[data-r=\"s2p45\"]",
+   "tag": "li",
+   "start": 2301.99
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "li",
+   "start": 2312.66
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "li",
+   "start": 2320.43
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "p",
+   "start": 2329.03
+  },
+  {
+   "sel": "[data-r=\"s2p49\"]",
+   "tag": "p",
+   "start": 2347.26
+  },
+  {
+   "sel": "[data-r=\"s2p50\"]",
+   "tag": "p",
+   "start": 2412.98
+  },
+  {
+   "sel": "[data-r=\"s2p51\"]",
+   "tag": "p",
+   "start": 2445.82
+  },
+  {
+   "sel": "[data-r=\"s2p52\"]",
+   "tag": "p",
+   "start": 2451.19
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 2485.09
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 2505.0,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 2507.47
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 2514.94
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 2525.04
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 2549.74
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 2555.61
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 2567.96
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 2594.82
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 2600.26
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 2611.83
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 2634.81
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 2640.81
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 2651.4
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 2673.31
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 2679.93
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 2690.35
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 2715.49
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 2721.98
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 2733.43
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 2757.28,
+   "text": "Read It in Context: 1 Corinthians 15:3–4 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 2763.77
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 2789.66
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 2814.11
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 2843.89
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 2872.49
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 2897.83
+  }
+ ]
+}
