@@ -1,0 +1,642 @@
+{
+ "slug": "the-fall",
+ "title": "The Fall",
+ "duration": 1828.11,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 236.64
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1042.19
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1484.35
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "The Fall"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 1.9
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 41.16
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 84.1
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 135.07
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 191.23
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 238.63,
+   "text": "The First Temptation Shows How Every Temptation Works"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 243.33
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 246.9
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 251.27
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 292.1
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 318.77
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 338.88
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 343.9
+  },
+  {
+   "sel": "[data-r=\"s1p10\"]",
+   "tag": "h3",
+   "start": 368.66,
+   "text": "Shame, Hiding and Blame Began With the First Sin"
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "p",
+   "start": 373.08
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 376.58
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 383.52
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 412.22
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 439.27
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 469.75
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 475.99
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "h3",
+   "start": 501.22,
+   "text": "Paul Treats Adam as a Real Man, and Builds the Gospel on Him"
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "p",
+   "start": 506.62
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "p",
+   "start": 511.11
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 525.03
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 558.34
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 593.82
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 613.18
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 618.43
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "h3",
+   "start": 645.61,
+   "text": "Even Survivors of the Worst Evil Found It in Every Heart"
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 650.68
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 654.03
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "p",
+   "start": 666.25
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 694.86
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 720.74
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 746.79
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 751.13
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "h3",
+   "start": 776.49,
+   "text": "Ordinary People Can Harm Others When Told To"
+  },
+  {
+   "sel": "[data-r=\"s1p39\"]",
+   "tag": "p",
+   "start": 781.13
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "p",
+   "start": 784.5
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "p",
+   "start": 797.97
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 826.93
+  },
+  {
+   "sel": "[data-r=\"s1p43\"]",
+   "tag": "p",
+   "start": 858.56
+  },
+  {
+   "sel": "[data-r=\"s1p44\"]",
+   "tag": "p",
+   "start": 886.83
+  },
+  {
+   "sel": "[data-r=\"s1p45\"]",
+   "tag": "p",
+   "start": 891.62
+  },
+  {
+   "sel": "[data-r=\"s1p48\"]",
+   "tag": "h3",
+   "start": 921.05,
+   "text": "Original Sin Is the One Christian Teaching You Can See"
+  },
+  {
+   "sel": "[data-r=\"s1p49\"]",
+   "tag": "p",
+   "start": 925.97
+  },
+  {
+   "sel": "[data-r=\"s1p50\"]",
+   "tag": "p",
+   "start": 929.24
+  },
+  {
+   "sel": "[data-r=\"s1p51\"]",
+   "tag": "p",
+   "start": 932.99
+  },
+  {
+   "sel": "[data-r=\"s1p52\"]",
+   "tag": "p",
+   "start": 955.92
+  },
+  {
+   "sel": "[data-r=\"s1p53\"]",
+   "tag": "p",
+   "start": 987.54
+  },
+  {
+   "sel": "[data-r=\"s1p54\"]",
+   "tag": "p",
+   "start": 1010.02
+  },
+  {
+   "sel": "[data-r=\"s1p55\"]",
+   "tag": "p",
+   "start": 1017.11
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1043.94,
+   "text": "Real Love Requires Real Freedom"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1047.71
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1051.0
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 1058.2
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 1064.52
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 1069.44
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1077.16
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1109.59
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1124.85
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1130.75
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "h3",
+   "start": 1150.36,
+   "text": "Sin Goes Deeper Than Bad Choices"
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 1154.05
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1157.12
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "li",
+   "start": 1160.99
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "li",
+   "start": 1167.19
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "li",
+   "start": 1178.38
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "p",
+   "start": 1191.35
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 1213.11
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 1232.4
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1237.84
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "h3",
+   "start": 1259.66,
+   "text": "Death Is an Enemy, Not a Natural Friend"
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 1263.83
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 1267.42
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "li",
+   "start": 1276.67
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "li",
+   "start": 1287.84
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "li",
+   "start": 1295.88
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 1306.08
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1334.9
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 1355.51
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "h3",
+   "start": 1359.68,
+   "text": "Evil Is Damage to a Good World, So It Can Be Healed"
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 1364.48
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 1367.87
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "li",
+   "start": 1374.97
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "li",
+   "start": 1380.76
+  },
+  {
+   "sel": "[data-r=\"s2p39\"]",
+   "tag": "li",
+   "start": 1390.65
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "p",
+   "start": 1400.47
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 1427.0
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 1453.4
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "p",
+   "start": 1459.12
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1487.2
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1507.51,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1509.98
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1517.45
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1523.89
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1542.38
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 1548.53
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1555.32
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1574.93
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1580.55
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1585.54
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1602.0
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 1609.02
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1617.29
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1636.15
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1647.26
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 1652.91
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1672.92
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 1678.76
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 1684.91
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 1706.31,
+   "text": "Read It in Context: Romans 5:12 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 1711.58
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 1730.97
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 1749.61
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 1769.13
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 1789.94
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 1812.72
+  }
+ ]
+}

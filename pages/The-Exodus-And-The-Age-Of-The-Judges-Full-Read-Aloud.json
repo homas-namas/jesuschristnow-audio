@@ -1,0 +1,614 @@
+{
+ "slug": "the-exodus-and-the-age-of-the-judges",
+ "title": "The Exodus and the Age of the Judges",
+ "duration": 2284.28,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 1386.83
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1755.35
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 2030.77
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "The Exodus and the Age of the Judges"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.92
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 9.72
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 14.63
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 70.18
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 79.25
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 106.91
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 178.19
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "h3",
+   "start": 251.44,
+   "text": "From Guests to Slaves: The Long Egyptian Sojourn"
+  },
+  {
+   "sel": "[data-r=\"s0p9\"]",
+   "tag": "p",
+   "start": 256.14
+  },
+  {
+   "sel": "[data-r=\"s0p10\"]",
+   "tag": "p",
+   "start": 310.71
+  },
+  {
+   "sel": "[data-r=\"s0p11\"]",
+   "tag": "p",
+   "start": 381.5
+  },
+  {
+   "sel": "[data-r=\"s0p12\"]",
+   "tag": "h3",
+   "start": 426.45,
+   "text": "The Burning Bush and the Ten Plagues"
+  },
+  {
+   "sel": "[data-r=\"s0p13\"]",
+   "tag": "p",
+   "start": 429.94
+  },
+  {
+   "sel": "[data-r=\"s0p14\"]",
+   "tag": "p",
+   "start": 506.3
+  },
+  {
+   "sel": "[data-r=\"s0p15\"]",
+   "tag": "p",
+   "start": 583.27
+  },
+  {
+   "sel": "[data-r=\"s0p16\"]",
+   "tag": "h3",
+   "start": 649.98,
+   "text": "Law, Tabernacle, and the Death of Moses"
+  },
+  {
+   "sel": "[data-r=\"s0p17\"]",
+   "tag": "p",
+   "start": 654.0
+  },
+  {
+   "sel": "[data-r=\"s0p18\"]",
+   "tag": "p",
+   "start": 713.54
+  },
+  {
+   "sel": "[data-r=\"s0p19\"]",
+   "tag": "p",
+   "start": 791.85
+  },
+  {
+   "sel": "[data-r=\"s0p20\"]",
+   "tag": "h3",
+   "start": 864.95,
+   "text": "The Judges: Deliverers in a Downward Spiral"
+  },
+  {
+   "sel": "[data-r=\"s0p21\"]",
+   "tag": "p",
+   "start": 869.17
+  },
+  {
+   "sel": "[data-r=\"s0p22\"]",
+   "tag": "p",
+   "start": 960.05
+  },
+  {
+   "sel": "[data-r=\"s0p23\"]",
+   "tag": "p",
+   "start": 1063.07
+  },
+  {
+   "sel": "[data-r=\"s0p24\"]",
+   "tag": "h3",
+   "start": 1129.54,
+   "text": "The World Around Israel: Greece Stirs, Egypt Endures"
+  },
+  {
+   "sel": "[data-r=\"s0p25\"]",
+   "tag": "p",
+   "start": 1134.63
+  },
+  {
+   "sel": "[data-r=\"s0p26\"]",
+   "tag": "p",
+   "start": 1199.6
+  },
+  {
+   "sel": "[data-r=\"s0p27\"]",
+   "tag": "p",
+   "start": 1275.86
+  },
+  {
+   "sel": "[data-r=\"s0p28\"]",
+   "tag": "p",
+   "start": 1335.6
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 1388.82,
+   "text": "God Told Moses His Name Is I AM"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 1392.99
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 1396.81
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 1403.78
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 1421.22
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 1437.12
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 1446.37
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 1455.63
+  },
+  {
+   "sel": "[data-r=\"s1p9\"]",
+   "tag": "p",
+   "start": 1461.87
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "h3",
+   "start": 1479.98,
+   "text": "The Blood of a Lamb Marked the Saved Homes"
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 1483.8
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 1488.54
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 1503.54
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 1523.14
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 1539.75
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 1550.45
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "p",
+   "start": 1558.49
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "p",
+   "start": 1564.18
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "h3",
+   "start": 1581.46,
+   "text": "An Egyptian Stone Names the People of Israel"
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 1585.88
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 1588.7
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 1598.75
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 1619.38
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 1636.64
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 1648.56
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 1655.03
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "h3",
+   "start": 1672.56,
+   "text": "A Moabite Widow Became David's Great-Grandmother"
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 1677.21
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 1680.98
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 1688.0
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 1706.86
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 1724.62
+  },
+  {
+   "sel": "[data-r=\"s1p39\"]",
+   "tag": "p",
+   "start": 1734.06
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "p",
+   "start": 1738.46
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1757.09,
+   "text": "God Rescued Israel Before He Gave the Law"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1761.31
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1765.06
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 1772.38
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 1779.02
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 1787.84
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1794.73
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1816.72
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1825.78
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1832.23
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "h3",
+   "start": 1846.96,
+   "text": "God Cut Gideon's Army Down to Three Hundred"
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 1851.21
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1854.88
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "li",
+   "start": 1862.27
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "li",
+   "start": 1866.37
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "li",
+   "start": 1872.29
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "p",
+   "start": 1879.03
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 1906.96
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 1913.46
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1918.8
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "h3",
+   "start": 1933.32,
+   "text": "Saviors Who Died Could Not Save for Good"
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 1937.26
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 1941.98
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "li",
+   "start": 1957.53
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "li",
+   "start": 1963.0
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "li",
+   "start": 1968.64
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1974.74
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 2000.57
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 2009.14
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 2014.68
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 2033.61
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 2053.62,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 2056.09
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 2062.34
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 2069.11
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 2085.12
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 2090.96
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 2100.4
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 2121.16
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 2128.18
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 2135.53
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 2158.89
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 2164.98
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 2172.38
+  },
+  {
+   "sel": "[data-r=\"s3p22\"]",
+   "tag": "h3",
+   "start": 2196.73,
+   "text": "Read It in Context: Exodus 20:2 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 2201.93
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 2218.79
+  },
+  {
+   "sel": "[data-r=\"s3p27\"]",
+   "tag": "p",
+   "start": 2233.7
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 2244.39
+  },
+  {
+   "sel": "[data-r=\"s3p31\"]",
+   "tag": "p",
+   "start": 2255.38
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "p",
+   "start": 2268.89
+  }
+ ]
+}
