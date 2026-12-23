@@ -1,7 +1,7 @@
 {
  "slug": "abraham-and-the-early-empires",
  "title": "Abraham and the Early Empires",
- "duration": 2113.32,
+ "duration": 2101.91,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 1153.81
+   "start": 1142.39
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1569.66
+   "start": 1558.24
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1839.84
+   "start": 1828.42
   }
  ],
  "marks": [
@@ -52,547 +52,542 @@
    "start": 54.65
   },
   {
-   "sel": "[data-r=\"s0p5\"]",
+   "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
    "start": 63.97
   },
   {
-   "sel": "[data-r=\"s0p6\"]",
-   "tag": "p",
-   "start": 75.39
-  },
-  {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 136.97
+   "start": 125.55
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "h3",
-   "start": 198.19,
+   "start": 186.77,
    "text": "The World After Babel: Nations Take Their Places"
   },
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 202.94
+   "start": 191.52
   },
   {
    "sel": "[data-r=\"s0p10\"]",
    "tag": "p",
-   "start": 265.57
+   "start": 254.16
   },
   {
    "sel": "[data-r=\"s0p11\"]",
    "tag": "p",
-   "start": 333.99
+   "start": 322.57
   },
   {
    "sel": "[data-r=\"s0p12\"]",
    "tag": "h3",
-   "start": 418.87,
+   "start": 407.45,
    "text": "The Call of Abraham, 1921 BC"
   },
   {
    "sel": "[data-r=\"s0p13\"]",
    "tag": "p",
-   "start": 423.39
+   "start": 411.97
   },
   {
    "sel": "[data-r=\"s0p14\"]",
    "tag": "p",
-   "start": 502.04
+   "start": 490.62
   },
   {
    "sel": "[data-r=\"s0p15\"]",
    "tag": "p",
-   "start": 588.38
+   "start": 576.96
   },
   {
    "sel": "[data-r=\"s0p16\"]",
    "tag": "h3",
-   "start": 656.19,
+   "start": 644.77,
    "text": "Altars in Another Man's Land"
   },
   {
    "sel": "[data-r=\"s0p17\"]",
    "tag": "p",
-   "start": 659.71
+   "start": 648.29
   },
   {
    "sel": "[data-r=\"s0p18\"]",
    "tag": "p",
-   "start": 736.93
+   "start": 725.51
   },
   {
    "sel": "[data-r=\"s0p19\"]",
    "tag": "p",
-   "start": 819.34
+   "start": 807.92
   },
   {
    "sel": "[data-r=\"s0p20\"]",
    "tag": "h3",
-   "start": 884.07,
+   "start": 872.65,
    "text": "The Empires' Gods, and the God of Abraham"
   },
   {
    "sel": "[data-r=\"s0p21\"]",
    "tag": "p",
-   "start": 888.39
+   "start": 876.97
   },
   {
    "sel": "[data-r=\"s0p22\"]",
    "tag": "p",
-   "start": 978.96
+   "start": 967.54
   },
   {
    "sel": "[data-r=\"s0p23\"]",
    "tag": "p",
-   "start": 1050.5
+   "start": 1039.08
   },
   {
    "sel": "[data-r=\"s0p24\"]",
    "tag": "p",
-   "start": 1105.91
+   "start": 1094.49
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 1155.8,
+   "start": 1144.38,
    "text": "God Called One Man Out of a Crowded World"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 1160.0
+   "start": 1148.58
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 1164.52
+   "start": 1153.1
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 1174.59
+   "start": 1163.17
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 1196.62
+   "start": 1185.2
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 1215.18
+   "start": 1203.76
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 1232.46
+   "start": 1221.04
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 1242.38
+   "start": 1230.96
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 1248.42
+   "start": 1237.0
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "h3",
-   "start": 1268.56,
+   "start": 1257.14,
    "text": "Ur Was a Real City Dug Out of the Ground"
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 1272.65
+   "start": 1261.23
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 1276.92
+   "start": 1265.5
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 1281.07
+   "start": 1269.65
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 1299.83
+   "start": 1288.41
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 1319.89
+   "start": 1308.47
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 1331.1
+   "start": 1319.68
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 1336.7
+   "start": 1325.28
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "h3",
-   "start": 1354.66,
+   "start": 1343.24,
    "text": "Abraham Believed God When the Facts Said No"
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 1358.83
+   "start": 1347.41
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 1363.42
+   "start": 1352.0
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 1374.92
+   "start": 1363.5
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1394.25
+   "start": 1382.83
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1411.34
+   "start": 1399.92
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1427.21
+   "start": 1415.79
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 1435.27
+   "start": 1423.85
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 1442.99
+   "start": 1431.57
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "h3",
-   "start": 1461.07,
+   "start": 1449.65,
    "text": "Abraham's Only Land Was a Grave"
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 1464.99
+   "start": 1453.57
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1470.26
+   "start": 1458.84
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1479.35
+   "start": 1467.93
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1500.99
+   "start": 1489.57
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1524.52
+   "start": 1513.1
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 1539.26
+   "start": 1527.84
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 1547.7
+   "start": 1536.28
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 1552.4
+   "start": 1540.98
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1571.41,
+   "start": 1559.99,
    "text": "Babel Grabbed a Name, but Abraham Was Given One"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1575.88
+   "start": 1564.46
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1579.27
+   "start": 1567.85
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1583.74
+   "start": 1572.32
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1590.11
+   "start": 1578.69
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1597.01
+   "start": 1585.59
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1605.18
+   "start": 1593.76
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1624.72
+   "start": 1613.3
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1633.61
+   "start": 1622.19
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1639.53
+   "start": 1628.11
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "h3",
-   "start": 1656.86,
+   "start": 1645.44,
    "text": "God Himself Provided the Lamb"
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1660.28
+   "start": 1648.86
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1664.28
+   "start": 1652.86
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "li",
-   "start": 1670.32
+   "start": 1658.9
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1677.09
+   "start": 1665.67
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1686.91
+   "start": 1675.49
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1693.21
+   "start": 1681.79
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1724.16
+   "start": 1712.74
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1732.25
+   "start": 1720.83
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1738.45
+   "start": 1727.03
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "h3",
-   "start": 1756.93,
+   "start": 1745.51,
    "text": "God Bent His Brothers' Evil Into Good"
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1760.93
+   "start": 1749.51
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1764.97
+   "start": 1753.55
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "li",
-   "start": 1773.87
+   "start": 1762.45
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "li",
-   "start": 1779.09
+   "start": 1767.67
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 1785.93
+   "start": 1774.51
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1792.45
+   "start": 1781.03
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1810.74
+   "start": 1799.32
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1817.39
+   "start": 1805.97
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1822.68
+   "start": 1811.26
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1842.68
+   "start": 1831.26
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1863.32,
+   "start": 1851.9,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1865.79
+   "start": 1854.37
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1872.03
+   "start": 1860.61
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1878.38
+   "start": 1866.96
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1894.96
+   "start": 1883.54
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1901.51
+   "start": 1890.09
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1909.58
+   "start": 1898.16
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1927.66
+   "start": 1916.24
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1932.68
+   "start": 1921.26
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1939.33
+   "start": 1927.91
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1969.06
+   "start": 1957.64
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1975.28
+   "start": 1963.86
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1983.67
+   "start": 1972.25
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "h3",
-   "start": 2005.08,
+   "start": 1993.66,
    "text": "Read It in Context: Genesis 12:3 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2010.45
+   "start": 1999.03
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2028.97
+   "start": 2017.55
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 2040.76
+   "start": 2029.34
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2051.92
+   "start": 2040.5
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 2076.21
+   "start": 2064.79
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 2097.94
+   "start": 2086.52
   }
  ]
 }

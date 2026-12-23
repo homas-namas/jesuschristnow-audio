@@ -1,7 +1,7 @@
 {
  "slug": "the-fall-of-rome-and-the-hegira",
  "title": "The Fall of Rome and the Hegira",
- "duration": 2343.35,
+ "duration": 2336.8,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 1272.16
+   "start": 1265.61
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1713.01
+   "start": 1706.47
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2087.93
+   "start": 2081.38
   }
  ],
  "marks": [
@@ -52,572 +52,567 @@
    "start": 26.59
   },
   {
-   "sel": "[data-r=\"s0p5\"]",
+   "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
    "start": 34.11
   },
   {
-   "sel": "[data-r=\"s0p6\"]",
-   "tag": "p",
-   "start": 40.65
-  },
-  {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 127.72
+   "start": 121.17
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "h3",
-   "start": 199.81,
+   "start": 193.27,
    "text": "The Church Under the Emperors: From Trajan to Diocletian"
   },
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 204.88
+   "start": 198.34
   },
   {
    "sel": "[data-r=\"s0p10\"]",
    "tag": "p",
-   "start": 310.21
+   "start": 303.66
   },
   {
    "sel": "[data-r=\"s0p11\"]",
    "tag": "p",
-   "start": 393.27
+   "start": 386.72
   },
   {
    "sel": "[data-r=\"s0p12\"]",
    "tag": "h3",
-   "start": 450.34,
+   "start": 443.8,
    "text": "Constantine, Nicaea, and the Empire Divided"
   },
   {
    "sel": "[data-r=\"s0p13\"]",
    "tag": "p",
-   "start": 455.09
+   "start": 448.54
   },
   {
    "sel": "[data-r=\"s0p14\"]",
    "tag": "p",
-   "start": 561.63
+   "start": 555.08
   },
   {
    "sel": "[data-r=\"s0p15\"]",
    "tag": "p",
-   "start": 667.22
+   "start": 660.68
   },
   {
    "sel": "[data-r=\"s0p16\"]",
    "tag": "h3",
-   "start": 731.05,
+   "start": 724.5,
    "text": "The Fall: Alaric, Attila, and 476"
   },
   {
    "sel": "[data-r=\"s0p17\"]",
    "tag": "p",
-   "start": 735.89
+   "start": 729.35
   },
   {
    "sel": "[data-r=\"s0p18\"]",
    "tag": "p",
-   "start": 842.34
+   "start": 835.8
   },
   {
    "sel": "[data-r=\"s0p19\"]",
    "tag": "p",
-   "start": 918.83
+   "start": 912.29
   },
   {
    "sel": "[data-r=\"s0p20\"]",
    "tag": "h3",
-   "start": 987.3,
+   "start": 980.75,
    "text": "The Hegira: A New Faith in the Desert"
   },
   {
    "sel": "[data-r=\"s0p21\"]",
    "tag": "p",
-   "start": 991.24
+   "start": 984.7
   },
   {
    "sel": "[data-r=\"s0p22\"]",
    "tag": "p",
-   "start": 1074.61
+   "start": 1068.06
   },
   {
    "sel": "[data-r=\"s0p23\"]",
    "tag": "p",
-   "start": 1153.99
+   "start": 1147.44
   },
   {
    "sel": "[data-r=\"s0p24\"]",
    "tag": "p",
-   "start": 1221.49
+   "start": 1214.94
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 1274.15,
+   "start": 1267.61,
    "text": "Trajan Told Pliny Not to Hunt Christians"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 1278.2
+   "start": 1271.65
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 1282.54
+   "start": 1276.0
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 1287.81
+   "start": 1281.27
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 1307.72
+   "start": 1301.18
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 1344.44
+   "start": 1337.9
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 1353.99
+   "start": 1347.44
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 1364.96
+   "start": 1358.41
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 1373.05
+   "start": 1366.5
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "h3",
-   "start": 1390.36,
+   "start": 1383.81,
    "text": "Polycarp Served Christ for Eighty-Six Years"
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 1394.38
+   "start": 1387.83
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 1398.3
+   "start": 1391.75
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 1406.59
+   "start": 1400.05
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 1424.38
+   "start": 1417.83
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 1448.41
+   "start": 1441.87
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 1460.38
+   "start": 1453.84
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 1471.6
+   "start": 1465.05
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 1478.49
+   "start": 1471.94
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "h3",
-   "start": 1496.27,
+   "start": 1489.72,
    "text": "Nicaea Confessed the Son as Truly God"
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 1500.34
+   "start": 1493.79
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 1503.73
+   "start": 1497.19
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1525.02
+   "start": 1518.48
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1546.78
+   "start": 1540.24
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1564.92
+   "start": 1558.37
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 1575.81
+   "start": 1569.27
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 1587.8
+   "start": 1581.26
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 1594.52
+   "start": 1587.98
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "h3",
-   "start": 1619.03,
+   "start": 1612.48,
    "text": "Patrick Returned to the Land That Enslaved Him"
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1623.12
+   "start": 1616.58
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1626.94
+   "start": 1620.4
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1631.94
+   "start": 1625.39
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1646.27
+   "start": 1639.73
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 1671.33
+   "start": 1664.78
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 1681.59
+   "start": 1675.05
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 1691.08
+   "start": 1684.54
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 1695.35
+   "start": 1688.81
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1714.76,
+   "start": 1708.21,
    "text": "Rome Could Fall, but the City of God Cannot"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1718.9
+   "start": 1712.36
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1722.9
+   "start": 1716.35
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1731.39
+   "start": 1724.85
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1739.66
+   "start": 1733.12
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1749.6
+   "start": 1743.06
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1757.77
+   "start": 1751.23
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1777.03
+   "start": 1770.49
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1807.91
+   "start": 1801.36
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1818.17
+   "start": 1811.63
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1823.29
+   "start": 1816.75
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 1842.42,
+   "start": 1835.88,
    "text": "Favor From a Throne Can Test a Church"
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1846.24
+   "start": 1839.7
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1850.14
+   "start": 1843.59
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1857.33
+   "start": 1850.79
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1867.78
+   "start": 1861.23
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 1874.55
+   "start": 1868.0
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1881.59
+   "start": 1875.05
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1905.1
+   "start": 1898.56
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1927.13
+   "start": 1920.59
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1937.3
+   "start": 1930.75
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1943.59
+   "start": 1937.05
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 1962.58,
+   "start": 1956.03,
    "text": "Monks Who Copied Books Kept Learning Alive"
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1966.65
+   "start": 1960.1
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1970.34
+   "start": 1963.8
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 1981.34
+   "start": 1974.79
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 1986.96
+   "start": 1980.41
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 1993.95
+   "start": 1987.41
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 2000.87
+   "start": 1994.33
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 2018.06
+   "start": 2011.51
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 2044.99
+   "start": 2038.44
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 2054.43
+   "start": 2047.89
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 2064.5
+   "start": 2057.95
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 2069.69
+   "start": 2063.15
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 2090.77
+   "start": 2084.23
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2111.78,
+   "start": 2105.24,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2114.25
+   "start": 2107.71
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 2119.9
+   "start": 2113.35
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 2126.49
+   "start": 2119.95
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2145.42
+   "start": 2138.88
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2151.72
+   "start": 2145.17
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2159.64
+   "start": 2153.09
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 2182.75
+   "start": 2176.2
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2188.69
+   "start": 2182.15
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2197.11
+   "start": 2190.57
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2214.3
+   "start": 2207.75
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2222.87
+   "start": 2216.32
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2232.49
+   "start": 2225.94
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "h3",
-   "start": 2251.52,
+   "start": 2244.97,
    "text": "Read It in Context: Matthew 16:18 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2257.06
+   "start": 2250.52
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2276.5
+   "start": 2269.96
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 2286.79
+   "start": 2280.25
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2295.28
+   "start": 2288.74
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 2309.65
+   "start": 2303.1
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 2327.96
+   "start": 2321.42
   }
  ]
 }

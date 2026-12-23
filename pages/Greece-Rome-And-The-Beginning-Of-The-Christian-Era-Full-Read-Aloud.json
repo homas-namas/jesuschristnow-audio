@@ -1,7 +1,7 @@
 {
  "slug": "greece-rome-and-the-beginning-of-the-christian-era",
  "title": "Greece, Rome and the Beginning of the Christian Era",
- "duration": 2102.42,
+ "duration": 2090.78,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 1217.33
+   "start": 1205.68
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1567.48
+   "start": 1555.84
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1835.11
+   "start": 1823.46
   }
  ],
  "marks": [
@@ -52,532 +52,527 @@
    "start": 42.91
   },
   {
-   "sel": "[data-r=\"s0p5\"]",
+   "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
    "start": 50.85
   },
   {
-   "sel": "[data-r=\"s0p6\"]",
-   "tag": "p",
-   "start": 62.5
-  },
-  {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 153.81
+   "start": 142.17
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "h3",
-   "start": 218.44,
+   "start": 206.8,
    "text": "Persia's Twilight and the Last Books of the Old Testament"
   },
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 223.28
+   "start": 211.64
   },
   {
    "sel": "[data-r=\"s0p10\"]",
    "tag": "p",
-   "start": 295.28
+   "start": 283.63
   },
   {
    "sel": "[data-r=\"s0p11\"]",
    "tag": "p",
-   "start": 385.61
+   "start": 373.96
   },
   {
    "sel": "[data-r=\"s0p12\"]",
    "tag": "h3",
-   "start": 479.11,
+   "start": 467.46,
    "text": "Alexander and the World Made One Language"
   },
   {
    "sel": "[data-r=\"s0p13\"]",
    "tag": "p",
-   "start": 483.33
+   "start": 471.68
   },
   {
    "sel": "[data-r=\"s0p14\"]",
    "tag": "p",
-   "start": 573.33
+   "start": 561.69
   },
   {
    "sel": "[data-r=\"s0p15\"]",
    "tag": "p",
-   "start": 631.88
+   "start": 620.23
   },
   {
    "sel": "[data-r=\"s0p16\"]",
    "tag": "h3",
-   "start": 717.81,
+   "start": 706.16,
    "text": "The Christian Era Begins"
   },
   {
    "sel": "[data-r=\"s0p17\"]",
    "tag": "p",
-   "start": 720.95
+   "start": 709.31
   },
   {
    "sel": "[data-r=\"s0p18\"]",
    "tag": "p",
-   "start": 796.61
+   "start": 784.96
   },
   {
    "sel": "[data-r=\"s0p19\"]",
    "tag": "p",
-   "start": 882.51
+   "start": 870.87
   },
   {
    "sel": "[data-r=\"s0p20\"]",
    "tag": "h3",
-   "start": 1001.65,
+   "start": 990.0,
    "text": "The Edges of the Panel: Parthia, Britain, and the Great Wall"
   },
   {
    "sel": "[data-r=\"s0p21\"]",
    "tag": "p",
-   "start": 1006.54
+   "start": 994.9
   },
   {
    "sel": "[data-r=\"s0p22\"]",
    "tag": "p",
-   "start": 1104.44
+   "start": 1092.79
   },
   {
    "sel": "[data-r=\"s0p23\"]",
    "tag": "p",
-   "start": 1170.73
+   "start": 1159.08
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 1219.32,
+   "start": 1207.68,
    "text": "A Stone at Caesarea Names Pontius Pilate"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 1223.44
+   "start": 1211.8
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 1226.91
+   "start": 1215.27
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 1233.71
+   "start": 1222.06
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 1253.3
+   "start": 1241.65
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 1279.4
+   "start": 1267.76
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 1286.7
+   "start": 1275.05
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 1294.89
+   "start": 1283.25
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 1300.36
+   "start": 1288.72
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "h3",
-   "start": 1314.9,
+   "start": 1303.25,
    "text": "A Roman Historian Recorded Christ's Execution"
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 1319.47
+   "start": 1307.82
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 1322.96
+   "start": 1311.32
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 1329.01
+   "start": 1317.36
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 1346.37
+   "start": 1334.72
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 1362.48
+   "start": 1350.84
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 1372.85
+   "start": 1361.21
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 1377.97
+   "start": 1366.33
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "h3",
-   "start": 1392.44,
+   "start": 1380.79,
    "text": "Rome's Arch Shows the Temple Treasures Carried Off"
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 1396.83
+   "start": 1385.19
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 1400.3
+   "start": 1388.66
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 1409.82
+   "start": 1398.18
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1421.29
+   "start": 1409.65
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1450.42
+   "start": 1438.78
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1459.82
+   "start": 1448.17
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 1466.96
+   "start": 1455.32
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "h3",
-   "start": 1486.25,
+   "start": 1474.6,
    "text": "The Old Testament Was Put Into Greek Before Jesus"
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 1491.12
+   "start": 1479.47
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 1493.64
+   "start": 1481.99
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1499.73
+   "start": 1488.09
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1522.37
+   "start": 1510.72
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1537.0
+   "start": 1525.36
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1545.4
+   "start": 1533.75
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 1552.39
+   "start": 1540.75
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1569.23,
+   "start": 1557.58,
    "text": "Jesus Came When the Time Had Fully Come"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1573.12
+   "start": 1561.48
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1576.92
+   "start": 1565.27
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1582.46
+   "start": 1570.82
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1587.06
+   "start": 1575.41
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1595.6
+   "start": 1583.96
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1602.57
+   "start": 1590.93
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1618.16
+   "start": 1606.52
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1626.38
+   "start": 1614.73
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1632.4
+   "start": 1620.75
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "h3",
-   "start": 1647.76,
+   "start": 1636.11,
    "text": "The Calendar Is a Few Years Off, and That Is Fine"
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1652.2
+   "start": 1640.56
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1655.77
+   "start": 1644.13
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "li",
-   "start": 1659.99
+   "start": 1648.35
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1668.69
+   "start": 1657.04
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1676.93
+   "start": 1665.29
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1684.98
+   "start": 1673.33
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1702.97
+   "start": 1691.32
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1712.71
+   "start": 1701.06
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1718.3
+   "start": 1706.66
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "h3",
-   "start": 1733.66,
+   "start": 1722.02,
    "text": "Three Thousand Believed in the City of the Cross"
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1737.93
+   "start": 1726.29
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1741.7
+   "start": 1730.06
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "li",
-   "start": 1766.09
+   "start": 1754.45
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "li",
-   "start": 1773.11
+   "start": 1761.47
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 1777.93
+   "start": 1766.29
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1785.6
+   "start": 1773.96
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1801.62
+   "start": 1789.97
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1812.08
+   "start": 1800.44
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1819.0
+   "start": 1807.35
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1837.95
+   "start": 1826.31
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1858.89,
+   "start": 1847.24,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1861.36
+   "start": 1849.71
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1866.83
+   "start": 1855.18
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1873.99
+   "start": 1862.35
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1897.93
+   "start": 1886.28
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1905.4
+   "start": 1893.75
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1915.72
+   "start": 1904.07
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1939.28
+   "start": 1927.63
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1946.15
+   "start": 1934.5
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1954.32
+   "start": 1942.67
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1974.68
+   "start": 1963.03
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1980.52
+   "start": 1968.88
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1988.79
+   "start": 1977.15
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "h3",
-   "start": 2011.65,
+   "start": 2000.0,
    "text": "Read It in Context: Galatians 4:4 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2016.92
+   "start": 2005.27
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2033.76
+   "start": 2022.11
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 2046.72
+   "start": 2035.07
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2058.03
+   "start": 2046.39
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 2072.85
+   "start": 2061.2
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 2087.04
+   "start": 2075.39
   }
  ]
 }

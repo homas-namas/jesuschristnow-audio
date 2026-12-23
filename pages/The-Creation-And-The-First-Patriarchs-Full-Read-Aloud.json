@@ -1,7 +1,7 @@
 {
  "slug": "the-creation-and-the-first-patriarchs",
  "title": "The Creation and the First Patriarchs",
- "duration": 2161.67,
+ "duration": 2150.03,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 1204.13
+   "start": 1192.49
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1587.56
+   "start": 1575.92
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1912.6
+   "start": 1900.96
   }
  ],
  "marks": [
@@ -52,568 +52,563 @@
    "start": 36.38
   },
   {
-   "sel": "[data-r=\"s0p5\"]",
+   "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
    "start": 46.6
   },
   {
-   "sel": "[data-r=\"s0p6\"]",
-   "tag": "p",
-   "start": 58.25
-  },
-  {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 130.66
+   "start": 119.01
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "h3",
-   "start": 191.53,
+   "start": 179.88,
    "text": "How to Read This Chart"
   },
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 194.45
+   "start": 182.8
   },
   {
    "sel": "[data-r=\"s0p10\"]",
    "tag": "p",
-   "start": 263.15
+   "start": 251.5
   },
   {
    "sel": "[data-r=\"s0p11\"]",
    "tag": "p",
-   "start": 317.24
+   "start": 305.6
   },
   {
    "sel": "[data-r=\"s0p12\"]",
    "tag": "h3",
-   "start": 386.01,
+   "start": 374.36,
    "text": "In the Beginning, God"
   },
   {
    "sel": "[data-r=\"s0p13\"]",
    "tag": "p",
-   "start": 388.85
+   "start": 377.21
   },
   {
    "sel": "[data-r=\"s0p14\"]",
    "tag": "p",
-   "start": 447.35
+   "start": 435.7
   },
   {
    "sel": "[data-r=\"s0p15\"]",
    "tag": "p",
-   "start": 497.47
+   "start": 485.83
   },
   {
    "sel": "[data-r=\"s0p16\"]",
    "tag": "h3",
-   "start": 539.97,
+   "start": 528.33,
    "text": "The First Family and the First Promise"
   },
   {
    "sel": "[data-r=\"s0p17\"]",
    "tag": "p",
-   "start": 543.72
+   "start": 532.07
   },
   {
    "sel": "[data-r=\"s0p18\"]",
    "tag": "p",
-   "start": 601.66
+   "start": 590.02
   },
   {
    "sel": "[data-r=\"s0p19\"]",
    "tag": "p",
-   "start": 664.79
+   "start": 653.15
   },
   {
    "sel": "[data-r=\"s0p20\"]",
    "tag": "h3",
-   "start": 746.31,
+   "start": 734.67,
    "text": "Two Lines, Two Directions"
   },
   {
    "sel": "[data-r=\"s0p21\"]",
    "tag": "p",
-   "start": 749.48
+   "start": 737.84
   },
   {
    "sel": "[data-r=\"s0p22\"]",
    "tag": "p",
-   "start": 827.18
+   "start": 815.54
   },
   {
    "sel": "[data-r=\"s0p23\"]",
    "tag": "p",
-   "start": 886.38
+   "start": 874.73
   },
   {
    "sel": "[data-r=\"s0p24\"]",
    "tag": "h3",
-   "start": 949.89,
+   "start": 938.24,
    "text": "Adam's Long Life and the Shape of the Panel"
   },
   {
    "sel": "[data-r=\"s0p25\"]",
    "tag": "p",
-   "start": 953.98
+   "start": 942.34
   },
   {
    "sel": "[data-r=\"s0p26\"]",
    "tag": "p",
-   "start": 1033.56
+   "start": 1021.92
   },
   {
    "sel": "[data-r=\"s0p27\"]",
    "tag": "p",
-   "start": 1097.8
+   "start": 1086.15
   },
   {
    "sel": "[data-r=\"s0p28\"]",
    "tag": "p",
-   "start": 1158.28
+   "start": 1146.64
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 1206.13,
+   "start": 1194.48,
    "text": "God Speaks First in the Bible's History"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 1209.92
+   "start": 1198.28
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 1214.24
+   "start": 1202.6
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 1223.71
+   "start": 1212.07
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 1242.72
+   "start": 1231.08
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 1259.31
+   "start": 1247.66
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 1267.92
+   "start": 1256.28
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 1273.54
+   "start": 1261.9
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "h3",
-   "start": 1296.27,
+   "start": 1284.63,
    "text": "Every Person Bears the Image of God"
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 1300.22
+   "start": 1288.57
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 1304.26
+   "start": 1292.62
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 1313.83
+   "start": 1302.19
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 1330.52
+   "start": 1318.88
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 1353.88
+   "start": 1342.24
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 1366.27
+   "start": 1354.63
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 1370.32
+   "start": 1358.67
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 1390.1,
+   "start": 1378.45,
    "text": "The First Promise of a Rescuer"
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 1393.59
+   "start": 1381.95
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 1397.59
+   "start": 1385.94
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 1408.81
+   "start": 1397.16
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 1427.02
+   "start": 1415.37
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1446.45
+   "start": 1434.81
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1459.59
+   "start": 1447.95
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1467.66
+   "start": 1456.02
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "h3",
-   "start": 1489.47,
+   "start": 1477.83,
    "text": "Abel Was the First to Die for His Faith"
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 1493.34
+   "start": 1481.7
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 1497.66
+   "start": 1486.02
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 1503.91
+   "start": 1492.26
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1522.72
+   "start": 1511.07
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1546.12
+   "start": 1534.48
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1556.09
+   "start": 1544.44
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1561.96
+   "start": 1550.31
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1589.31,
+   "start": 1577.66,
    "text": "History Has an Author"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1592.38
+   "start": 1580.73
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1595.7
+   "start": 1584.05
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1600.57
+   "start": 1588.92
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1606.44
+   "start": 1594.79
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1613.78
+   "start": 1602.14
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1618.4
+   "start": 1606.76
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1632.71
+   "start": 1621.07
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1651.94
+   "start": 1640.3
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1662.71
+   "start": 1651.06
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1669.1
+   "start": 1657.46
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 1690.26,
+   "start": 1678.61,
    "text": "Two Family Lines Walk Opposite Ways"
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1694.33
+   "start": 1682.68
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1699.4
+   "start": 1687.75
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1703.87
+   "start": 1692.22
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1710.01
+   "start": 1698.37
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 1716.68
+   "start": 1705.04
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1723.98
+   "start": 1712.33
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1744.11
+   "start": 1732.47
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1763.82
+   "start": 1752.18
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1775.83
+   "start": 1764.19
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1782.23
+   "start": 1770.58
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 1801.11,
+   "start": 1789.46,
    "text": "Great Skill Cannot Fix a Heart"
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1804.48
+   "start": 1792.83
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1809.3
+   "start": 1797.65
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 1818.27
+   "start": 1806.62
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 1823.49
+   "start": 1811.84
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 1827.96
+   "start": 1816.31
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1833.28
+   "start": 1821.63
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1856.33
+   "start": 1844.69
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1873.59
+   "start": 1861.95
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1885.98
+   "start": 1874.33
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1890.77
+   "start": 1879.13
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1915.45
+   "start": 1903.8
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1935.93,
+   "start": 1924.29,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1938.4
+   "start": 1926.76
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1943.85
+   "start": 1932.2
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1951.27
+   "start": 1939.62
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1972.35
+   "start": 1960.71
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1978.85
+   "start": 1967.2
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1986.84
+   "start": 1975.2
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 2003.55
+   "start": 1991.91
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2010.05
+   "start": 1998.4
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2018.69
+   "start": 2007.05
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2035.8
+   "start": 2024.16
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2041.57
+   "start": 2029.93
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2049.52
+   "start": 2037.87
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "h3",
-   "start": 2068.28,
+   "start": 2056.63,
    "text": "Read It in Context: Genesis 1:1 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2073.45
+   "start": 2061.8
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2088.34
+   "start": 2076.69
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 2101.85
+   "start": 2090.2
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2113.39
+   "start": 2101.74
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 2127.25
+   "start": 2115.61
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 2146.28
+   "start": 2134.64
   }
  ]
 }

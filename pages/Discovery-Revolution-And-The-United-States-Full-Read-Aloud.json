@@ -1,7 +1,7 @@
 {
  "slug": "discovery-revolution-and-the-united-states",
  "title": "Discovery, Revolution and the United States",
- "duration": 2613.45,
+ "duration": 2601.78,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 1513.7
+   "start": 1502.03
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1966.76
+   "start": 1955.09
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2351.95
+   "start": 2340.28
   }
  ],
  "marks": [
@@ -52,593 +52,588 @@
    "start": 24.72
   },
   {
-   "sel": "[data-r=\"s0p5\"]",
+   "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
    "start": 33.87
   },
   {
-   "sel": "[data-r=\"s0p6\"]",
-   "tag": "p",
-   "start": 45.53
-  },
-  {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 159.42
+   "start": 147.75
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "h3",
-   "start": 228.03,
+   "start": 216.36,
    "text": "The Press, the Compass, and the New World"
   },
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 231.75
+   "start": 220.08
   },
   {
    "sel": "[data-r=\"s0p10\"]",
    "tag": "p",
-   "start": 303.72
+   "start": 292.05
   },
   {
    "sel": "[data-r=\"s0p11\"]",
    "tag": "p",
-   "start": 401.75
+   "start": 390.08
   },
   {
    "sel": "[data-r=\"s0p12\"]",
    "tag": "h3",
-   "start": 479.12,
+   "start": 467.45,
    "text": "The Reformation: Luther at Worms"
   },
   {
    "sel": "[data-r=\"s0p13\"]",
    "tag": "p",
-   "start": 482.81
+   "start": 471.14
   },
   {
    "sel": "[data-r=\"s0p14\"]",
    "tag": "p",
-   "start": 574.7
+   "start": 563.03
   },
   {
    "sel": "[data-r=\"s0p15\"]",
    "tag": "p",
-   "start": 665.51
+   "start": 653.84
   },
   {
    "sel": "[data-r=\"s0p16\"]",
    "tag": "h3",
-   "start": 735.18,
+   "start": 723.51,
    "text": "Revolution: Paris, Waterloo, and the Remaking of Politics"
   },
   {
    "sel": "[data-r=\"s0p17\"]",
    "tag": "p",
-   "start": 740.47
+   "start": 728.8
   },
   {
    "sel": "[data-r=\"s0p18\"]",
    "tag": "p",
-   "start": 836.03
+   "start": 824.36
   },
   {
    "sel": "[data-r=\"s0p19\"]",
    "tag": "p",
-   "start": 922.67
+   "start": 911.0
   },
   {
    "sel": "[data-r=\"s0p20\"]",
    "tag": "h3",
-   "start": 994.41,
+   "start": 982.74,
    "text": "The United States: The Panel's Last Nation"
   },
   {
    "sel": "[data-r=\"s0p21\"]",
    "tag": "p",
-   "start": 998.65
+   "start": 986.98
   },
   {
    "sel": "[data-r=\"s0p22\"]",
    "tag": "p",
-   "start": 1078.32
+   "start": 1066.65
   },
   {
    "sel": "[data-r=\"s0p23\"]",
    "tag": "p",
-   "start": 1169.1
+   "start": 1157.43
   },
   {
    "sel": "[data-r=\"s0p24\"]",
    "tag": "h3",
-   "start": 1237.51,
+   "start": 1225.84,
    "text": "The Whole Chart in One View"
   },
   {
    "sel": "[data-r=\"s0p25\"]",
    "tag": "p",
-   "start": 1240.78
+   "start": 1229.11
   },
   {
    "sel": "[data-r=\"s0p26\"]",
    "tag": "p",
-   "start": 1320.77
+   "start": 1309.1
   },
   {
    "sel": "[data-r=\"s0p27\"]",
    "tag": "p",
-   "start": 1389.78
+   "start": 1378.11
   },
   {
    "sel": "[data-r=\"s0p28\"]",
    "tag": "p",
-   "start": 1462.97
+   "start": 1451.3
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 1515.69,
+   "start": 1504.02,
    "text": "Gutenberg's First Great Book Was the Bible"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 1519.81
+   "start": 1508.14
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 1523.06
+   "start": 1511.39
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 1534.45
+   "start": 1522.78
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 1560.56
+   "start": 1548.89
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 1577.54
+   "start": 1565.87
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 1587.29
+   "start": 1575.62
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 1598.1
+   "start": 1586.43
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 1603.22
+   "start": 1591.55
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "h3",
-   "start": 1615.34,
+   "start": 1603.67,
    "text": "Luther Said His Conscience Was Captive to God's Word"
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 1620.01
+   "start": 1608.34
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 1623.93
+   "start": 1612.26
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 1641.3
+   "start": 1629.63
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 1660.38
+   "start": 1648.71
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 1694.68
+   "start": 1683.01
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 1703.78
+   "start": 1692.11
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 1714.49
+   "start": 1702.82
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 1719.26
+   "start": 1707.59
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "h3",
-   "start": 1736.72,
+   "start": 1725.05,
    "text": "Tyndale Died to Put the Bible in English"
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 1740.67
+   "start": 1729.0
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 1743.49
+   "start": 1731.82
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1756.81
+   "start": 1745.14
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1781.04
+   "start": 1769.37
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1807.99
+   "start": 1796.32
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 1819.26
+   "start": 1807.59
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 1832.32
+   "start": 1820.65
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 1838.99
+   "start": 1827.32
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "h3",
-   "start": 1858.58,
+   "start": 1846.91,
    "text": "Wilberforce Fought the Slave Trade for Twenty Years"
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1863.02
+   "start": 1851.35
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1867.07
+   "start": 1855.4
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1874.86
+   "start": 1863.19
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1902.32
+   "start": 1890.65
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 1920.44
+   "start": 1908.77
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 1931.26
+   "start": 1919.59
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 1942.08
+   "start": 1930.41
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 1947.12
+   "start": 1935.45
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1968.5,
+   "start": 1956.83,
    "text": "A People Who Read the Bible Can Test Their Teachers"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1972.87
+   "start": 1961.2
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1976.84
+   "start": 1965.17
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1982.41
+   "start": 1970.74
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1988.96
+   "start": 1977.29
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1996.1
+   "start": 1984.43
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 2002.95
+   "start": 1991.28
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 2018.01
+   "start": 2006.34
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 2037.57
+   "start": 2025.9
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 2046.03
+   "start": 2034.36
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 2051.45
+   "start": 2039.78
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 2068.79,
+   "start": 2057.12,
    "text": "Lincoln Saw Judgment Falling on Both Sides"
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 2072.96
+   "start": 2061.29
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 2076.7
+   "start": 2065.03
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 2095.79
+   "start": 2084.12
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 2103.94
+   "start": 2092.27
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 2111.61
+   "start": 2099.94
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 2119.03
+   "start": 2107.36
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 2144.06
+   "start": 2132.39
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 2168.87
+   "start": 2157.2
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 2182.85
+   "start": 2171.18
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 2188.47
+   "start": 2176.8
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 2209.52,
+   "start": 2197.85,
    "text": "The God Who Counts the Stars Is Not Afraid of Telescopes"
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 2214.54
+   "start": 2202.87
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 2219.24
+   "start": 2207.57
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 2232.91
+   "start": 2221.24
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 2240.4
+   "start": 2228.73
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 2248.87
+   "start": 2237.2
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 2257.62
+   "start": 2245.95
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 2283.53
+   "start": 2271.86
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 2302.19
+   "start": 2290.52
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 2320.15
+   "start": 2308.48
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 2328.72
+   "start": 2317.05
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 2334.31
+   "start": 2322.64
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 2354.79
+   "start": 2343.12
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2375.48,
+   "start": 2363.81,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2377.95
+   "start": 2366.28
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 2384.04
+   "start": 2372.37
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 2392.09
+   "start": 2380.42
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2415.15
+   "start": 2403.48
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2421.17
+   "start": 2409.5
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2431.21
+   "start": 2419.54
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 2448.97
+   "start": 2437.3
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2455.99
+   "start": 2444.32
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2463.31
+   "start": 2451.64
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2488.57
+   "start": 2476.9
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2495.61
+   "start": 2483.94
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2502.06
+   "start": 2490.39
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "h3",
-   "start": 2522.99,
+   "start": 2511.32,
    "text": "Read It in Context: Romans 1:17 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2528.41
+   "start": 2516.74
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2546.0
+   "start": 2534.33
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 2556.29
+   "start": 2544.62
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2565.46
+   "start": 2553.79
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 2580.3
+   "start": 2568.63
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 2598.06
+   "start": 2586.39
   }
  ]
 }

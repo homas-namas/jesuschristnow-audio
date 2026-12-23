@@ -1,7 +1,7 @@
 {
  "slug": "the-patriarchs-before-the-flood",
  "title": "The Patriarchs Before the Flood",
- "duration": 2091.64,
+ "duration": 2084.82,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 1071.72
+   "start": 1064.9
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1465.52
+   "start": 1458.7
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1814.4
+   "start": 1807.58
   }
  ],
  "marks": [
@@ -52,568 +52,563 @@
    "start": 34.01
   },
   {
-   "sel": "[data-r=\"s0p5\"]",
+   "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
    "start": 43.45
   },
   {
-   "sel": "[data-r=\"s0p6\"]",
-   "tag": "p",
-   "start": 50.27
-  },
-  {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 101.7
+   "start": 94.88
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "h3",
-   "start": 163.57,
+   "start": 156.75,
    "text": "Lives That Overlap: The Chain of Witnesses"
   },
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 167.91
+   "start": 161.09
   },
   {
    "sel": "[data-r=\"s0p10\"]",
    "tag": "p",
-   "start": 242.84
+   "start": 236.02
   },
   {
    "sel": "[data-r=\"s0p11\"]",
    "tag": "p",
-   "start": 312.77
+   "start": 305.95
   },
   {
    "sel": "[data-r=\"s0p12\"]",
    "tag": "h3",
-   "start": 361.77,
+   "start": 354.95,
    "text": "Enoch, Who Walked With God"
   },
   {
    "sel": "[data-r=\"s0p13\"]",
    "tag": "p",
-   "start": 364.77
+   "start": 357.95
   },
   {
    "sel": "[data-r=\"s0p14\"]",
    "tag": "p",
-   "start": 423.91
+   "start": 417.09
   },
   {
    "sel": "[data-r=\"s0p15\"]",
    "tag": "p",
-   "start": 476.2
+   "start": 469.38
   },
   {
    "sel": "[data-r=\"s0p16\"]",
    "tag": "h3",
-   "start": 515.25,
+   "start": 508.43,
    "text": "The Chart Admits the Argument: Six Ways to Count Creation"
   },
   {
    "sel": "[data-r=\"s0p17\"]",
    "tag": "p",
-   "start": 520.37
+   "start": 513.55
   },
   {
    "sel": "[data-r=\"s0p18\"]",
    "tag": "p",
-   "start": 592.99
+   "start": 586.17
   },
   {
    "sel": "[data-r=\"s0p19\"]",
    "tag": "p",
-   "start": 653.03
+   "start": 646.21
   },
   {
    "sel": "[data-r=\"s0p20\"]",
    "tag": "h3",
-   "start": 699.78,
+   "start": 692.96,
    "text": "The World Begins to Stir at the Edges"
   },
   {
    "sel": "[data-r=\"s0p21\"]",
    "tag": "p",
-   "start": 703.53
+   "start": 696.71
   },
   {
    "sel": "[data-r=\"s0p22\"]",
    "tag": "p",
-   "start": 756.0
+   "start": 749.18
   },
   {
    "sel": "[data-r=\"s0p23\"]",
    "tag": "p",
-   "start": 810.15
+   "start": 803.33
   },
   {
    "sel": "[data-r=\"s0p24\"]",
    "tag": "h3",
-   "start": 869.38,
+   "start": 862.56,
    "text": "A World Filling With Violence"
   },
   {
    "sel": "[data-r=\"s0p25\"]",
    "tag": "p",
-   "start": 872.72
+   "start": 865.9
   },
   {
    "sel": "[data-r=\"s0p26\"]",
    "tag": "p",
-   "start": 926.97
+   "start": 920.15
   },
   {
    "sel": "[data-r=\"s0p27\"]",
    "tag": "p",
-   "start": 976.99
+   "start": 970.17
   },
   {
    "sel": "[data-r=\"s0p28\"]",
    "tag": "p",
-   "start": 1025.92
+   "start": 1019.1
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 1073.71,
+   "start": 1066.89,
    "text": "Genesis 5 Counts the Years Like a Record"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 1078.03
+   "start": 1071.21
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 1082.9
+   "start": 1076.08
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 1092.47
+   "start": 1085.65
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 1112.41
+   "start": 1105.59
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 1140.36
+   "start": 1133.54
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 1154.18
+   "start": 1147.36
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 1158.75
+   "start": 1151.93
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "h3",
-   "start": 1178.1,
+   "start": 1171.28,
    "text": "Enoch Was Taken Without Dying"
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 1181.45
+   "start": 1174.63
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 1185.47
+   "start": 1178.65
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 1192.11
+   "start": 1185.29
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 1210.62
+   "start": 1203.8
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 1232.31
+   "start": 1225.49
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 1241.6
+   "start": 1234.78
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 1247.25
+   "start": 1240.43
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 1265.68,
+   "start": 1258.86,
    "text": "The Rosetta Stone Unlocked Egypt's Writing"
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 1269.38
+   "start": 1262.56
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 1273.45
+   "start": 1266.63
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 1285.32
+   "start": 1278.5
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 1308.2
+   "start": 1301.38
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1326.56
+   "start": 1319.74
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1343.92
+   "start": 1337.1
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1348.89
+   "start": 1342.07
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "h3",
-   "start": 1364.65,
+   "start": 1357.83,
    "text": "Writing Grew From Pictures Into Letters"
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 1368.57
+   "start": 1361.75
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 1371.79
+   "start": 1364.97
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 1379.11
+   "start": 1372.29
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1405.89
+   "start": 1399.07
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1419.93
+   "start": 1413.11
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1437.02
+   "start": 1430.2
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1442.61
+   "start": 1435.79
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1467.26,
+   "start": 1460.44,
    "text": "A Few Long Lives Make a Short Chain"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1471.01
+   "start": 1464.19
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1474.45
+   "start": 1467.63
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1482.3
+   "start": 1475.48
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1493.17
+   "start": 1486.35
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1503.66
+   "start": 1496.84
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1511.58
+   "start": 1504.76
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1536.92
+   "start": 1530.1
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1557.45
+   "start": 1550.63
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1574.47
+   "start": 1567.65
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1580.99
+   "start": 1574.17
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 1598.87,
+   "start": 1592.05,
    "text": "Long Lives Magnify What Is in the Heart"
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1602.82
+   "start": 1596.0
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1607.64
+   "start": 1600.82
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1613.01
+   "start": 1606.19
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1618.4
+   "start": 1611.58
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 1624.15
+   "start": 1617.33
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1632.24
+   "start": 1625.42
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1651.53
+   "start": 1644.71
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1668.34
+   "start": 1661.52
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1677.0
+   "start": 1670.18
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1682.45
+   "start": 1675.63
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 1698.55,
+   "start": 1691.73,
    "text": "Printing the Other Numbers Builds Trust"
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1702.22
+   "start": 1695.4
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1705.37
+   "start": 1698.55
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 1711.71
+   "start": 1704.89
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 1719.51
+   "start": 1712.69
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 1726.15
+   "start": 1719.33
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1732.3
+   "start": 1725.48
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1758.43
+   "start": 1751.61
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1774.81
+   "start": 1767.99
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1786.28
+   "start": 1779.46
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1791.75
+   "start": 1784.93
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1817.25
+   "start": 1810.43
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1838.28,
+   "start": 1831.46,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1840.75
+   "start": 1833.93
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1846.85
+   "start": 1840.03
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1855.27
+   "start": 1848.45
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1876.5
+   "start": 1869.68
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1882.4
+   "start": 1875.58
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1892.19
+   "start": 1885.37
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1915.53
+   "start": 1908.71
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1923.27
+   "start": 1916.45
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1931.89
+   "start": 1925.07
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1952.23
+   "start": 1945.41
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1959.05
+   "start": 1952.23
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1969.64
+   "start": 1962.82
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "h3",
-   "start": 1992.1,
+   "start": 1985.28,
    "text": "Read It in Context: Genesis 5:24 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1997.62
+   "start": 1990.8
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2014.33
+   "start": 2007.51
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 2027.82
+   "start": 2021.0
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2042.16
+   "start": 2035.34
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 2060.39
+   "start": 2053.57
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 2076.26
+   "start": 2069.44
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "slug": "sharia-law",
  "title": "Sharia Law",
- "duration": 2816.23,
+ "duration": 2814.28,
  "sections": [
   {
    "heading": null,
@@ -16,17 +16,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1722.03
+   "start": 1720.09
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2134.2
+   "start": 2132.25
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s4\"]",
-   "start": 2493.49
+   "start": 2491.55
   }
  ],
  "marks": [
@@ -387,479 +387,473 @@
    "start": 1697.8
   },
   {
-   "sel": "[data-r=\"s1p47\"]",
-   "tag": "h3",
-   "start": 1719.49,
-   "text": "Sources"
-  },
-  {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1724.03,
+   "start": 1722.08,
    "text": "The Supremacy Claim Written in the Quran"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1727.92
+   "start": 1725.98
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1735.64
+   "start": 1733.7
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1742.89
+   "start": 1740.94
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1759.35
+   "start": 1757.41
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1777.84
+   "start": 1775.9
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1787.66
+   "start": 1785.71
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1795.3
+   "start": 1793.36
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "h3",
-   "start": 1832.45,
+   "start": 1830.51,
    "text": "Neutral Monitors Count What Sharia Does With Power"
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "p",
-   "start": 1837.17
+   "start": 1835.23
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "p",
-   "start": 1841.62
+   "start": 1839.67
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1847.74
+   "start": 1845.79
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1877.24
+   "start": 1875.3
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1897.11
+   "start": 1895.16
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1902.08
+   "start": 1900.13
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1909.92
+   "start": 1907.97
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "h3",
-   "start": 1942.85,
+   "start": 1940.9,
    "text": "Europe's Own Governments Record the Parallel Order"
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1947.44
+   "start": 1945.5
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1951.14
+   "start": 1949.19
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1955.38
+   "start": 1953.44
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1972.1
+   "start": 1970.15
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1993.65
+   "start": 1991.71
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 2000.57
+   "start": 1998.63
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 2005.34
+   "start": 2003.4
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "h3",
-   "start": 2040.74,
+   "start": 2038.8,
    "text": "A Mayor Told a Resident He Was Not Welcome"
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 2044.94
+   "start": 2042.99
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 2050.28
+   "start": 2048.34
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 2056.0
+   "start": 2054.06
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 2079.36
+   "start": 2077.42
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 2089.13
+   "start": 2087.19
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 2095.2
+   "start": 2093.26
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 2101.25
+   "start": 2099.3
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2135.94,
+   "start": 2134.0,
    "text": "Two Final Authorities Cannot Both Be Final"
   },
   {
    "sel": "[data-r=\"s3p2\"]",
    "tag": "p",
-   "start": 2140.21
+   "start": 2138.27
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2143.03
+   "start": 2141.09
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "li",
-   "start": 2149.93
+   "start": 2147.98
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "li",
-   "start": 2157.6
+   "start": 2155.65
   },
   {
    "sel": "[data-r=\"s3p6\"]",
    "tag": "li",
-   "start": 2165.69
+   "start": 2163.75
   },
   {
    "sel": "[data-r=\"s3p7\"]",
    "tag": "p",
-   "start": 2170.79
+   "start": 2168.84
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2180.4
+   "start": 2178.46
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2202.34
+   "start": 2200.39
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2209.73
+   "start": 2207.79
   },
   {
    "sel": "[data-r=\"s3p11\"]",
    "tag": "p",
-   "start": 2217.05
+   "start": 2215.11
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "h3",
-   "start": 2241.58,
+   "start": 2239.64,
    "text": "Accommodation Moves in Only One Direction"
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2245.72
+   "start": 2243.78
   },
   {
    "sel": "[data-r=\"s3p16\"]",
    "tag": "p",
-   "start": 2249.05
+   "start": 2247.1
   },
   {
    "sel": "[data-r=\"s3p17\"]",
    "tag": "li",
-   "start": 2255.76
+   "start": 2253.82
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "li",
-   "start": 2260.41
+   "start": 2258.47
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "li",
-   "start": 2268.2
+   "start": 2266.26
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2273.95
+   "start": 2272.01
   },
   {
    "sel": "[data-r=\"s3p21\"]",
    "tag": "p",
-   "start": 2293.35
+   "start": 2291.4
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "p",
-   "start": 2320.13
+   "start": 2318.18
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2324.75
+   "start": 2322.8
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2332.22
+   "start": 2330.27
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "h3",
-   "start": 2361.92,
+   "start": 2359.98,
    "text": "A System Is Known by What It Does With Power"
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2366.14
+   "start": 2364.2
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2370.19
+   "start": 2368.24
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "li",
-   "start": 2376.88
+   "start": 2374.94
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "li",
-   "start": 2384.05
+   "start": 2382.11
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "li",
-   "start": 2390.27
+   "start": 2388.33
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2397.27
+   "start": 2395.32
   },
   {
    "sel": "[data-r=\"s3p34\"]",
    "tag": "p",
-   "start": 2422.63
+   "start": 2420.68
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2438.41
+   "start": 2436.47
   },
   {
    "sel": "[data-r=\"s3p36\"]",
    "tag": "p",
-   "start": 2447.4
+   "start": 2445.46
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2455.07
+   "start": 2453.13
   },
   {
    "sel": "[data-r=\"s4p0\"]",
    "tag": "p",
-   "start": 2496.34
+   "start": 2494.39
   },
   {
    "sel": "[data-r=\"s4p1\"]",
    "tag": "h3",
-   "start": 2515.85,
+   "start": 2513.9,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s4p3\"]",
    "tag": "p",
-   "start": 2518.32
+   "start": 2516.37
   },
   {
    "sel": "[data-r=\"s4p4\"]",
    "tag": "p",
-   "start": 2526.24
+   "start": 2524.29
   },
   {
    "sel": "[data-r=\"s4p5\"]",
    "tag": "p",
-   "start": 2532.53
+   "start": 2530.59
   },
   {
    "sel": "[data-r=\"s4p8\"]",
    "tag": "p",
-   "start": 2553.37
+   "start": 2551.42
   },
   {
    "sel": "[data-r=\"s4p9\"]",
    "tag": "p",
-   "start": 2559.86
+   "start": 2557.92
   },
   {
    "sel": "[data-r=\"s4p10\"]",
    "tag": "p",
-   "start": 2565.96
+   "start": 2564.01
   },
   {
    "sel": "[data-r=\"s4p13\"]",
    "tag": "p",
-   "start": 2586.89
+   "start": 2584.95
   },
   {
    "sel": "[data-r=\"s4p14\"]",
    "tag": "p",
-   "start": 2592.99
+   "start": 2591.04
   },
   {
    "sel": "[data-r=\"s4p15\"]",
    "tag": "p",
-   "start": 2599.68
+   "start": 2597.74
   },
   {
    "sel": "[data-r=\"s4p18\"]",
    "tag": "p",
-   "start": 2620.12
+   "start": 2618.17
   },
   {
    "sel": "[data-r=\"s4p19\"]",
    "tag": "p",
-   "start": 2627.16
+   "start": 2625.22
   },
   {
    "sel": "[data-r=\"s4p20\"]",
    "tag": "p",
-   "start": 2632.43
+   "start": 2630.49
   },
   {
    "sel": "[data-r=\"s4p23\"]",
    "tag": "p",
-   "start": 2649.49
+   "start": 2647.55
   },
   {
    "sel": "[data-r=\"s4p24\"]",
    "tag": "p",
-   "start": 2656.51
+   "start": 2654.57
   },
   {
    "sel": "[data-r=\"s4p25\"]",
    "tag": "p",
-   "start": 2664.48
+   "start": 2662.54
   },
   {
    "sel": "[data-r=\"s4p28\"]",
    "tag": "p",
-   "start": 2682.89
+   "start": 2680.95
   },
   {
    "sel": "[data-r=\"s4p29\"]",
    "tag": "p",
-   "start": 2689.19
+   "start": 2687.24
   },
   {
    "sel": "[data-r=\"s4p30\"]",
    "tag": "p",
-   "start": 2696.71
+   "start": 2694.76
   },
   {
    "sel": "[data-r=\"s4p32\"]",
    "tag": "h3",
-   "start": 2711.8,
+   "start": 2709.85,
    "text": "Read It in Context: Matthew 22:21 (BSB)"
   },
   {
    "sel": "[data-r=\"s4p33\"]",
    "tag": "p",
-   "start": 2717.52
+   "start": 2715.57
   },
   {
    "sel": "[data-r=\"s4p35\"]",
    "tag": "p",
-   "start": 2732.96
+   "start": 2731.01
   },
   {
    "sel": "[data-r=\"s4p37\"]",
    "tag": "p",
-   "start": 2747.04
+   "start": 2745.1
   },
   {
    "sel": "[data-r=\"s4p39\"]",
    "tag": "p",
-   "start": 2760.33
+   "start": 2758.38
   },
   {
    "sel": "[data-r=\"s4p41\"]",
    "tag": "p",
-   "start": 2781.54
+   "start": 2779.59
   },
   {
    "sel": "[data-r=\"s4p42\"]",
    "tag": "p",
-   "start": 2800.84
+   "start": 2798.9
   }
  ]
 }
