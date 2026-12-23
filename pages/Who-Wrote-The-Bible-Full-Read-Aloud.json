@@ -1,0 +1,645 @@
+{
+ "slug": "who-wrote-the-bible",
+ "title": "Who wrote the Bible?",
+ "duration": 2127.73,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 395.26
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1100.37
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1839.92
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "Who wrote the Bible?"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 2.72
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 51.83
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 109.7
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 159.14
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 208.03
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 255.62
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 306.46
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "p",
+   "start": 355.16
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 397.25,
+   "text": "The Bible Is a Library Written Over About 1,500 Years"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 403.5
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 406.89
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 419.64
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 465.46
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 502.77
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 522.73
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 552.45
+  },
+  {
+   "sel": "[data-r=\"s1p9\"]",
+   "tag": "p",
+   "start": 557.85
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "h3",
+   "start": 579.73,
+   "text": "The Bible Shows Real People Writing It"
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 583.48
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 588.05
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 592.52
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 643.9
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 690.04
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 720.37
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "p",
+   "start": 738.37
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "p",
+   "start": 743.42
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "h3",
+   "start": 768.8,
+   "text": "The Early Church Named the Gospel Writers"
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 772.79
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 775.81
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 787.08
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 832.63
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 870.7
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 905.43
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 910.65
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "h3",
+   "start": 932.48,
+   "text": "Jesus Said the Whole Bible Is About Him"
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 936.5
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 939.77
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 949.89
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 993.22
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 1045.61
+  },
+  {
+   "sel": "[data-r=\"s1p39\"]",
+   "tag": "p",
+   "start": 1073.61
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "p",
+   "start": 1079.31
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1102.11,
+   "text": "Unity Across Many Writers Points to One Author"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1106.53
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1110.45
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 1116.02
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 1121.89
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 1130.96
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "li",
+   "start": 1136.93
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1141.85
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1168.26
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1214.87
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "p",
+   "start": 1234.78
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 1256.09
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "p",
+   "start": 1260.51
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "h3",
+   "start": 1283.72,
+   "text": "Human Writers and a Divine Author Can Both Be True"
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1288.46
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 1291.46
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "li",
+   "start": 1304.5
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "li",
+   "start": 1310.07
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "li",
+   "start": 1317.11
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "li",
+   "start": 1321.86
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 1328.13
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 1358.44
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 1413.61
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 1434.84
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 1450.41
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 1455.63
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "h3",
+   "start": 1473.36,
+   "text": "Writers Close to Jesus Are the Best Witnesses"
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "p",
+   "start": 1477.86
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 1480.9
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "li",
+   "start": 1485.87
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "li",
+   "start": 1491.84
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "li",
+   "start": 1498.64
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "li",
+   "start": 1504.26
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 1509.48
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 1539.7
+  },
+  {
+   "sel": "[data-r=\"s2p39\"]",
+   "tag": "p",
+   "start": 1602.52
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "p",
+   "start": 1623.42
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 1627.37
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "h3",
+   "start": 1651.5,
+   "text": "A God Who Wants to Be Known Would Give a Written Word"
+  },
+  {
+   "sel": "[data-r=\"s2p45\"]",
+   "tag": "p",
+   "start": 1656.2
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "p",
+   "start": 1659.04
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "li",
+   "start": 1666.89
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "li",
+   "start": 1671.96
+  },
+  {
+   "sel": "[data-r=\"s2p49\"]",
+   "tag": "li",
+   "start": 1678.63
+  },
+  {
+   "sel": "[data-r=\"s2p50\"]",
+   "tag": "li",
+   "start": 1684.35
+  },
+  {
+   "sel": "[data-r=\"s2p51\"]",
+   "tag": "p",
+   "start": 1691.99
+  },
+  {
+   "sel": "[data-r=\"s2p52\"]",
+   "tag": "p",
+   "start": 1722.04
+  },
+  {
+   "sel": "[data-r=\"s2p53\"]",
+   "tag": "p",
+   "start": 1761.68
+  },
+  {
+   "sel": "[data-r=\"s2p54\"]",
+   "tag": "p",
+   "start": 1788.91
+  },
+  {
+   "sel": "[data-r=\"s2p55\"]",
+   "tag": "p",
+   "start": 1808.54
+  },
+  {
+   "sel": "[data-r=\"s2p56\"]",
+   "tag": "p",
+   "start": 1815.46
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 1842.76
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1861.12,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1863.59
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1869.44
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1876.93
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1892.39
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 1898.69
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 1903.86
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1915.12
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1921.37
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1928.31
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1943.28
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 1949.37
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 1956.52
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1971.03
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1976.5
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 1983.02
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 1994.89
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 2001.93
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 2008.45
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 2020.19,
+   "text": "Read It in Context: 2 Peter 1:21 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 2025.96
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 2046.28
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 2066.06
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 2080.32
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 2095.36
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 2112.35
+  }
+ ]
+}
