@@ -1,0 +1,1361 @@
+{
+ "slug": "where-did-jesus-come-from",
+ "title": "Where did Jesus come from?",
+ "duration": 3425.18,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 474.66
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1873.95
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 3099.03
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "Where did Jesus come from?"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 3.07
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "h3",
+   "start": 35.98,
+   "text": "Jesus Lived Before He Was Born"
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 39.23
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "p",
+   "start": 73.48
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "h3",
+   "start": 113.77,
+   "text": "The Prophets Said He Would Come"
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 116.97
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "p",
+   "start": 144.22
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "h3",
+   "start": 175.5,
+   "text": "Born of a Virgin"
+  },
+  {
+   "sel": "[data-r=\"s0p9\"]",
+   "tag": "p",
+   "start": 178.3
+  },
+  {
+   "sel": "[data-r=\"s0p10\"]",
+   "tag": "p",
+   "start": 219.8
+  },
+  {
+   "sel": "[data-r=\"s0p11\"]",
+   "tag": "h3",
+   "start": 260.24,
+   "text": "Born in Bethlehem"
+  },
+  {
+   "sel": "[data-r=\"s0p12\"]",
+   "tag": "p",
+   "start": 263.08
+  },
+  {
+   "sel": "[data-r=\"s0p13\"]",
+   "tag": "h3",
+   "start": 312.57,
+   "text": "Raised in Nazareth"
+  },
+  {
+   "sel": "[data-r=\"s0p14\"]",
+   "tag": "p",
+   "start": 315.52
+  },
+  {
+   "sel": "[data-r=\"s0p15\"]",
+   "tag": "p",
+   "start": 357.2
+  },
+  {
+   "sel": "[data-r=\"s0p16\"]",
+   "tag": "h3",
+   "start": 400.87,
+   "text": "Why It Matters"
+  },
+  {
+   "sel": "[data-r=\"s0p17\"]",
+   "tag": "p",
+   "start": 403.41
+  },
+  {
+   "sel": "[data-r=\"s0p18\"]",
+   "tag": "p",
+   "start": 438.99
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 476.66,
+   "text": "Jesus Came From the Father Before He Was Born of Mary"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 481.6
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 485.1
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 488.52
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 510.57
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 534.63
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 548.04
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 553.96
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "h3",
+   "start": 574.81,
+   "text": "John Says the Word Was With God in the Beginning"
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 579.06
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 582.2
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 591.07
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 607.44
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 626.1
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 653.35
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 658.17
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "h3",
+   "start": 672.11,
+   "text": "Jesus Said, “Before Abraham Was Born, I Am!”"
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 676.66
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 680.23
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 691.45
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 707.98
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 726.81
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 765.1
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 771.27
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "h3",
+   "start": 792.05,
+   "text": "Jesus Said He Came From the Father and Had Glory Before the World"
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 797.45
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 800.17
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "p",
+   "start": 807.94
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 828.14
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 850.93
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 867.62
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 872.44
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "h3",
+   "start": 887.72,
+   "text": "Micah Named Bethlehem and Said the Ruler Had No Beginning"
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 892.97
+  },
+  {
+   "sel": "[data-r=\"s1p43\"]",
+   "tag": "p",
+   "start": 896.19
+  },
+  {
+   "sel": "[data-r=\"s1p44\"]",
+   "tag": "p",
+   "start": 905.33
+  },
+  {
+   "sel": "[data-r=\"s1p45\"]",
+   "tag": "p",
+   "start": 923.65
+  },
+  {
+   "sel": "[data-r=\"s1p46\"]",
+   "tag": "p",
+   "start": 945.67
+  },
+  {
+   "sel": "[data-r=\"s1p47\"]",
+   "tag": "p",
+   "start": 968.13
+  },
+  {
+   "sel": "[data-r=\"s1p48\"]",
+   "tag": "p",
+   "start": 973.73
+  },
+  {
+   "sel": "[data-r=\"s1p51\"]",
+   "tag": "h3",
+   "start": 997.18,
+   "text": "Isaiah Promised a Virgin Would Have a Son Named Immanuel"
+  },
+  {
+   "sel": "[data-r=\"s1p52\"]",
+   "tag": "p",
+   "start": 1002.1
+  },
+  {
+   "sel": "[data-r=\"s1p53\"]",
+   "tag": "p",
+   "start": 1004.57
+  },
+  {
+   "sel": "[data-r=\"s1p54\"]",
+   "tag": "p",
+   "start": 1018.72
+  },
+  {
+   "sel": "[data-r=\"s1p55\"]",
+   "tag": "p",
+   "start": 1046.47
+  },
+  {
+   "sel": "[data-r=\"s1p56\"]",
+   "tag": "p",
+   "start": 1061.04
+  },
+  {
+   "sel": "[data-r=\"s1p57\"]",
+   "tag": "p",
+   "start": 1084.8
+  },
+  {
+   "sel": "[data-r=\"s1p58\"]",
+   "tag": "p",
+   "start": 1092.02
+  },
+  {
+   "sel": "[data-r=\"s1p61\"]",
+   "tag": "h3",
+   "start": 1118.33,
+   "text": "Gabriel Told Mary the Holy Spirit Would Overshadow Her"
+  },
+  {
+   "sel": "[data-r=\"s1p62\"]",
+   "tag": "p",
+   "start": 1123.27
+  },
+  {
+   "sel": "[data-r=\"s1p63\"]",
+   "tag": "p",
+   "start": 1128.17
+  },
+  {
+   "sel": "[data-r=\"s1p64\"]",
+   "tag": "p",
+   "start": 1144.03
+  },
+  {
+   "sel": "[data-r=\"s1p65\"]",
+   "tag": "p",
+   "start": 1171.46
+  },
+  {
+   "sel": "[data-r=\"s1p66\"]",
+   "tag": "p",
+   "start": 1200.79
+  },
+  {
+   "sel": "[data-r=\"s1p67\"]",
+   "tag": "p",
+   "start": 1211.9
+  },
+  {
+   "sel": "[data-r=\"s1p68\"]",
+   "tag": "p",
+   "start": 1216.85
+  },
+  {
+   "sel": "[data-r=\"s1p71\"]",
+   "tag": "h3",
+   "start": 1234.33,
+   "text": "An Angel Told Joseph the Child Was From the Holy Spirit"
+  },
+  {
+   "sel": "[data-r=\"s1p72\"]",
+   "tag": "p",
+   "start": 1239.62
+  },
+  {
+   "sel": "[data-r=\"s1p73\"]",
+   "tag": "p",
+   "start": 1242.72
+  },
+  {
+   "sel": "[data-r=\"s1p74\"]",
+   "tag": "p",
+   "start": 1256.99
+  },
+  {
+   "sel": "[data-r=\"s1p75\"]",
+   "tag": "p",
+   "start": 1273.18
+  },
+  {
+   "sel": "[data-r=\"s1p76\"]",
+   "tag": "p",
+   "start": 1305.66
+  },
+  {
+   "sel": "[data-r=\"s1p77\"]",
+   "tag": "p",
+   "start": 1327.81
+  },
+  {
+   "sel": "[data-r=\"s1p78\"]",
+   "tag": "p",
+   "start": 1331.81
+  },
+  {
+   "sel": "[data-r=\"s1p81\"]",
+   "tag": "h3",
+   "start": 1348.32,
+   "text": "Luke Describes the Census That Brought Joseph and Mary to Bethlehem"
+  },
+  {
+   "sel": "[data-r=\"s1p82\"]",
+   "tag": "p",
+   "start": 1354.11
+  },
+  {
+   "sel": "[data-r=\"s1p83\"]",
+   "tag": "p",
+   "start": 1357.28
+  },
+  {
+   "sel": "[data-r=\"s1p84\"]",
+   "tag": "p",
+   "start": 1367.18
+  },
+  {
+   "sel": "[data-r=\"s1p85\"]",
+   "tag": "p",
+   "start": 1386.66
+  },
+  {
+   "sel": "[data-r=\"s1p86\"]",
+   "tag": "p",
+   "start": 1409.42
+  },
+  {
+   "sel": "[data-r=\"s1p87\"]",
+   "tag": "p",
+   "start": 1427.58
+  },
+  {
+   "sel": "[data-r=\"s1p88\"]",
+   "tag": "p",
+   "start": 1431.45
+  },
+  {
+   "sel": "[data-r=\"s1p91\"]",
+   "tag": "h3",
+   "start": 1459.15,
+   "text": "Angels Told Shepherds a Savior Had Been Born"
+  },
+  {
+   "sel": "[data-r=\"s1p92\"]",
+   "tag": "p",
+   "start": 1463.37
+  },
+  {
+   "sel": "[data-r=\"s1p93\"]",
+   "tag": "p",
+   "start": 1466.57
+  },
+  {
+   "sel": "[data-r=\"s1p94\"]",
+   "tag": "p",
+   "start": 1479.71
+  },
+  {
+   "sel": "[data-r=\"s1p95\"]",
+   "tag": "p",
+   "start": 1499.22
+  },
+  {
+   "sel": "[data-r=\"s1p96\"]",
+   "tag": "p",
+   "start": 1526.6
+  },
+  {
+   "sel": "[data-r=\"s1p97\"]",
+   "tag": "p",
+   "start": 1545.23
+  },
+  {
+   "sel": "[data-r=\"s1p98\"]",
+   "tag": "p",
+   "start": 1549.6
+  },
+  {
+   "sel": "[data-r=\"s1p101\"]",
+   "tag": "h3",
+   "start": 1568.28,
+   "text": "Joseph Took the Child to Egypt to Escape King Herod"
+  },
+  {
+   "sel": "[data-r=\"s1p102\"]",
+   "tag": "p",
+   "start": 1572.9
+  },
+  {
+   "sel": "[data-r=\"s1p103\"]",
+   "tag": "p",
+   "start": 1576.42
+  },
+  {
+   "sel": "[data-r=\"s1p104\"]",
+   "tag": "p",
+   "start": 1583.62
+  },
+  {
+   "sel": "[data-r=\"s1p105\"]",
+   "tag": "p",
+   "start": 1614.23
+  },
+  {
+   "sel": "[data-r=\"s1p106\"]",
+   "tag": "p",
+   "start": 1628.67
+  },
+  {
+   "sel": "[data-r=\"s1p107\"]",
+   "tag": "p",
+   "start": 1649.43
+  },
+  {
+   "sel": "[data-r=\"s1p108\"]",
+   "tag": "p",
+   "start": 1656.03
+  },
+  {
+   "sel": "[data-r=\"s1p111\"]",
+   "tag": "h3",
+   "start": 1673.71,
+   "text": "Jesus Grew Up in the Small Village of Nazareth"
+  },
+  {
+   "sel": "[data-r=\"s1p112\"]",
+   "tag": "p",
+   "start": 1678.13
+  },
+  {
+   "sel": "[data-r=\"s1p113\"]",
+   "tag": "p",
+   "start": 1681.95
+  },
+  {
+   "sel": "[data-r=\"s1p114\"]",
+   "tag": "p",
+   "start": 1686.97
+  },
+  {
+   "sel": "[data-r=\"s1p115\"]",
+   "tag": "p",
+   "start": 1707.11
+  },
+  {
+   "sel": "[data-r=\"s1p116\"]",
+   "tag": "p",
+   "start": 1728.74
+  },
+  {
+   "sel": "[data-r=\"s1p117\"]",
+   "tag": "p",
+   "start": 1748.43
+  },
+  {
+   "sel": "[data-r=\"s1p118\"]",
+   "tag": "p",
+   "start": 1753.37
+  },
+  {
+   "sel": "[data-r=\"s1p121\"]",
+   "tag": "h3",
+   "start": 1767.34,
+   "text": "Jesus Grew Up as a Real Child in a Real Family"
+  },
+  {
+   "sel": "[data-r=\"s1p122\"]",
+   "tag": "p",
+   "start": 1772.01
+  },
+  {
+   "sel": "[data-r=\"s1p123\"]",
+   "tag": "p",
+   "start": 1775.5
+  },
+  {
+   "sel": "[data-r=\"s1p124\"]",
+   "tag": "p",
+   "start": 1786.62
+  },
+  {
+   "sel": "[data-r=\"s1p125\"]",
+   "tag": "p",
+   "start": 1803.33
+  },
+  {
+   "sel": "[data-r=\"s1p126\"]",
+   "tag": "p",
+   "start": 1834.85
+  },
+  {
+   "sel": "[data-r=\"s1p127\"]",
+   "tag": "p",
+   "start": 1852.14
+  },
+  {
+   "sel": "[data-r=\"s1p128\"]",
+   "tag": "p",
+   "start": 1857.16
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1875.69,
+   "text": "The One Who Made All Things Cannot Begin Later"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1879.86
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1883.31
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "li",
+   "start": 1894.48
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "li",
+   "start": 1898.92
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "li",
+   "start": 1903.32
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1909.74
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1935.97
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 1952.53
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "p",
+   "start": 1968.44
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "p",
+   "start": 1974.68
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "h3",
+   "start": 2000.69,
+   "text": "At Bethlehem the Son Added Humanity, He Did Not Lose Deity"
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 2006.11
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 2009.33
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "li",
+   "start": 2013.17
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "li",
+   "start": 2017.19
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "li",
+   "start": 2022.44
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 2029.11
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 2044.84
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 2073.97
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 2095.85
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 2100.67
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "h3",
+   "start": 2118.3,
+   "text": "The Virgin Birth Fits Who Jesus Is"
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 2122.05
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "p",
+   "start": 2125.32
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "li",
+   "start": 2130.54
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "li",
+   "start": 2135.11
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "li",
+   "start": 2141.7
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 2150.07
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 2161.26
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 2195.5
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 2218.83
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 2223.0
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "h3",
+   "start": 2241.49,
+   "text": "Two Accounts Agree on the Virgin Birth"
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 2245.21
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 2248.68
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "li",
+   "start": 2253.0
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "li",
+   "start": 2258.32
+  },
+  {
+   "sel": "[data-r=\"s2p45\"]",
+   "tag": "li",
+   "start": 2263.59
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "p",
+   "start": 2270.26
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "p",
+   "start": 2298.13
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "p",
+   "start": 2316.8
+  },
+  {
+   "sel": "[data-r=\"s2p49\"]",
+   "tag": "p",
+   "start": 2332.69
+  },
+  {
+   "sel": "[data-r=\"s2p50\"]",
+   "tag": "p",
+   "start": 2337.16
+  },
+  {
+   "sel": "[data-r=\"s2p53\"]",
+   "tag": "h3",
+   "start": 2352.64,
+   "text": "Jesus Came From David's Family and David's Town"
+  },
+  {
+   "sel": "[data-r=\"s2p54\"]",
+   "tag": "p",
+   "start": 2357.41
+  },
+  {
+   "sel": "[data-r=\"s2p55\"]",
+   "tag": "p",
+   "start": 2360.51
+  },
+  {
+   "sel": "[data-r=\"s2p56\"]",
+   "tag": "li",
+   "start": 2367.95
+  },
+  {
+   "sel": "[data-r=\"s2p57\"]",
+   "tag": "li",
+   "start": 2373.85
+  },
+  {
+   "sel": "[data-r=\"s2p58\"]",
+   "tag": "li",
+   "start": 2380.44
+  },
+  {
+   "sel": "[data-r=\"s2p59\"]",
+   "tag": "p",
+   "start": 2385.51
+  },
+  {
+   "sel": "[data-r=\"s2p60\"]",
+   "tag": "p",
+   "start": 2406.7
+  },
+  {
+   "sel": "[data-r=\"s2p61\"]",
+   "tag": "p",
+   "start": 2435.0
+  },
+  {
+   "sel": "[data-r=\"s2p62\"]",
+   "tag": "p",
+   "start": 2457.59
+  },
+  {
+   "sel": "[data-r=\"s2p63\"]",
+   "tag": "p",
+   "start": 2464.51
+  },
+  {
+   "sel": "[data-r=\"s2p66\"]",
+   "tag": "h3",
+   "start": 2491.11,
+   "text": "Only One Person Fits a Ruler Who Is Born yet Has No Beginning"
+  },
+  {
+   "sel": "[data-r=\"s2p67\"]",
+   "tag": "p",
+   "start": 2496.81
+  },
+  {
+   "sel": "[data-r=\"s2p68\"]",
+   "tag": "p",
+   "start": 2500.48
+  },
+  {
+   "sel": "[data-r=\"s2p69\"]",
+   "tag": "li",
+   "start": 2504.42
+  },
+  {
+   "sel": "[data-r=\"s2p70\"]",
+   "tag": "li",
+   "start": 2510.87
+  },
+  {
+   "sel": "[data-r=\"s2p71\"]",
+   "tag": "li",
+   "start": 2515.89
+  },
+  {
+   "sel": "[data-r=\"s2p72\"]",
+   "tag": "p",
+   "start": 2525.11
+  },
+  {
+   "sel": "[data-r=\"s2p73\"]",
+   "tag": "p",
+   "start": 2532.8
+  },
+  {
+   "sel": "[data-r=\"s2p74\"]",
+   "tag": "p",
+   "start": 2563.98
+  },
+  {
+   "sel": "[data-r=\"s2p75\"]",
+   "tag": "p",
+   "start": 2592.42
+  },
+  {
+   "sel": "[data-r=\"s2p76\"]",
+   "tag": "p",
+   "start": 2597.61
+  },
+  {
+   "sel": "[data-r=\"s2p79\"]",
+   "tag": "h3",
+   "start": 2623.44,
+   "text": "He Grew in Wisdom Because He Was Truly Human"
+  },
+  {
+   "sel": "[data-r=\"s2p80\"]",
+   "tag": "p",
+   "start": 2627.84
+  },
+  {
+   "sel": "[data-r=\"s2p81\"]",
+   "tag": "p",
+   "start": 2630.93
+  },
+  {
+   "sel": "[data-r=\"s2p82\"]",
+   "tag": "li",
+   "start": 2639.83
+  },
+  {
+   "sel": "[data-r=\"s2p83\"]",
+   "tag": "li",
+   "start": 2644.87
+  },
+  {
+   "sel": "[data-r=\"s2p84\"]",
+   "tag": "li",
+   "start": 2649.34
+  },
+  {
+   "sel": "[data-r=\"s2p85\"]",
+   "tag": "p",
+   "start": 2656.94
+  },
+  {
+   "sel": "[data-r=\"s2p86\"]",
+   "tag": "p",
+   "start": 2675.22
+  },
+  {
+   "sel": "[data-r=\"s2p87\"]",
+   "tag": "p",
+   "start": 2698.25
+  },
+  {
+   "sel": "[data-r=\"s2p88\"]",
+   "tag": "p",
+   "start": 2721.21
+  },
+  {
+   "sel": "[data-r=\"s2p89\"]",
+   "tag": "p",
+   "start": 2726.08
+  },
+  {
+   "sel": "[data-r=\"s2p92\"]",
+   "tag": "h3",
+   "start": 2745.21,
+   "text": "He Was Rich, and for Our Sake He Became Poor"
+  },
+  {
+   "sel": "[data-r=\"s2p93\"]",
+   "tag": "p",
+   "start": 2749.41
+  },
+  {
+   "sel": "[data-r=\"s2p94\"]",
+   "tag": "p",
+   "start": 2752.58
+  },
+  {
+   "sel": "[data-r=\"s2p95\"]",
+   "tag": "li",
+   "start": 2764.4
+  },
+  {
+   "sel": "[data-r=\"s2p96\"]",
+   "tag": "li",
+   "start": 2768.99
+  },
+  {
+   "sel": "[data-r=\"s2p97\"]",
+   "tag": "li",
+   "start": 2773.74
+  },
+  {
+   "sel": "[data-r=\"s2p98\"]",
+   "tag": "p",
+   "start": 2779.08
+  },
+  {
+   "sel": "[data-r=\"s2p99\"]",
+   "tag": "p",
+   "start": 2793.13
+  },
+  {
+   "sel": "[data-r=\"s2p100\"]",
+   "tag": "p",
+   "start": 2819.25
+  },
+  {
+   "sel": "[data-r=\"s2p101\"]",
+   "tag": "p",
+   "start": 2843.83
+  },
+  {
+   "sel": "[data-r=\"s2p102\"]",
+   "tag": "p",
+   "start": 2849.3
+  },
+  {
+   "sel": "[data-r=\"s2p105\"]",
+   "tag": "h3",
+   "start": 2863.06,
+   "text": "He Took Our Flesh So He Could Die for Us"
+  },
+  {
+   "sel": "[data-r=\"s2p106\"]",
+   "tag": "p",
+   "start": 2866.98
+  },
+  {
+   "sel": "[data-r=\"s2p107\"]",
+   "tag": "p",
+   "start": 2870.33
+  },
+  {
+   "sel": "[data-r=\"s2p108\"]",
+   "tag": "li",
+   "start": 2879.82
+  },
+  {
+   "sel": "[data-r=\"s2p109\"]",
+   "tag": "li",
+   "start": 2884.87
+  },
+  {
+   "sel": "[data-r=\"s2p110\"]",
+   "tag": "li",
+   "start": 2889.79
+  },
+  {
+   "sel": "[data-r=\"s2p111\"]",
+   "tag": "p",
+   "start": 2895.23
+  },
+  {
+   "sel": "[data-r=\"s2p112\"]",
+   "tag": "p",
+   "start": 2913.85
+  },
+  {
+   "sel": "[data-r=\"s2p113\"]",
+   "tag": "p",
+   "start": 2932.52
+  },
+  {
+   "sel": "[data-r=\"s2p114\"]",
+   "tag": "p",
+   "start": 2957.63
+  },
+  {
+   "sel": "[data-r=\"s2p115\"]",
+   "tag": "p",
+   "start": 2962.55
+  },
+  {
+   "sel": "[data-r=\"s2p118\"]",
+   "tag": "h3",
+   "start": 2983.11,
+   "text": "He Came From the Father to Bring Us to the Father"
+  },
+  {
+   "sel": "[data-r=\"s2p119\"]",
+   "tag": "p",
+   "start": 2987.21
+  },
+  {
+   "sel": "[data-r=\"s2p120\"]",
+   "tag": "p",
+   "start": 2990.88
+  },
+  {
+   "sel": "[data-r=\"s2p121\"]",
+   "tag": "li",
+   "start": 2996.07
+  },
+  {
+   "sel": "[data-r=\"s2p122\"]",
+   "tag": "li",
+   "start": 3000.19
+  },
+  {
+   "sel": "[data-r=\"s2p123\"]",
+   "tag": "li",
+   "start": 3004.59
+  },
+  {
+   "sel": "[data-r=\"s2p124\"]",
+   "tag": "p",
+   "start": 3012.68
+  },
+  {
+   "sel": "[data-r=\"s2p125\"]",
+   "tag": "p",
+   "start": 3040.43
+  },
+  {
+   "sel": "[data-r=\"s2p126\"]",
+   "tag": "p",
+   "start": 3055.12
+  },
+  {
+   "sel": "[data-r=\"s2p127\"]",
+   "tag": "p",
+   "start": 3075.0
+  },
+  {
+   "sel": "[data-r=\"s2p128\"]",
+   "tag": "p",
+   "start": 3079.02
+  },
+  {
+   "sel": "[data-r=\"s3p0\"]",
+   "tag": "p",
+   "start": 3101.87
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 3123.33,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 3125.8
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 3132.3
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 3138.52
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 3156.43
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 3162.67
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 3169.49
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 3189.6
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 3196.62
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 3203.96
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 3224.32
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "p",
+   "start": 3230.22
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 3237.54
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 3258.6
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 3266.07
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 3271.94
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 3287.9
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 3293.74
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "p",
+   "start": 3301.83
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "h3",
+   "start": 3316.69,
+   "text": "Read It in Context: John 8:58 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 3321.66
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 3337.8
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 3357.1
+  },
+  {
+   "sel": "[data-r=\"s3p39\"]",
+   "tag": "p",
+   "start": 3373.06
+  },
+  {
+   "sel": "[data-r=\"s3p41\"]",
+   "tag": "p",
+   "start": 3392.5
+  },
+  {
+   "sel": "[data-r=\"s3p42\"]",
+   "tag": "p",
+   "start": 3409.79
+  }
+ ]
+}
