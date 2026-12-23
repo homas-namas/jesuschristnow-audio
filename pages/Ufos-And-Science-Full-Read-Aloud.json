@@ -1,0 +1,908 @@
+{
+ "slug": "ufos-and-science",
+ "title": "All UFOs, Myths and Miracles? Related",
+ "duration": 3707.66,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "Why This Section Exists",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 15.31
+  },
+  {
+   "heading": "The 18 Topics",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 112.47
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 1581.32
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s4\"]",
+   "start": 2379.16
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s5\"]",
+   "start": 3233.8
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "All UFOs, Myths and Miracles? Related"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "p",
+   "start": 5.79
+  },
+  {
+   "sel": "[data-r=\"s1p0\"]",
+   "tag": "p",
+   "start": 18.3
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "p",
+   "start": 63.9
+  },
+  {
+   "sel": "[data-r=\"s2p0\"]",
+   "tag": "p",
+   "start": 115.24
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 120.54,
+   "text": "UFOs: What are they really?"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 123.88
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 136.15
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "h3",
+   "start": 141.97,
+   "text": "Dinosaurs: Were they on the Ark?"
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "p",
+   "start": 145.42
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "h3",
+   "start": 160.49,
+   "text": "Jonah and the Great Fish"
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 163.51
+  },
+  {
+   "sel": "[data-r=\"s2p9\"]",
+   "tag": "p",
+   "start": 174.5
+  },
+  {
+   "sel": "[data-r=\"s2p10\"]",
+   "tag": "h3",
+   "start": 178.67,
+   "text": "Walking on Water"
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "p",
+   "start": 181.42
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 191.06
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "h3",
+   "start": 195.28,
+   "text": "Noah's Ark and the Flood"
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 198.28
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "h3",
+   "start": 210.05,
+   "text": "Giants: The Nephilim"
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 212.87
+  },
+  {
+   "sel": "[data-r=\"s2p19\"]",
+   "tag": "h3",
+   "start": 226.34,
+   "text": "Monsters: Bigfoot, Loch Ness, and the Rest"
+  },
+  {
+   "sel": "[data-r=\"s2p20\"]",
+   "tag": "p",
+   "start": 230.36
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "p",
+   "start": 242.03
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "h3",
+   "start": 246.4,
+   "text": "Ghosts: Do the dead come back?"
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 249.69
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "h3",
+   "start": 261.59,
+   "text": "What the Bible Does Not Say"
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 264.78
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 280.35
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "h3",
+   "start": 284.97,
+   "text": "Parting of the Red Sea"
+  },
+  {
+   "sel": "[data-r=\"s2p29\"]",
+   "tag": "p",
+   "start": 287.96
+  },
+  {
+   "sel": "[data-r=\"s2p30\"]",
+   "tag": "p",
+   "start": 300.21
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "h3",
+   "start": 305.25,
+   "text": "Do people become angels when they die?"
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 309.05
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 320.04
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "h3",
+   "start": 324.51,
+   "text": "The Ark of the Covenant: Where is it now?"
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 328.51
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 340.7
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "h3",
+   "start": 346.02,
+   "text": "The Tower of Babel: Why so many languages?"
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 350.34
+  },
+  {
+   "sel": "[data-r=\"s2p40\"]",
+   "tag": "h3",
+   "start": 363.64,
+   "text": "Ancient Aliens: Did aliens build the pyramids?"
+  },
+  {
+   "sel": "[data-r=\"s2p41\"]",
+   "tag": "p",
+   "start": 368.21
+  },
+  {
+   "sel": "[data-r=\"s2p42\"]",
+   "tag": "p",
+   "start": 381.33
+  },
+  {
+   "sel": "[data-r=\"s2p43\"]",
+   "tag": "h3",
+   "start": 387.4,
+   "text": "The Bermuda Triangle: Is it cursed?"
+  },
+  {
+   "sel": "[data-r=\"s2p44\"]",
+   "tag": "p",
+   "start": 391.42
+  },
+  {
+   "sel": "[data-r=\"s2p45\"]",
+   "tag": "p",
+   "start": 405.46
+  },
+  {
+   "sel": "[data-r=\"s2p46\"]",
+   "tag": "h3",
+   "start": 411.46,
+   "text": "Atlantis: A lost world before the Flood?"
+  },
+  {
+   "sel": "[data-r=\"s2p47\"]",
+   "tag": "p",
+   "start": 415.7
+  },
+  {
+   "sel": "[data-r=\"s2p48\"]",
+   "tag": "p",
+   "start": 426.17
+  },
+  {
+   "sel": "[data-r=\"s2p49\"]",
+   "tag": "h3",
+   "start": 431.42,
+   "text": "Ghost Hunters: Is this a real job?"
+  },
+  {
+   "sel": "[data-r=\"s2p50\"]",
+   "tag": "p",
+   "start": 435.36
+  },
+  {
+   "sel": "[data-r=\"s2p51\"]",
+   "tag": "p",
+   "start": 447.16
+  },
+  {
+   "sel": "[data-r=\"s2p52\"]",
+   "tag": "h3",
+   "start": 452.0,
+   "text": "Psychics and Fortune Tellers: Can anyone see the future?"
+  },
+  {
+   "sel": "[data-r=\"s2p53\"]",
+   "tag": "p",
+   "start": 457.12
+  },
+  {
+   "sel": "[data-r=\"s2p54\"]",
+   "tag": "p",
+   "start": 467.32
+  },
+  {
+   "sel": "[data-r=\"s2p55\"]",
+   "tag": "p",
+   "start": 577.01
+  },
+  {
+   "sel": "[data-r=\"s2p56\"]",
+   "tag": "p",
+   "start": 707.4
+  },
+  {
+   "sel": "[data-r=\"s2p57\"]",
+   "tag": "p",
+   "start": 851.02
+  },
+  {
+   "sel": "[data-r=\"s2p58\"]",
+   "tag": "p",
+   "start": 999.7
+  },
+  {
+   "sel": "[data-r=\"s2p59\"]",
+   "tag": "p",
+   "start": 1127.02
+  },
+  {
+   "sel": "[data-r=\"s2p60\"]",
+   "tag": "p",
+   "start": 1270.84
+  },
+  {
+   "sel": "[data-r=\"s2p61\"]",
+   "tag": "p",
+   "start": 1409.94
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 1583.31,
+   "text": "Yes, both kinds of stories can be tested, and the testing points to Jesus, whose resurrection stands up to the same questions."
+  },
+  {
+   "sel": "[data-r=\"s3p2\"]",
+   "tag": "p",
+   "start": 1592.48
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 1601.05
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "p",
+   "start": 1606.65
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "p",
+   "start": 1647.7
+  },
+  {
+   "sel": "[data-r=\"s3p6\"]",
+   "tag": "p",
+   "start": 1705.52
+  },
+  {
+   "sel": "[data-r=\"s3p7\"]",
+   "tag": "p",
+   "start": 1740.09
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 1748.33
+  },
+  {
+   "sel": "[data-r=\"s3p11\"]",
+   "tag": "h3",
+   "start": 1774.63,
+   "text": "Some of the most famous modern wonders were hoaxes, and their own makers confessed."
+  },
+  {
+   "sel": "[data-r=\"s3p12\"]",
+   "tag": "p",
+   "start": 1781.05
+  },
+  {
+   "sel": "[data-r=\"s3p13\"]",
+   "tag": "p",
+   "start": 1786.0
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "p",
+   "start": 1790.64
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 1850.54
+  },
+  {
+   "sel": "[data-r=\"s3p16\"]",
+   "tag": "p",
+   "start": 1889.63
+  },
+  {
+   "sel": "[data-r=\"s3p17\"]",
+   "tag": "p",
+   "start": 1926.53
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "p",
+   "start": 1933.22
+  },
+  {
+   "sel": "[data-r=\"s3p21\"]",
+   "tag": "h3",
+   "start": 1961.72,
+   "text": "Careful studies of UFOs and of Loch Ness found ordinary answers for most cases, and no evidence of alien craft or a giant reptile."
+  },
+  {
+   "sel": "[data-r=\"s3p22\"]",
+   "tag": "p",
+   "start": 1972.69
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 1977.93
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 1982.28
+  },
+  {
+   "sel": "[data-r=\"s3p25\"]",
+   "tag": "p",
+   "start": 2053.81
+  },
+  {
+   "sel": "[data-r=\"s3p26\"]",
+   "tag": "p",
+   "start": 2108.11
+  },
+  {
+   "sel": "[data-r=\"s3p27\"]",
+   "tag": "p",
+   "start": 2139.09
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 2147.81
+  },
+  {
+   "sel": "[data-r=\"s3p31\"]",
+   "tag": "h3",
+   "start": 2178.04,
+   "text": "The Bible's miracles are told with names, places and witnesses, in a way that invited people to check them."
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "p",
+   "start": 2186.26
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 2191.7
+  },
+  {
+   "sel": "[data-r=\"s3p34\"]",
+   "tag": "p",
+   "start": 2197.1
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 2248.8
+  },
+  {
+   "sel": "[data-r=\"s3p36\"]",
+   "tag": "p",
+   "start": 2311.22
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 2336.65
+  },
+  {
+   "sel": "[data-r=\"s3p38\"]",
+   "tag": "p",
+   "start": 2344.44
+  },
+  {
+   "sel": "[data-r=\"s4p1\"]",
+   "tag": "h3",
+   "start": 2380.9,
+   "text": "If there is a Creator, a miracle is not impossible, so ruling miracles out before looking begs the question."
+  },
+  {
+   "sel": "[data-r=\"s4p2\"]",
+   "tag": "p",
+   "start": 2389.47
+  },
+  {
+   "sel": "[data-r=\"s4p3\"]",
+   "tag": "p",
+   "start": 2393.57
+  },
+  {
+   "sel": "[data-r=\"s4p4\"]",
+   "tag": "li",
+   "start": 2399.43
+  },
+  {
+   "sel": "[data-r=\"s4p5\"]",
+   "tag": "li",
+   "start": 2405.53
+  },
+  {
+   "sel": "[data-r=\"s4p6\"]",
+   "tag": "li",
+   "start": 2412.8
+  },
+  {
+   "sel": "[data-r=\"s4p7\"]",
+   "tag": "li",
+   "start": 2421.92
+  },
+  {
+   "sel": "[data-r=\"s4p8\"]",
+   "tag": "p",
+   "start": 2430.04
+  },
+  {
+   "sel": "[data-r=\"s4p9\"]",
+   "tag": "p",
+   "start": 2475.77
+  },
+  {
+   "sel": "[data-r=\"s4p10\"]",
+   "tag": "p",
+   "start": 2518.25
+  },
+  {
+   "sel": "[data-r=\"s4p11\"]",
+   "tag": "p",
+   "start": 2558.55
+  },
+  {
+   "sel": "[data-r=\"s4p12\"]",
+   "tag": "p",
+   "start": 2565.87
+  },
+  {
+   "sel": "[data-r=\"s4p15\"]",
+   "tag": "h3",
+   "start": 2590.57,
+   "text": "Big claims need good evidence, and the same fair rule must be used for every claim, the Bible's included."
+  },
+  {
+   "sel": "[data-r=\"s4p16\"]",
+   "tag": "p",
+   "start": 2598.77
+  },
+  {
+   "sel": "[data-r=\"s4p17\"]",
+   "tag": "p",
+   "start": 2603.61
+  },
+  {
+   "sel": "[data-r=\"s4p18\"]",
+   "tag": "li",
+   "start": 2608.63
+  },
+  {
+   "sel": "[data-r=\"s4p19\"]",
+   "tag": "li",
+   "start": 2615.63
+  },
+  {
+   "sel": "[data-r=\"s4p20\"]",
+   "tag": "li",
+   "start": 2623.37
+  },
+  {
+   "sel": "[data-r=\"s4p21\"]",
+   "tag": "li",
+   "start": 2631.99
+  },
+  {
+   "sel": "[data-r=\"s4p22\"]",
+   "tag": "p",
+   "start": 2640.93
+  },
+  {
+   "sel": "[data-r=\"s4p23\"]",
+   "tag": "p",
+   "start": 2693.7
+  },
+  {
+   "sel": "[data-r=\"s4p24\"]",
+   "tag": "p",
+   "start": 2752.42
+  },
+  {
+   "sel": "[data-r=\"s4p25\"]",
+   "tag": "p",
+   "start": 2782.05
+  },
+  {
+   "sel": "[data-r=\"s4p26\"]",
+   "tag": "p",
+   "start": 2790.57
+  },
+  {
+   "sel": "[data-r=\"s4p29\"]",
+   "tag": "h3",
+   "start": 2815.43,
+   "text": "An unknown is not an answer, so an unexplained light or sound cannot prove aliens, ghosts or a miracle."
+  },
+  {
+   "sel": "[data-r=\"s4p30\"]",
+   "tag": "p",
+   "start": 2823.8
+  },
+  {
+   "sel": "[data-r=\"s4p31\"]",
+   "tag": "p",
+   "start": 2826.94
+  },
+  {
+   "sel": "[data-r=\"s4p32\"]",
+   "tag": "li",
+   "start": 2830.99
+  },
+  {
+   "sel": "[data-r=\"s4p33\"]",
+   "tag": "li",
+   "start": 2836.98
+  },
+  {
+   "sel": "[data-r=\"s4p34\"]",
+   "tag": "li",
+   "start": 2844.53
+  },
+  {
+   "sel": "[data-r=\"s4p35\"]",
+   "tag": "li",
+   "start": 2853.12
+  },
+  {
+   "sel": "[data-r=\"s4p36\"]",
+   "tag": "p",
+   "start": 2858.72
+  },
+  {
+   "sel": "[data-r=\"s4p37\"]",
+   "tag": "p",
+   "start": 2894.8
+  },
+  {
+   "sel": "[data-r=\"s4p38\"]",
+   "tag": "p",
+   "start": 2957.25
+  },
+  {
+   "sel": "[data-r=\"s4p39\"]",
+   "tag": "p",
+   "start": 2987.08
+  },
+  {
+   "sel": "[data-r=\"s4p40\"]",
+   "tag": "p",
+   "start": 2992.0
+  },
+  {
+   "sel": "[data-r=\"s4p43\"]",
+   "tag": "h3",
+   "start": 3016.98,
+   "text": "A miracle in the Bible is a sign that points to Jesus, so any wonder must be judged by what it says about Him."
+  },
+  {
+   "sel": "[data-r=\"s4p44\"]",
+   "tag": "p",
+   "start": 3025.32
+  },
+  {
+   "sel": "[data-r=\"s4p45\"]",
+   "tag": "p",
+   "start": 3028.57
+  },
+  {
+   "sel": "[data-r=\"s4p46\"]",
+   "tag": "li",
+   "start": 3035.01
+  },
+  {
+   "sel": "[data-r=\"s4p47\"]",
+   "tag": "li",
+   "start": 3044.21
+  },
+  {
+   "sel": "[data-r=\"s4p48\"]",
+   "tag": "li",
+   "start": 3052.48
+  },
+  {
+   "sel": "[data-r=\"s4p49\"]",
+   "tag": "li",
+   "start": 3060.22
+  },
+  {
+   "sel": "[data-r=\"s4p50\"]",
+   "tag": "p",
+   "start": 3066.99
+  },
+  {
+   "sel": "[data-r=\"s4p51\"]",
+   "tag": "p",
+   "start": 3101.08
+  },
+  {
+   "sel": "[data-r=\"s4p52\"]",
+   "tag": "p",
+   "start": 3164.23
+  },
+  {
+   "sel": "[data-r=\"s4p53\"]",
+   "tag": "p",
+   "start": 3198.26
+  },
+  {
+   "sel": "[data-r=\"s4p54\"]",
+   "tag": "p",
+   "start": 3207.6
+  },
+  {
+   "sel": "[data-r=\"s5p0\"]",
+   "tag": "p",
+   "start": 3236.64
+  },
+  {
+   "sel": "[data-r=\"s5p1\"]",
+   "tag": "h3",
+   "start": 3259.9,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s5p3\"]",
+   "tag": "p",
+   "start": 3262.37
+  },
+  {
+   "sel": "[data-r=\"s5p4\"]",
+   "tag": "p",
+   "start": 3267.82
+  },
+  {
+   "sel": "[data-r=\"s5p5\"]",
+   "tag": "p",
+   "start": 3281.81
+  },
+  {
+   "sel": "[data-r=\"s5p8\"]",
+   "tag": "p",
+   "start": 3307.56
+  },
+  {
+   "sel": "[data-r=\"s5p9\"]",
+   "tag": "p",
+   "start": 3313.36
+  },
+  {
+   "sel": "[data-r=\"s5p10\"]",
+   "tag": "p",
+   "start": 3326.73
+  },
+  {
+   "sel": "[data-r=\"s5p13\"]",
+   "tag": "p",
+   "start": 3358.68
+  },
+  {
+   "sel": "[data-r=\"s5p14\"]",
+   "tag": "p",
+   "start": 3364.57
+  },
+  {
+   "sel": "[data-r=\"s5p15\"]",
+   "tag": "p",
+   "start": 3381.06
+  },
+  {
+   "sel": "[data-r=\"s5p18\"]",
+   "tag": "p",
+   "start": 3410.24
+  },
+  {
+   "sel": "[data-r=\"s5p19\"]",
+   "tag": "p",
+   "start": 3416.74
+  },
+  {
+   "sel": "[data-r=\"s5p20\"]",
+   "tag": "p",
+   "start": 3430.83
+  },
+  {
+   "sel": "[data-r=\"s5p23\"]",
+   "tag": "p",
+   "start": 3454.69
+  },
+  {
+   "sel": "[data-r=\"s5p24\"]",
+   "tag": "p",
+   "start": 3460.56
+  },
+  {
+   "sel": "[data-r=\"s5p25\"]",
+   "tag": "p",
+   "start": 3475.4
+  },
+  {
+   "sel": "[data-r=\"s5p28\"]",
+   "tag": "p",
+   "start": 3507.1
+  },
+  {
+   "sel": "[data-r=\"s5p29\"]",
+   "tag": "p",
+   "start": 3514.57
+  },
+  {
+   "sel": "[data-r=\"s5p30\"]",
+   "tag": "p",
+   "start": 3527.39
+  },
+  {
+   "sel": "[data-r=\"s5p32\"]",
+   "tag": "h3",
+   "start": 3555.22,
+   "text": "Read It in Context: John 20:30–31 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s5p33\"]",
+   "tag": "p",
+   "start": 3560.94
+  },
+  {
+   "sel": "[data-r=\"s5p35\"]",
+   "tag": "p",
+   "start": 3588.48
+  },
+  {
+   "sel": "[data-r=\"s5p37\"]",
+   "tag": "p",
+   "start": 3611.63
+  },
+  {
+   "sel": "[data-r=\"s5p39\"]",
+   "tag": "p",
+   "start": 3633.16
+  },
+  {
+   "sel": "[data-r=\"s5p41\"]",
+   "tag": "p",
+   "start": 3661.89
+  },
+  {
+   "sel": "[data-r=\"s5p42\"]",
+   "tag": "p",
+   "start": 3690.57
+  }
+ ]
+}
