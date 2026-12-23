@@ -1,0 +1,865 @@
+{
+ "slug": "sharia-law",
+ "title": "Sharia Law",
+ "duration": 2816.23,
+ "sections": [
+  {
+   "heading": null,
+   "anchor": "[data-r=\"s0\"]",
+   "start": 0.0
+  },
+  {
+   "heading": "The Record: The Countries, and the Lands That Were Christian",
+   "anchor": "[data-r=\"s1\"]",
+   "start": 1284.89
+  },
+  {
+   "heading": "Evidence",
+   "anchor": "[data-r=\"s2\"]",
+   "start": 1722.03
+  },
+  {
+   "heading": "Logic",
+   "anchor": "[data-r=\"s3\"]",
+   "start": 2134.2
+  },
+  {
+   "heading": "Apologetics Terms",
+   "anchor": "[data-r=\"s4\"]",
+   "start": 2493.49
+  }
+ ],
+ "marks": [
+  {
+   "sel": "[data-r=\"s0p0\"]",
+   "tag": "h1",
+   "start": 0.0,
+   "text": "Sharia Law"
+  },
+  {
+   "sel": "[data-r=\"s0p1\"]",
+   "tag": "h3",
+   "start": 2.44,
+   "text": "What Sharia Law Is"
+  },
+  {
+   "sel": "[data-r=\"s0p2\"]",
+   "tag": "p",
+   "start": 5.44
+  },
+  {
+   "sel": "[data-r=\"s0p3\"]",
+   "tag": "p",
+   "start": 76.42
+  },
+  {
+   "sel": "[data-r=\"s0p4\"]",
+   "tag": "h3",
+   "start": 139.89,
+   "text": "How It Destroys Any Established Government"
+  },
+  {
+   "sel": "[data-r=\"s0p5\"]",
+   "tag": "p",
+   "start": 143.84
+  },
+  {
+   "sel": "[data-r=\"s0p6\"]",
+   "tag": "p",
+   "start": 212.53
+  },
+  {
+   "sel": "[data-r=\"s0p7\"]",
+   "tag": "h3",
+   "start": 287.52,
+   "text": "The Countries That Live Under It"
+  },
+  {
+   "sel": "[data-r=\"s0p8\"]",
+   "tag": "p",
+   "start": 290.84
+  },
+  {
+   "sel": "[data-r=\"s0p9\"]",
+   "tag": "p",
+   "start": 361.21
+  },
+  {
+   "sel": "[data-r=\"s0p10\"]",
+   "tag": "h3",
+   "start": 443.32,
+   "text": "What It Does to the People Under It"
+  },
+  {
+   "sel": "[data-r=\"s0p11\"]",
+   "tag": "p",
+   "start": 446.74
+  },
+  {
+   "sel": "[data-r=\"s0p12\"]",
+   "tag": "p",
+   "start": 523.74
+  },
+  {
+   "sel": "[data-r=\"s0p13\"]",
+   "tag": "h3",
+   "start": 633.34,
+   "text": "Europe: How It Came, and Where It Stands Now"
+  },
+  {
+   "sel": "[data-r=\"s0p14\"]",
+   "tag": "p",
+   "start": 637.29
+  },
+  {
+   "sel": "[data-r=\"s0p15\"]",
+   "tag": "p",
+   "start": 707.43
+  },
+  {
+   "sel": "[data-r=\"s0p16\"]",
+   "tag": "p",
+   "start": 780.98
+  },
+  {
+   "sel": "[data-r=\"s0p17\"]",
+   "tag": "p",
+   "start": 902.08
+  },
+  {
+   "sel": "[data-r=\"s0p18\"]",
+   "tag": "h3",
+   "start": 998.66,
+   "text": "America: Dearborn and Beyond"
+  },
+  {
+   "sel": "[data-r=\"s0p19\"]",
+   "tag": "p",
+   "start": 1002.05
+  },
+  {
+   "sel": "[data-r=\"s0p20\"]",
+   "tag": "p",
+   "start": 1072.15
+  },
+  {
+   "sel": "[data-r=\"s0p21\"]",
+   "tag": "p",
+   "start": 1158.93
+  },
+  {
+   "sel": "[data-r=\"s1p0\"]",
+   "tag": "p",
+   "start": 1289.66
+  },
+  {
+   "sel": "[data-r=\"s1p1\"]",
+   "tag": "h3",
+   "start": 1311.08,
+   "text": "A. Sharia Is the Law of the State"
+  },
+  {
+   "sel": "[data-r=\"s1p2\"]",
+   "tag": "p",
+   "start": 1314.72
+  },
+  {
+   "sel": "[data-r=\"s1p3\"]",
+   "tag": "p",
+   "start": 1317.39
+  },
+  {
+   "sel": "[data-r=\"s1p4\"]",
+   "tag": "p",
+   "start": 1338.51
+  },
+  {
+   "sel": "[data-r=\"s1p5\"]",
+   "tag": "p",
+   "start": 1340.38
+  },
+  {
+   "sel": "[data-r=\"s1p6\"]",
+   "tag": "p",
+   "start": 1358.62
+  },
+  {
+   "sel": "[data-r=\"s1p7\"]",
+   "tag": "p",
+   "start": 1361.16
+  },
+  {
+   "sel": "[data-r=\"s1p8\"]",
+   "tag": "p",
+   "start": 1371.73
+  },
+  {
+   "sel": "[data-r=\"s1p9\"]",
+   "tag": "p",
+   "start": 1373.65
+  },
+  {
+   "sel": "[data-r=\"s1p10\"]",
+   "tag": "p",
+   "start": 1381.72
+  },
+  {
+   "sel": "[data-r=\"s1p11\"]",
+   "tag": "p",
+   "start": 1384.19
+  },
+  {
+   "sel": "[data-r=\"s1p12\"]",
+   "tag": "p",
+   "start": 1395.74
+  },
+  {
+   "sel": "[data-r=\"s1p13\"]",
+   "tag": "p",
+   "start": 1398.01
+  },
+  {
+   "sel": "[data-r=\"s1p14\"]",
+   "tag": "p",
+   "start": 1409.23
+  },
+  {
+   "sel": "[data-r=\"s1p15\"]",
+   "tag": "p",
+   "start": 1411.3
+  },
+  {
+   "sel": "[data-r=\"s1p16\"]",
+   "tag": "p",
+   "start": 1428.14
+  },
+  {
+   "sel": "[data-r=\"s1p17\"]",
+   "tag": "p",
+   "start": 1430.19
+  },
+  {
+   "sel": "[data-r=\"s1p18\"]",
+   "tag": "p",
+   "start": 1438.33
+  },
+  {
+   "sel": "[data-r=\"s1p19\"]",
+   "tag": "p",
+   "start": 1440.58
+  },
+  {
+   "sel": "[data-r=\"s1p20\"]",
+   "tag": "h3",
+   "start": 1457.45,
+   "text": "B. Sharia Rules a Region or Stands in the Penal Code"
+  },
+  {
+   "sel": "[data-r=\"s1p21\"]",
+   "tag": "p",
+   "start": 1462.42
+  },
+  {
+   "sel": "[data-r=\"s1p22\"]",
+   "tag": "p",
+   "start": 1466.01
+  },
+  {
+   "sel": "[data-r=\"s1p23\"]",
+   "tag": "p",
+   "start": 1483.3
+  },
+  {
+   "sel": "[data-r=\"s1p24\"]",
+   "tag": "p",
+   "start": 1486.67
+  },
+  {
+   "sel": "[data-r=\"s1p25\"]",
+   "tag": "p",
+   "start": 1499.74
+  },
+  {
+   "sel": "[data-r=\"s1p26\"]",
+   "tag": "p",
+   "start": 1501.99
+  },
+  {
+   "sel": "[data-r=\"s1p27\"]",
+   "tag": "p",
+   "start": 1515.56
+  },
+  {
+   "sel": "[data-r=\"s1p28\"]",
+   "tag": "p",
+   "start": 1518.55
+  },
+  {
+   "sel": "[data-r=\"s1p29\"]",
+   "tag": "p",
+   "start": 1527.9
+  },
+  {
+   "sel": "[data-r=\"s1p30\"]",
+   "tag": "p",
+   "start": 1531.19
+  },
+  {
+   "sel": "[data-r=\"s1p31\"]",
+   "tag": "h3",
+   "start": 1548.86,
+   "text": "C. Sharia Governs Family and Personal-Status Law"
+  },
+  {
+   "sel": "[data-r=\"s1p32\"]",
+   "tag": "p",
+   "start": 1553.63
+  },
+  {
+   "sel": "[data-r=\"s1p33\"]",
+   "tag": "p",
+   "start": 1561.65
+  },
+  {
+   "sel": "[data-r=\"s1p34\"]",
+   "tag": "h3",
+   "start": 1583.29,
+   "text": "D. The Lands That Were Christian First"
+  },
+  {
+   "sel": "[data-r=\"s1p35\"]",
+   "tag": "p",
+   "start": 1586.93
+  },
+  {
+   "sel": "[data-r=\"s1p36\"]",
+   "tag": "p",
+   "start": 1588.7
+  },
+  {
+   "sel": "[data-r=\"s1p37\"]",
+   "tag": "p",
+   "start": 1607.89
+  },
+  {
+   "sel": "[data-r=\"s1p38\"]",
+   "tag": "p",
+   "start": 1612.13
+  },
+  {
+   "sel": "[data-r=\"s1p39\"]",
+   "tag": "p",
+   "start": 1635.17
+  },
+  {
+   "sel": "[data-r=\"s1p40\"]",
+   "tag": "p",
+   "start": 1639.74
+  },
+  {
+   "sel": "[data-r=\"s1p41\"]",
+   "tag": "p",
+   "start": 1653.91
+  },
+  {
+   "sel": "[data-r=\"s1p42\"]",
+   "tag": "p",
+   "start": 1657.38
+  },
+  {
+   "sel": "[data-r=\"s1p43\"]",
+   "tag": "p",
+   "start": 1680.57
+  },
+  {
+   "sel": "[data-r=\"s1p44\"]",
+   "tag": "p",
+   "start": 1683.49
+  },
+  {
+   "sel": "[data-r=\"s1p45\"]",
+   "tag": "p",
+   "start": 1694.65
+  },
+  {
+   "sel": "[data-r=\"s1p46\"]",
+   "tag": "p",
+   "start": 1697.8
+  },
+  {
+   "sel": "[data-r=\"s1p47\"]",
+   "tag": "h3",
+   "start": 1719.49,
+   "text": "Sources"
+  },
+  {
+   "sel": "[data-r=\"s2p1\"]",
+   "tag": "h3",
+   "start": 1724.03,
+   "text": "The Supremacy Claim Written in the Quran"
+  },
+  {
+   "sel": "[data-r=\"s2p2\"]",
+   "tag": "p",
+   "start": 1727.92
+  },
+  {
+   "sel": "[data-r=\"s2p3\"]",
+   "tag": "p",
+   "start": 1735.64
+  },
+  {
+   "sel": "[data-r=\"s2p4\"]",
+   "tag": "p",
+   "start": 1742.89
+  },
+  {
+   "sel": "[data-r=\"s2p5\"]",
+   "tag": "p",
+   "start": 1759.35
+  },
+  {
+   "sel": "[data-r=\"s2p6\"]",
+   "tag": "p",
+   "start": 1777.84
+  },
+  {
+   "sel": "[data-r=\"s2p7\"]",
+   "tag": "p",
+   "start": 1787.66
+  },
+  {
+   "sel": "[data-r=\"s2p8\"]",
+   "tag": "p",
+   "start": 1795.3
+  },
+  {
+   "sel": "[data-r=\"s2p11\"]",
+   "tag": "h3",
+   "start": 1832.45,
+   "text": "Neutral Monitors Count What Sharia Does With Power"
+  },
+  {
+   "sel": "[data-r=\"s2p12\"]",
+   "tag": "p",
+   "start": 1837.17
+  },
+  {
+   "sel": "[data-r=\"s2p13\"]",
+   "tag": "p",
+   "start": 1841.62
+  },
+  {
+   "sel": "[data-r=\"s2p14\"]",
+   "tag": "p",
+   "start": 1847.74
+  },
+  {
+   "sel": "[data-r=\"s2p15\"]",
+   "tag": "p",
+   "start": 1877.24
+  },
+  {
+   "sel": "[data-r=\"s2p16\"]",
+   "tag": "p",
+   "start": 1897.11
+  },
+  {
+   "sel": "[data-r=\"s2p17\"]",
+   "tag": "p",
+   "start": 1902.08
+  },
+  {
+   "sel": "[data-r=\"s2p18\"]",
+   "tag": "p",
+   "start": 1909.92
+  },
+  {
+   "sel": "[data-r=\"s2p21\"]",
+   "tag": "h3",
+   "start": 1942.85,
+   "text": "Europe's Own Governments Record the Parallel Order"
+  },
+  {
+   "sel": "[data-r=\"s2p22\"]",
+   "tag": "p",
+   "start": 1947.44
+  },
+  {
+   "sel": "[data-r=\"s2p23\"]",
+   "tag": "p",
+   "start": 1951.14
+  },
+  {
+   "sel": "[data-r=\"s2p24\"]",
+   "tag": "p",
+   "start": 1955.38
+  },
+  {
+   "sel": "[data-r=\"s2p25\"]",
+   "tag": "p",
+   "start": 1972.1
+  },
+  {
+   "sel": "[data-r=\"s2p26\"]",
+   "tag": "p",
+   "start": 1993.65
+  },
+  {
+   "sel": "[data-r=\"s2p27\"]",
+   "tag": "p",
+   "start": 2000.57
+  },
+  {
+   "sel": "[data-r=\"s2p28\"]",
+   "tag": "p",
+   "start": 2005.34
+  },
+  {
+   "sel": "[data-r=\"s2p31\"]",
+   "tag": "h3",
+   "start": 2040.74,
+   "text": "A Mayor Told a Resident He Was Not Welcome"
+  },
+  {
+   "sel": "[data-r=\"s2p32\"]",
+   "tag": "p",
+   "start": 2044.94
+  },
+  {
+   "sel": "[data-r=\"s2p33\"]",
+   "tag": "p",
+   "start": 2050.28
+  },
+  {
+   "sel": "[data-r=\"s2p34\"]",
+   "tag": "p",
+   "start": 2056.0
+  },
+  {
+   "sel": "[data-r=\"s2p35\"]",
+   "tag": "p",
+   "start": 2079.36
+  },
+  {
+   "sel": "[data-r=\"s2p36\"]",
+   "tag": "p",
+   "start": 2089.13
+  },
+  {
+   "sel": "[data-r=\"s2p37\"]",
+   "tag": "p",
+   "start": 2095.2
+  },
+  {
+   "sel": "[data-r=\"s2p38\"]",
+   "tag": "p",
+   "start": 2101.25
+  },
+  {
+   "sel": "[data-r=\"s3p1\"]",
+   "tag": "h3",
+   "start": 2135.94,
+   "text": "Two Final Authorities Cannot Both Be Final"
+  },
+  {
+   "sel": "[data-r=\"s3p2\"]",
+   "tag": "p",
+   "start": 2140.21
+  },
+  {
+   "sel": "[data-r=\"s3p3\"]",
+   "tag": "p",
+   "start": 2143.03
+  },
+  {
+   "sel": "[data-r=\"s3p4\"]",
+   "tag": "li",
+   "start": 2149.93
+  },
+  {
+   "sel": "[data-r=\"s3p5\"]",
+   "tag": "li",
+   "start": 2157.6
+  },
+  {
+   "sel": "[data-r=\"s3p6\"]",
+   "tag": "li",
+   "start": 2165.69
+  },
+  {
+   "sel": "[data-r=\"s3p7\"]",
+   "tag": "p",
+   "start": 2170.79
+  },
+  {
+   "sel": "[data-r=\"s3p8\"]",
+   "tag": "p",
+   "start": 2180.4
+  },
+  {
+   "sel": "[data-r=\"s3p9\"]",
+   "tag": "p",
+   "start": 2202.34
+  },
+  {
+   "sel": "[data-r=\"s3p10\"]",
+   "tag": "p",
+   "start": 2209.73
+  },
+  {
+   "sel": "[data-r=\"s3p11\"]",
+   "tag": "p",
+   "start": 2217.05
+  },
+  {
+   "sel": "[data-r=\"s3p14\"]",
+   "tag": "h3",
+   "start": 2241.58,
+   "text": "Accommodation Moves in Only One Direction"
+  },
+  {
+   "sel": "[data-r=\"s3p15\"]",
+   "tag": "p",
+   "start": 2245.72
+  },
+  {
+   "sel": "[data-r=\"s3p16\"]",
+   "tag": "p",
+   "start": 2249.05
+  },
+  {
+   "sel": "[data-r=\"s3p17\"]",
+   "tag": "li",
+   "start": 2255.76
+  },
+  {
+   "sel": "[data-r=\"s3p18\"]",
+   "tag": "li",
+   "start": 2260.41
+  },
+  {
+   "sel": "[data-r=\"s3p19\"]",
+   "tag": "li",
+   "start": 2268.2
+  },
+  {
+   "sel": "[data-r=\"s3p20\"]",
+   "tag": "p",
+   "start": 2273.95
+  },
+  {
+   "sel": "[data-r=\"s3p21\"]",
+   "tag": "p",
+   "start": 2293.35
+  },
+  {
+   "sel": "[data-r=\"s3p22\"]",
+   "tag": "p",
+   "start": 2320.13
+  },
+  {
+   "sel": "[data-r=\"s3p23\"]",
+   "tag": "p",
+   "start": 2324.75
+  },
+  {
+   "sel": "[data-r=\"s3p24\"]",
+   "tag": "p",
+   "start": 2332.22
+  },
+  {
+   "sel": "[data-r=\"s3p27\"]",
+   "tag": "h3",
+   "start": 2361.92,
+   "text": "A System Is Known by What It Does With Power"
+  },
+  {
+   "sel": "[data-r=\"s3p28\"]",
+   "tag": "p",
+   "start": 2366.14
+  },
+  {
+   "sel": "[data-r=\"s3p29\"]",
+   "tag": "p",
+   "start": 2370.19
+  },
+  {
+   "sel": "[data-r=\"s3p30\"]",
+   "tag": "li",
+   "start": 2376.88
+  },
+  {
+   "sel": "[data-r=\"s3p31\"]",
+   "tag": "li",
+   "start": 2384.05
+  },
+  {
+   "sel": "[data-r=\"s3p32\"]",
+   "tag": "li",
+   "start": 2390.27
+  },
+  {
+   "sel": "[data-r=\"s3p33\"]",
+   "tag": "p",
+   "start": 2397.27
+  },
+  {
+   "sel": "[data-r=\"s3p34\"]",
+   "tag": "p",
+   "start": 2422.63
+  },
+  {
+   "sel": "[data-r=\"s3p35\"]",
+   "tag": "p",
+   "start": 2438.41
+  },
+  {
+   "sel": "[data-r=\"s3p36\"]",
+   "tag": "p",
+   "start": 2447.4
+  },
+  {
+   "sel": "[data-r=\"s3p37\"]",
+   "tag": "p",
+   "start": 2455.07
+  },
+  {
+   "sel": "[data-r=\"s4p0\"]",
+   "tag": "p",
+   "start": 2496.34
+  },
+  {
+   "sel": "[data-r=\"s4p1\"]",
+   "tag": "h3",
+   "start": 2515.85,
+   "text": "Spot the Mistake"
+  },
+  {
+   "sel": "[data-r=\"s4p3\"]",
+   "tag": "p",
+   "start": 2518.32
+  },
+  {
+   "sel": "[data-r=\"s4p4\"]",
+   "tag": "p",
+   "start": 2526.24
+  },
+  {
+   "sel": "[data-r=\"s4p5\"]",
+   "tag": "p",
+   "start": 2532.53
+  },
+  {
+   "sel": "[data-r=\"s4p8\"]",
+   "tag": "p",
+   "start": 2553.37
+  },
+  {
+   "sel": "[data-r=\"s4p9\"]",
+   "tag": "p",
+   "start": 2559.86
+  },
+  {
+   "sel": "[data-r=\"s4p10\"]",
+   "tag": "p",
+   "start": 2565.96
+  },
+  {
+   "sel": "[data-r=\"s4p13\"]",
+   "tag": "p",
+   "start": 2586.89
+  },
+  {
+   "sel": "[data-r=\"s4p14\"]",
+   "tag": "p",
+   "start": 2592.99
+  },
+  {
+   "sel": "[data-r=\"s4p15\"]",
+   "tag": "p",
+   "start": 2599.68
+  },
+  {
+   "sel": "[data-r=\"s4p18\"]",
+   "tag": "p",
+   "start": 2620.12
+  },
+  {
+   "sel": "[data-r=\"s4p19\"]",
+   "tag": "p",
+   "start": 2627.16
+  },
+  {
+   "sel": "[data-r=\"s4p20\"]",
+   "tag": "p",
+   "start": 2632.43
+  },
+  {
+   "sel": "[data-r=\"s4p23\"]",
+   "tag": "p",
+   "start": 2649.49
+  },
+  {
+   "sel": "[data-r=\"s4p24\"]",
+   "tag": "p",
+   "start": 2656.51
+  },
+  {
+   "sel": "[data-r=\"s4p25\"]",
+   "tag": "p",
+   "start": 2664.48
+  },
+  {
+   "sel": "[data-r=\"s4p28\"]",
+   "tag": "p",
+   "start": 2682.89
+  },
+  {
+   "sel": "[data-r=\"s4p29\"]",
+   "tag": "p",
+   "start": 2689.19
+  },
+  {
+   "sel": "[data-r=\"s4p30\"]",
+   "tag": "p",
+   "start": 2696.71
+  },
+  {
+   "sel": "[data-r=\"s4p32\"]",
+   "tag": "h3",
+   "start": 2711.8,
+   "text": "Read It in Context: Matthew 22:21 (BSB)"
+  },
+  {
+   "sel": "[data-r=\"s4p33\"]",
+   "tag": "p",
+   "start": 2717.52
+  },
+  {
+   "sel": "[data-r=\"s4p35\"]",
+   "tag": "p",
+   "start": 2732.96
+  },
+  {
+   "sel": "[data-r=\"s4p37\"]",
+   "tag": "p",
+   "start": 2747.04
+  },
+  {
+   "sel": "[data-r=\"s4p39\"]",
+   "tag": "p",
+   "start": 2760.33
+  },
+  {
+   "sel": "[data-r=\"s4p41\"]",
+   "tag": "p",
+   "start": 2781.54
+  },
+  {
+   "sel": "[data-r=\"s4p42\"]",
+   "tag": "p",
+   "start": 2800.84
+  }
+ ]
+}
