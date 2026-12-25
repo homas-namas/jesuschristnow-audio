@@ -1,7 +1,7 @@
 {
  "slug": "cant-forgive-someone",
  "title": "Can't Forgive Someone",
- "duration": 1881.47,
+ "duration": 1881.6,
  "sections": [
   {
    "heading": null,
@@ -21,7 +21,7 @@
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1627.23
+   "start": 1627.35
   }
  ],
  "marks": [
@@ -416,205 +416,205 @@
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1414.58
+   "start": 1414.7
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1437.18
+   "start": 1437.3
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1441.62
+   "start": 1441.75
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "h3",
-   "start": 1463.18,
+   "start": 1463.3,
    "text": "Forgiving Again Is Part of Forgiving"
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1466.97
+   "start": 1467.1
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1469.94
+   "start": 1470.07
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1477.01
+   "start": 1477.14
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1492.45
+   "start": 1492.57
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1526.24
+   "start": 1526.37
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1550.81
+   "start": 1550.94
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1579.48
+   "start": 1579.6
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1599.53
+   "start": 1599.66
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 1605.55
+   "start": 1605.68
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1630.07
+   "start": 1630.2
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1650.71,
+   "start": 1650.83,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1653.18
+   "start": 1653.3
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1658.67
+   "start": 1658.8
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1664.34
+   "start": 1664.47
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1680.16
+   "start": 1680.28
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1686.0
+   "start": 1686.13
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1691.9
+   "start": 1692.02
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1702.94
+   "start": 1703.06
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1709.03
+   "start": 1709.16
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1716.05
+   "start": 1716.18
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1731.79
+   "start": 1731.91
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1737.73
+   "start": 1737.86
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1742.48
+   "start": 1742.6
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1756.49
+   "start": 1756.62
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1762.16
+   "start": 1762.29
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1767.43
+   "start": 1767.56
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1779.32
+   "start": 1779.44
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1784.34
+   "start": 1784.46
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1789.56
+   "start": 1789.68
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1803.02,
+   "start": 1803.14,
    "text": "Read It in Context: Ephesians 4:32 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1808.29
+   "start": 1808.41
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1826.05
+   "start": 1826.18
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1835.49
+   "start": 1835.62
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1843.83
+   "start": 1843.96
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1855.77
+   "start": 1855.9
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1866.09
+   "start": 1866.21
   }
  ]
 }

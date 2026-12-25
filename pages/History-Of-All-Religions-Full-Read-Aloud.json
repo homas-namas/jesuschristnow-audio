@@ -1,7 +1,7 @@
 {
  "slug": "history-of-all-religions",
  "title": "All History of All Religions Related",
- "duration": 4152.44,
+ "duration": 4152.01,
  "sections": [
   {
    "heading": null,
@@ -11,27 +11,27 @@
   {
    "heading": "The Timeline",
    "anchor": "[data-r=\"s1\"]",
-   "start": 83.17
+   "start": 83.05
   },
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s2\"]",
-   "start": 2078.48
+   "start": 2078.1
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2841.67
+   "start": 2841.3
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s4\"]",
-   "start": 3643.52
+   "start": 3643.1
   },
   {
    "heading": "How These Counts Are Kept",
    "anchor": "[data-r=\"s5\"]",
-   "start": 4100.99
+   "start": 4100.56
   }
  ],
  "marks": [
@@ -54,1130 +54,1130 @@
   {
    "sel": "[data-r=\"s0p3\"]",
    "tag": "p",
-   "start": 43.92
+   "start": 43.79
   },
   {
    "sel": "[data-r=\"s1p0\"]",
    "tag": "p",
-   "start": 85.59
+   "start": 85.47
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 92.11,
+   "start": 91.99,
    "text": "When Did People First Know There Is a God?"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 96.31
+   "start": 96.18
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "li",
-   "start": 108.29
+   "start": 108.17
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "li",
-   "start": 128.7
+   "start": 128.58
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "li",
-   "start": 137.15
+   "start": 137.02
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 150.09
+   "start": 149.96
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 163.53
+   "start": 163.4
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "h3",
-   "start": 169.27,
+   "start": 169.15,
    "text": "Folk & Traditional Religions"
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 172.74
+   "start": 172.62
   },
   {
    "sel": "[data-r=\"s1p10\"]",
    "tag": "p",
-   "start": 181.89
+   "start": 181.76
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 212.88
+   "start": 212.75
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 220.92
+   "start": 220.8
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 228.91
+   "start": 228.79
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "h3",
-   "start": 234.76,
+   "start": 234.63,
    "text": "Hinduism"
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 236.95
+   "start": 236.83
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 245.22
+   "start": 245.1
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 271.71
+   "start": 271.58
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 277.95
+   "start": 277.83
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "p",
-   "start": 285.94
+   "start": 285.82
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "h3",
-   "start": 290.64,
+   "start": 290.51,
    "text": "Judaism"
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 293.01
+   "start": 292.88
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 301.3
+   "start": 301.18
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 324.84
+   "start": 324.71
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 330.93
+   "start": 330.81
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 338.92
+   "start": 338.8
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "h3",
-   "start": 343.82,
+   "start": 343.69,
    "text": "Jainism"
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 345.96
+   "start": 345.84
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 356.78
+   "start": 356.66
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 383.49
+   "start": 383.37
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 389.44
+   "start": 389.31
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 397.43
+   "start": 397.3
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "h3",
-   "start": 402.15,
+   "start": 402.02,
    "text": "Buddhism"
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 404.27
+   "start": 404.14
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 410.94
+   "start": 410.81
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 439.7
+   "start": 439.57
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 446.19
+   "start": 446.07
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 454.18
+   "start": 454.06
   },
   {
    "sel": "[data-r=\"s1p43\"]",
    "tag": "h3",
-   "start": 458.7,
+   "start": 458.58,
    "text": "Christianity"
   },
   {
    "sel": "[data-r=\"s1p44\"]",
    "tag": "p",
-   "start": 461.22
+   "start": 461.1
   },
   {
    "sel": "[data-r=\"s1p45\"]",
    "tag": "p",
-   "start": 470.37
+   "start": 470.24
   },
   {
    "sel": "[data-r=\"s1p47\"]",
    "tag": "p",
-   "start": 505.9
+   "start": 505.77
   },
   {
    "sel": "[data-r=\"s1p48\"]",
    "tag": "p",
-   "start": 512.14
+   "start": 512.02
   },
   {
    "sel": "[data-r=\"s1p49\"]",
    "tag": "p",
-   "start": 520.13
+   "start": 520.01
   },
   {
    "sel": "[data-r=\"s1p50\"]",
    "tag": "h3",
-   "start": 526.05,
+   "start": 525.93,
    "text": "Shinto"
   },
   {
    "sel": "[data-r=\"s1p51\"]",
    "tag": "p",
-   "start": 528.02
+   "start": 527.9
   },
   {
    "sel": "[data-r=\"s1p52\"]",
    "tag": "p",
-   "start": 532.99
+   "start": 532.87
   },
   {
    "sel": "[data-r=\"s1p54\"]",
    "tag": "p",
-   "start": 562.68
+   "start": 562.55
   },
   {
    "sel": "[data-r=\"s1p55\"]",
    "tag": "p",
-   "start": 568.6
+   "start": 568.47
   },
   {
    "sel": "[data-r=\"s1p57\"]",
    "tag": "h3",
-   "start": 576.59,
+   "start": 576.46,
    "text": "Islam"
   },
   {
    "sel": "[data-r=\"s1p58\"]",
    "tag": "p",
-   "start": 578.73
+   "start": 578.61
   },
   {
    "sel": "[data-r=\"s1p59\"]",
    "tag": "p",
-   "start": 589.2
+   "start": 589.08
   },
   {
    "sel": "[data-r=\"s1p61\"]",
    "tag": "p",
-   "start": 620.19
+   "start": 620.06
   },
   {
    "sel": "[data-r=\"s1p62\"]",
    "tag": "p",
-   "start": 626.36
+   "start": 626.23
   },
   {
    "sel": "[data-r=\"s1p64\"]",
    "tag": "h3",
-   "start": 634.35,
+   "start": 634.22,
    "text": "Sikhism"
   },
   {
    "sel": "[data-r=\"s1p65\"]",
    "tag": "p",
-   "start": 636.57
+   "start": 636.44
   },
   {
    "sel": "[data-r=\"s1p66\"]",
    "tag": "p",
-   "start": 645.24
+   "start": 645.11
   },
   {
    "sel": "[data-r=\"s1p68\"]",
    "tag": "p",
-   "start": 672.25
+   "start": 672.12
   },
   {
    "sel": "[data-r=\"s1p69\"]",
    "tag": "p",
-   "start": 678.37
+   "start": 678.24
   },
   {
    "sel": "[data-r=\"s1p70\"]",
    "tag": "p",
-   "start": 686.36
+   "start": 686.23
   },
   {
    "sel": "[data-r=\"s1p71\"]",
    "tag": "h3",
-   "start": 691.38,
+   "start": 691.25,
    "text": "Atheist"
   },
   {
    "sel": "[data-r=\"s1p72\"]",
    "tag": "p",
-   "start": 693.47
+   "start": 693.35
   },
   {
    "sel": "[data-r=\"s1p73\"]",
    "tag": "p",
-   "start": 716.29
+   "start": 716.16
   },
   {
    "sel": "[data-r=\"s1p75\"]",
    "tag": "p",
-   "start": 740.1
+   "start": 739.97
   },
   {
    "sel": "[data-r=\"s1p76\"]",
    "tag": "p",
-   "start": 749.39
+   "start": 749.27
   },
   {
    "sel": "[data-r=\"s1p78\"]",
    "tag": "h3",
-   "start": 757.38,
+   "start": 757.26,
    "text": "Theist"
   },
   {
    "sel": "[data-r=\"s1p79\"]",
    "tag": "p",
-   "start": 759.08
+   "start": 758.95
   },
   {
    "sel": "[data-r=\"s1p80\"]",
    "tag": "p",
-   "start": 775.67
+   "start": 775.54
   },
   {
    "sel": "[data-r=\"s1p82\"]",
    "tag": "p",
-   "start": 798.6
+   "start": 798.48
   },
   {
    "sel": "[data-r=\"s1p83\"]",
    "tag": "p",
-   "start": 808.52
+   "start": 808.4
   },
   {
    "sel": "[data-r=\"s1p84\"]",
    "tag": "p",
-   "start": 819.94
+   "start": 819.51
   },
   {
    "sel": "[data-r=\"s1p85\"]",
    "tag": "h3",
-   "start": 825.28,
+   "start": 824.86,
    "text": "Latter-day Saints (Mormonism)"
   },
   {
    "sel": "[data-r=\"s1p86\"]",
    "tag": "p",
-   "start": 828.75
+   "start": 828.33
   },
   {
    "sel": "[data-r=\"s1p87\"]",
    "tag": "p",
-   "start": 836.92
+   "start": 836.5
   },
   {
    "sel": "[data-r=\"s1p89\"]",
    "tag": "p",
-   "start": 865.43
+   "start": 865.01
   },
   {
    "sel": "[data-r=\"s1p90\"]",
    "tag": "p",
-   "start": 873.08
+   "start": 872.78
   },
   {
    "sel": "[data-r=\"s1p92\"]",
    "tag": "h3",
-   "start": 881.07,
+   "start": 880.77,
    "text": "Bahá'í Faith"
   },
   {
    "sel": "[data-r=\"s1p93\"]",
    "tag": "p",
-   "start": 883.46
+   "start": 883.16
   },
   {
    "sel": "[data-r=\"s1p94\"]",
    "tag": "p",
-   "start": 894.88
+   "start": 894.58
   },
   {
    "sel": "[data-r=\"s1p96\"]",
    "tag": "p",
-   "start": 920.75
+   "start": 920.45
   },
   {
    "sel": "[data-r=\"s1p97\"]",
    "tag": "p",
-   "start": 926.64
+   "start": 926.34
   },
   {
    "sel": "[data-r=\"s1p99\"]",
    "tag": "h3",
-   "start": 934.63,
+   "start": 934.33,
    "text": "Spiritism"
   },
   {
    "sel": "[data-r=\"s1p100\"]",
    "tag": "p",
-   "start": 937.0
+   "start": 936.7
   },
   {
    "sel": "[data-r=\"s1p101\"]",
    "tag": "p",
-   "start": 945.55
+   "start": 945.25
   },
   {
    "sel": "[data-r=\"s1p103\"]",
    "tag": "p",
-   "start": 979.08
+   "start": 978.78
   },
   {
    "sel": "[data-r=\"s1p104\"]",
    "tag": "p",
-   "start": 984.4
+   "start": 984.1
   },
   {
    "sel": "[data-r=\"s1p106\"]",
    "tag": "h3",
-   "start": 992.39,
+   "start": 992.09,
    "text": "Seventh-day Adventists"
   },
   {
    "sel": "[data-r=\"s1p107\"]",
    "tag": "p",
-   "start": 995.46
+   "start": 995.16
   },
   {
    "sel": "[data-r=\"s1p108\"]",
    "tag": "p",
-   "start": 1006.45
+   "start": 1006.23
   },
   {
    "sel": "[data-r=\"s1p110\"]",
    "tag": "p",
-   "start": 1035.41
+   "start": 1035.19
   },
   {
    "sel": "[data-r=\"s1p111\"]",
    "tag": "p",
-   "start": 1042.33
+   "start": 1042.18
   },
   {
    "sel": "[data-r=\"s1p112\"]",
    "tag": "p",
-   "start": 1050.32
+   "start": 1050.17
   },
   {
    "sel": "[data-r=\"s1p113\"]",
    "tag": "h3",
-   "start": 1055.19,
+   "start": 1055.04,
    "text": "Jehovah's Witnesses"
   },
   {
    "sel": "[data-r=\"s1p114\"]",
    "tag": "p",
-   "start": 1058.16
+   "start": 1058.01
   },
   {
    "sel": "[data-r=\"s1p115\"]",
    "tag": "p",
-   "start": 1069.83
+   "start": 1069.68
   },
   {
    "sel": "[data-r=\"s1p117\"]",
    "tag": "p",
-   "start": 1095.6
+   "start": 1095.45
   },
   {
    "sel": "[data-r=\"s1p118\"]",
    "tag": "p",
-   "start": 1102.22
+   "start": 1102.12
   },
   {
    "sel": "[data-r=\"s1p119\"]",
    "tag": "p",
-   "start": 1110.21
+   "start": 1110.11
   },
   {
    "sel": "[data-r=\"s1p120\"]",
    "tag": "h3",
-   "start": 1115.25,
+   "start": 1115.15,
    "text": "Spiritualist"
   },
   {
    "sel": "[data-r=\"s1p121\"]",
    "tag": "p",
-   "start": 1117.57
+   "start": 1117.47
   },
   {
    "sel": "[data-r=\"s1p122\"]",
    "tag": "p",
-   "start": 1133.04
+   "start": 1132.94
   },
   {
    "sel": "[data-r=\"s1p124\"]",
    "tag": "p",
-   "start": 1155.73
+   "start": 1155.63
   },
   {
    "sel": "[data-r=\"s1p125\"]",
    "tag": "p",
-   "start": 1169.67
+   "start": 1169.57
   },
   {
    "sel": "[data-r=\"s1p126\"]",
    "tag": "p",
-   "start": 1186.41
+   "start": 1186.04
   },
   {
    "sel": "[data-r=\"s1p127\"]",
    "tag": "p",
-   "start": 1290.28
+   "start": 1289.9
   },
   {
    "sel": "[data-r=\"s1p128\"]",
    "tag": "p",
-   "start": 1394.17
+   "start": 1393.79
   },
   {
    "sel": "[data-r=\"s1p129\"]",
    "tag": "p",
-   "start": 1498.26
+   "start": 1497.88
   },
   {
    "sel": "[data-r=\"s1p130\"]",
    "tag": "p",
-   "start": 1618.7
+   "start": 1618.32
   },
   {
    "sel": "[data-r=\"s1p131\"]",
    "tag": "p",
-   "start": 1740.13
+   "start": 1739.76
   },
   {
    "sel": "[data-r=\"s1p132\"]",
    "tag": "p",
-   "start": 1850.21
+   "start": 1849.84
   },
   {
    "sel": "[data-r=\"s1p133\"]",
    "tag": "p",
-   "start": 1961.06
+   "start": 1960.69
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 2080.47,
+   "start": 2080.1,
    "text": "There are so many religions because people were made to seek God and drifted from Him, and the true faith is the one God confirmed by raising Jesus from the dead."
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 2091.59
+   "start": 2091.22
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 2096.81
+   "start": 2096.44
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 2111.28
+   "start": 2110.91
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 2149.83
+   "start": 2149.45
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 2207.13
+   "start": 2206.76
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 2240.95
+   "start": 2240.57
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 2246.17
+   "start": 2245.79
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "h3",
-   "start": 2277.83,
+   "start": 2277.45,
    "text": "About three in four people on earth identify with a religion, just as the Bible says people everywhere were made to seek God."
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "p",
-   "start": 2287.1
+   "start": 2286.72
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "p",
-   "start": 2291.49
+   "start": 2291.12
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 2297.19
+   "start": 2296.82
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 2330.49
+   "start": 2330.12
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 2378.68
+   "start": 2378.3
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 2424.27
+   "start": 2423.89
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 2431.06
+   "start": 2430.69
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "h3",
-   "start": 2463.81,
+   "start": 2463.44,
    "text": "Christianity rests on a dated public event: Jesus was put to death under Pontius Pilate, and His followers said He rose and appeared to many."
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 2474.61
+   "start": 2474.23
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 2480.63
+   "start": 2480.25
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 2488.75
+   "start": 2488.37
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 2526.7
+   "start": 2526.32
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 2578.17
+   "start": 2577.79
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 2609.87
+   "start": 2609.49
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 2615.94
+   "start": 2615.56
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "h3",
-   "start": 2647.24,
+   "start": 2646.86,
    "text": "The Bible explains the many beliefs as one human family drifting from the one Creator, from Babel onward."
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 2655.46
+   "start": 2655.08
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 2663.65
+   "start": 2663.28
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 2674.37
+   "start": 2674.0
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 2728.19
+   "start": 2727.82
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 2765.01
+   "start": 2764.64
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 2804.45
+   "start": 2804.08
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 2813.77
+   "start": 2813.39
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2843.42,
+   "start": 2843.04,
    "text": "Religions that give opposite answers cannot all be true, though each may hold some truth."
   },
   {
    "sel": "[data-r=\"s3p2\"]",
    "tag": "p",
-   "start": 2850.26
+   "start": 2849.89
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2853.81
+   "start": 2853.43
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "li",
-   "start": 2859.38
+   "start": 2859.0
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "li",
-   "start": 2868.9
+   "start": 2868.52
   },
   {
    "sel": "[data-r=\"s3p6\"]",
    "tag": "li",
-   "start": 2880.12
+   "start": 2879.74
   },
   {
    "sel": "[data-r=\"s3p7\"]",
    "tag": "li",
-   "start": 2883.91
+   "start": 2883.54
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2889.46
+   "start": 2889.08
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2915.24
+   "start": 2914.87
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2973.77
+   "start": 2973.35
   },
   {
    "sel": "[data-r=\"s3p11\"]",
    "tag": "p",
-   "start": 3003.87
+   "start": 3003.45
   },
   {
    "sel": "[data-r=\"s3p12\"]",
    "tag": "p",
-   "start": 3011.49
+   "start": 3011.06
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "h3",
-   "start": 3038.59,
+   "start": 3038.17,
    "text": "A faith built on a dated public event can be tested, and Christianity stakes everything on that test."
   },
   {
    "sel": "[data-r=\"s3p16\"]",
    "tag": "p",
-   "start": 3046.71
+   "start": 3046.29
   },
   {
    "sel": "[data-r=\"s3p17\"]",
    "tag": "p",
-   "start": 3049.56
+   "start": 3049.13
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "li",
-   "start": 3056.55
+   "start": 3056.13
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "li",
-   "start": 3063.4
+   "start": 3062.97
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "li",
-   "start": 3072.42
+   "start": 3071.99
   },
   {
    "sel": "[data-r=\"s3p21\"]",
    "tag": "li",
-   "start": 3078.09
+   "start": 3077.66
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "p",
-   "start": 3085.68
+   "start": 3085.26
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 3108.68
+   "start": 3108.26
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 3166.12
+   "start": 3165.7
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 3201.34
+   "start": 3200.92
   },
   {
    "sel": "[data-r=\"s3p26\"]",
    "tag": "p",
-   "start": 3207.79
+   "start": 3207.36
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "h3",
-   "start": 3233.31,
+   "start": 3232.89,
    "text": "A fair search asks the same questions of every faith, including Christianity."
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 3239.73
+   "start": 3239.31
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "p",
-   "start": 3242.9
+   "start": 3242.48
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "li",
-   "start": 3250.02
+   "start": 3249.6
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "li",
-   "start": 3259.87
+   "start": 3259.44
   },
   {
    "sel": "[data-r=\"s3p34\"]",
    "tag": "li",
-   "start": 3275.62
+   "start": 3275.2
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "li",
-   "start": 3283.22
+   "start": 3282.79
   },
   {
    "sel": "[data-r=\"s3p36\"]",
    "tag": "p",
-   "start": 3290.29
+   "start": 3289.86
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 3310.39
+   "start": 3309.97
   },
   {
    "sel": "[data-r=\"s3p38\"]",
    "tag": "p",
-   "start": 3365.13
+   "start": 3364.7
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 3397.75
+   "start": 3397.32
   },
   {
    "sel": "[data-r=\"s3p40\"]",
    "tag": "p",
-   "start": 3404.49
+   "start": 3404.06
   },
   {
    "sel": "[data-r=\"s3p43\"]",
    "tag": "h3",
-   "start": 3434.36,
+   "start": 3433.93,
    "text": "If people cannot climb up to God, the true answer must be a God who comes down, and that is the gospel of grace."
   },
   {
    "sel": "[data-r=\"s3p44\"]",
    "tag": "p",
-   "start": 3443.1
+   "start": 3442.68
   },
   {
    "sel": "[data-r=\"s3p45\"]",
    "tag": "p",
-   "start": 3446.42
+   "start": 3446.0
   },
   {
    "sel": "[data-r=\"s3p46\"]",
    "tag": "li",
-   "start": 3453.37
+   "start": 3452.94
   },
   {
    "sel": "[data-r=\"s3p47\"]",
    "tag": "li",
-   "start": 3460.84
+   "start": 3460.41
   },
   {
    "sel": "[data-r=\"s3p48\"]",
    "tag": "li",
-   "start": 3468.98
+   "start": 3468.56
   },
   {
    "sel": "[data-r=\"s3p49\"]",
    "tag": "li",
-   "start": 3479.23
+   "start": 3478.8
   },
   {
    "sel": "[data-r=\"s3p50\"]",
    "tag": "p",
-   "start": 3487.55
+   "start": 3487.12
   },
   {
    "sel": "[data-r=\"s3p51\"]",
    "tag": "p",
-   "start": 3509.82
+   "start": 3509.4
   },
   {
    "sel": "[data-r=\"s3p52\"]",
    "tag": "p",
-   "start": 3570.55
+   "start": 3570.13
   },
   {
    "sel": "[data-r=\"s3p53\"]",
    "tag": "p",
-   "start": 3603.0
+   "start": 3602.58
   },
   {
    "sel": "[data-r=\"s3p54\"]",
    "tag": "p",
-   "start": 3608.6
+   "start": 3608.17
   },
   {
    "sel": "[data-r=\"s4p0\"]",
    "tag": "p",
-   "start": 3646.37
+   "start": 3645.94
   },
   {
    "sel": "[data-r=\"s4p1\"]",
    "tag": "h3",
-   "start": 3667.38,
+   "start": 3666.95,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s4p3\"]",
    "tag": "p",
-   "start": 3669.85
+   "start": 3669.42
   },
   {
    "sel": "[data-r=\"s4p4\"]",
    "tag": "p",
-   "start": 3676.34
+   "start": 3675.92
   },
   {
    "sel": "[data-r=\"s4p5\"]",
    "tag": "p",
-   "start": 3687.94
+   "start": 3687.51
   },
   {
    "sel": "[data-r=\"s4p8\"]",
    "tag": "p",
-   "start": 3715.81
+   "start": 3715.39
   },
   {
    "sel": "[data-r=\"s4p9\"]",
    "tag": "p",
-   "start": 3722.43
+   "start": 3722.01
   },
   {
    "sel": "[data-r=\"s4p10\"]",
    "tag": "p",
-   "start": 3732.85
+   "start": 3732.43
   },
   {
    "sel": "[data-r=\"s4p13\"]",
    "tag": "p",
-   "start": 3756.68
+   "start": 3756.26
   },
   {
    "sel": "[data-r=\"s4p14\"]",
    "tag": "p",
-   "start": 3762.55
+   "start": 3762.13
   },
   {
    "sel": "[data-r=\"s4p15\"]",
    "tag": "p",
-   "start": 3773.92
+   "start": 3773.5
   },
   {
    "sel": "[data-r=\"s4p18\"]",
    "tag": "p",
-   "start": 3801.15
+   "start": 3800.73
   },
   {
    "sel": "[data-r=\"s4p19\"]",
    "tag": "p",
-   "start": 3806.65
+   "start": 3806.22
   },
   {
    "sel": "[data-r=\"s4p20\"]",
    "tag": "p",
-   "start": 3815.19
+   "start": 3814.77
   },
   {
    "sel": "[data-r=\"s4p23\"]",
    "tag": "p",
-   "start": 3840.27
+   "start": 3839.85
   },
   {
    "sel": "[data-r=\"s4p24\"]",
    "tag": "p",
-   "start": 3846.17
+   "start": 3845.74
   },
   {
    "sel": "[data-r=\"s4p25\"]",
    "tag": "p",
-   "start": 3858.46
+   "start": 3858.03
   },
   {
    "sel": "[data-r=\"s4p28\"]",
    "tag": "p",
-   "start": 3886.71
+   "start": 3886.29
   },
   {
    "sel": "[data-r=\"s4p29\"]",
    "tag": "p",
-   "start": 3892.16
+   "start": 3891.73
   },
   {
    "sel": "[data-r=\"s4p30\"]",
    "tag": "p",
-   "start": 3903.03
+   "start": 3902.6
   },
   {
    "sel": "[data-r=\"s4p32\"]",
    "tag": "h3",
-   "start": 3930.11,
+   "start": 3929.68,
    "text": "Read It in Context: Acts 17:26–27 (BSB)"
   },
   {
    "sel": "[data-r=\"s4p33\"]",
    "tag": "p",
-   "start": 3937.05
+   "start": 3936.63
   },
   {
    "sel": "[data-r=\"s4p35\"]",
    "tag": "p",
-   "start": 3967.46
+   "start": 3967.04
   },
   {
    "sel": "[data-r=\"s4p37\"]",
    "tag": "p",
-   "start": 3996.52
+   "start": 3996.09
   },
   {
    "sel": "[data-r=\"s4p39\"]",
    "tag": "p",
-   "start": 4021.39
+   "start": 4020.97
   },
   {
    "sel": "[data-r=\"s4p41\"]",
    "tag": "p",
-   "start": 4052.92
+   "start": 4052.5
   },
   {
    "sel": "[data-r=\"s4p42\"]",
    "tag": "p",
-   "start": 4082.23
+   "start": 4081.8
   },
   {
    "sel": "[data-r=\"s5p0\"]",
    "tag": "p",
-   "start": 4104.03
+   "start": 4103.61
   }
  ]
 }

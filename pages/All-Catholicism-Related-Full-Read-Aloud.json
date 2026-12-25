@@ -1,7 +1,7 @@
 {
  "slug": "all-catholicism-related",
  "title": "All Catholicism Related",
- "duration": 3160.05,
+ "duration": 3160.11,
  "sections": [
   {
    "heading": null,
@@ -11,27 +11,27 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 907.45
+   "start": 908.17
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1657.46
+   "start": 1656.93
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2483.3
+   "start": 2482.78
   },
   {
    "heading": "Questions",
    "anchor": "[data-r=\"s4\"]",
-   "start": 3012.01
+   "start": 3011.48
   },
   {
    "heading": "The Good, and the Shortcomings to Avoid",
    "anchor": "[data-r=\"s5\"]",
-   "start": 3014.8
+   "start": 3014.28
   }
  ],
  "marks": [
@@ -59,584 +59,584 @@
   {
    "sel": "[data-r=\"s0p4\"]",
    "tag": "p",
-   "start": 212.11
+   "start": 212.58
   },
   {
    "sel": "[data-r=\"s0p5\"]",
    "tag": "p",
-   "start": 329.69
+   "start": 330.16
   },
   {
    "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
-   "start": 441.21
+   "start": 441.91
   },
   {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 549.91
+   "start": 550.73
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "p",
-   "start": 678.46
+   "start": 679.38
   },
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 808.49
+   "start": 809.37
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 909.44,
+   "start": 910.17,
    "text": "Not all of them: Catholics share the Bible's core about Jesus, but the teachings added on authority, Mary, the Mass and purgatory do not pass the test of Scripture."
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 921.26
+   "start": 921.99
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 925.33
+   "start": 926.06
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 930.18
+   "start": 930.9
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 980.7
+   "start": 981.43
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 1029.05
+   "start": 1029.77
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 1053.21
+   "start": 1053.93
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 1059.98
+   "start": 1060.7
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "h3",
-   "start": 1096.4,
+   "start": 1097.13,
    "text": "Three teachings every Catholic must believe were defined in 1854, 1870 and 1950, more than eighteen centuries after the apostles."
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 1108.3
+   "start": 1109.02
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 1111.12
+   "start": 1111.84
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 1129.99
+   "start": 1130.56
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 1186.09
+   "start": 1186.71
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 1226.58
+   "start": 1227.21
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 1248.97
+   "start": 1249.59
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 1259.38
+   "start": 1260.01
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 1295.51,
+   "start": 1294.98,
    "text": "The sale of indulgences for the dead helped spark the Reformation in 1517, and the teaching beneath them is still in place."
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 1305.15
+   "start": 1304.63
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 1308.8
+   "start": 1308.27
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 1315.12
+   "start": 1314.59
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 1369.93
+   "start": 1369.41
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1410.48
+   "start": 1409.96
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1434.87
+   "start": 1434.34
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1445.66
+   "start": 1445.13
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "h3",
-   "start": 1478.51,
+   "start": 1477.98,
    "text": "The Catechism says no one can rely on his works to conclude he is saved, but the Bible was written so that believers may know they have eternal life."
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 1489.3
+   "start": 1488.78
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 1493.2
+   "start": 1492.67
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 1500.69
+   "start": 1500.17
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1544.27
+   "start": 1543.75
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1582.75
+   "start": 1582.22
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1614.45
+   "start": 1613.92
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1621.54
+   "start": 1621.01
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1659.2,
+   "start": 1658.68,
    "text": "No, a rule that can be added to cannot be the final test, so Scripture must judge every tradition, Catholic or Protestant."
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1668.52
+   "start": 1668.0
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1671.99
+   "start": 1671.47
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1677.16
+   "start": 1676.64
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1691.46
+   "start": 1690.93
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1701.28
+   "start": 1700.75
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1714.54
+   "start": 1714.02
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1748.79
+   "start": 1748.26
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1792.06
+   "start": 1791.53
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1809.69
+   "start": 1809.17
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1818.39
+   "start": 1817.86
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 1859.98,
+   "start": 1859.46,
    "text": "If there is one mediator between God and people, then adding other go-betweens does not give more access; it hides the open door."
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1869.8
+   "start": 1869.28
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1873.45
+   "start": 1872.92
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1878.97
+   "start": 1878.44
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1888.19
+   "start": 1887.66
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 1899.83
+   "start": 1899.31
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1914.95
+   "start": 1914.42
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1947.49
+   "start": 1946.97
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 2002.43
+   "start": 2001.91
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 2018.62
+   "start": 2018.1
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 2028.09
+   "start": 2027.56
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 2064.89,
+   "start": 2064.36,
    "text": "A sacrifice that has made believers perfect for all time cannot need to be offered again, or finished in purgatory."
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 2073.71
+   "start": 2073.18
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 2077.2
+   "start": 2076.68
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 2081.02
+   "start": 2080.5
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 2091.29
+   "start": 2090.77
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 2101.24
+   "start": 2100.71
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 2118.73
+   "start": 2118.2
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 2148.0
+   "start": 2147.47
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 2210.18
+   "start": 2209.66
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 2221.07
+   "start": 2220.54
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 2231.43
+   "start": 2230.91
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "h3",
-   "start": 2271.09,
+   "start": 2270.56,
    "text": "If salvation is a gift of grace, it cannot also be kept up by our works, so it can be received with full assurance."
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 2279.91
+   "start": 2279.38
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 2283.8
+   "start": 2283.28
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "li",
-   "start": 2290.72
+   "start": 2290.2
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "li",
-   "start": 2301.69
+   "start": 2301.17
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "li",
-   "start": 2317.06
+   "start": 2316.53
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 2331.95
+   "start": 2331.42
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "p",
-   "start": 2365.48
+   "start": 2364.96
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "p",
-   "start": 2408.11
+   "start": 2407.59
   },
   {
    "sel": "[data-r=\"s2p49\"]",
    "tag": "p",
-   "start": 2428.2
+   "start": 2427.67
   },
   {
    "sel": "[data-r=\"s2p50\"]",
    "tag": "p",
-   "start": 2438.59
+   "start": 2438.06
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 2486.15
+   "start": 2485.62
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2510.21,
+   "start": 2509.68,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2512.68
+   "start": 2512.15
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 2520.15
+   "start": 2519.62
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 2535.03
+   "start": 2534.51
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2570.18
+   "start": 2569.66
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2576.93
+   "start": 2576.4
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2590.59
+   "start": 2590.06
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 2627.28
+   "start": 2626.76
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2633.78
+   "start": 2633.25
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2648.61
+   "start": 2648.09
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2681.69
+   "start": 2681.16
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2687.98
+   "start": 2687.46
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2700.6
+   "start": 2700.07
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2735.47
+   "start": 2734.94
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2740.96
+   "start": 2740.44
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2754.55
+   "start": 2754.03
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2789.52
+   "start": 2789.0
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2795.37
+   "start": 2794.84
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2812.7
+   "start": 2812.18
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2845.65,
+   "start": 2845.13,
    "text": "Read It in Context: Acts 17:11 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2851.15
+   "start": 2850.62
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2874.83
+   "start": 2874.31
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2901.73
+   "start": 2901.2
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2931.63
+   "start": 2931.11
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2964.47
+   "start": 2963.95
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2996.02
+   "start": 2995.5
   },
   {
    "sel": "[data-r=\"s5p0\"]",
    "tag": "p",
-   "start": 3018.62
+   "start": 3018.1
   },
   {
    "sel": "[data-r=\"s5p1\"]",
    "tag": "h3",
-   "start": 3034.86,
+   "start": 3034.34,
    "text": "The Good"
   },
   {
    "sel": "[data-r=\"s5p2\"]",
    "tag": "p",
-   "start": 3036.78
+   "start": 3036.26
   },
   {
    "sel": "[data-r=\"s5p3\"]",
    "tag": "h3",
-   "start": 3082.61,
+   "start": 3082.08,
    "text": "The Shortcomings to Avoid"
   },
   {
    "sel": "[data-r=\"s5p4\"]",
    "tag": "p",
-   "start": 3085.73
+   "start": 3085.2
   }
  ]
 }

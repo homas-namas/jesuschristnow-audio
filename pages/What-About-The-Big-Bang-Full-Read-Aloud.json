@@ -1,7 +1,7 @@
 {
  "slug": "what-about-the-big-bang",
  "title": "What about the Big Bang?",
- "duration": 2362.23,
+ "duration": 2361.8,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 569.16
+   "start": 568.88
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1287.89
+   "start": 1287.47
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2066.04
+   "start": 2065.61
   }
  ],
  "marks": [
@@ -44,572 +44,572 @@
   {
    "sel": "[data-r=\"s0p3\"]",
    "tag": "p",
-   "start": 140.44
+   "start": 140.16
   },
   {
    "sel": "[data-r=\"s0p4\"]",
    "tag": "p",
-   "start": 202.09
+   "start": 201.81
   },
   {
    "sel": "[data-r=\"s0p5\"]",
    "tag": "p",
-   "start": 282.92
+   "start": 282.65
   },
   {
    "sel": "[data-r=\"s0p6\"]",
    "tag": "p",
-   "start": 354.77
+   "start": 354.49
   },
   {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 446.43
+   "start": 446.15
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "p",
-   "start": 512.62
+   "start": 512.35
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 571.15,
+   "start": 570.88,
    "text": "A Priest and an Astronomer Found the Universe Is Expanding"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 576.25
+   "start": 575.97
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 579.47
+   "start": 579.19
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 589.54
+   "start": 589.26
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 632.65
+   "start": 632.38
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 678.11
+   "start": 677.64
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 731.82
+   "start": 731.27
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 738.96
+   "start": 738.41
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "h3",
-   "start": 752.53,
+   "start": 751.98,
    "text": "The Leftover Heat of the Beginning Was Found in 1965"
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 758.2
+   "start": 757.65
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 760.72
+   "start": 760.17
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 767.84
+   "start": 767.29
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 800.43
+   "start": 799.88
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 845.15
+   "start": 844.6
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 909.23
+   "start": 908.8
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 915.45
+   "start": 915.02
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 930.66,
+   "start": 930.24,
    "text": "Some Scientists Resisted a Beginning Because It Sounded Like Creation"
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 936.58
+   "start": 936.16
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 939.43
+   "start": 939.0
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 945.67
+   "start": 945.25
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 978.2
+   "start": 977.77
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1025.95
+   "start": 1025.53
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1083.18
+   "start": 1082.75
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1089.07
+   "start": 1088.65
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "h3",
-   "start": 1111.85,
+   "start": 1111.43,
    "text": "Physicists Showed an Expanding Universe Cannot Be Eternal"
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 1116.6
+   "start": 1116.17
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 1119.57
+   "start": 1119.14
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 1133.64
+   "start": 1133.21
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1169.69
+   "start": 1169.26
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1207.54
+   "start": 1207.11
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1267.21
+   "start": 1266.78
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1271.85
+   "start": 1271.43
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1289.64,
+   "start": 1289.21,
    "text": "Whatever Begins to Exist Has a Cause"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1293.68
+   "start": 1293.26
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1296.58
+   "start": 1296.15
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1301.27
+   "start": 1300.85
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1305.29
+   "start": 1304.87
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1308.69
+   "start": 1308.26
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1312.48
+   "start": 1312.06
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1353.31
+   "start": 1352.88
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1390.35
+   "start": 1389.92
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1446.13
+   "start": 1445.7
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1450.77
+   "start": 1450.35
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 1467.16,
+   "start": 1466.73,
    "text": "The Cause of the Universe Must Be Beyond Space, Time and Matter"
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1472.55
+   "start": 1472.13
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1475.42
+   "start": 1475.0
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1485.07
+   "start": 1484.64
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1490.34
+   "start": 1489.91
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 1494.33
+   "start": 1493.91
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "li",
-   "start": 1501.88
+   "start": 1501.45
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1510.5
+   "start": 1510.07
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1546.29
+   "start": 1545.87
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1606.65
+   "start": 1606.23
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1655.36
+   "start": 1654.93
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1659.9
+   "start": 1659.48
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "h3",
-   "start": 1670.99,
+   "start": 1670.57,
    "text": "Science Can Describe the Beginning but Not Explain Why There Is One"
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1676.56
+   "start": 1676.14
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1679.08
+   "start": 1678.66
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 1686.38
+   "start": 1685.95
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 1692.12
+   "start": 1691.7
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "li",
-   "start": 1697.49
+   "start": 1697.07
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "li",
-   "start": 1704.54
+   "start": 1704.11
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1710.88
+   "start": 1710.46
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1747.09
+   "start": 1746.67
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1792.35
+   "start": 1791.93
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1845.56
+   "start": 1845.13
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1850.38
+   "start": 1849.95
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "h3",
-   "start": 1866.14,
+   "start": 1865.71,
    "text": "Something Cannot Come From Nothing"
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1869.53
+   "start": 1869.11
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1872.6
+   "start": 1872.18
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "li",
-   "start": 1881.77
+   "start": 1881.35
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "li",
-   "start": 1888.64
+   "start": 1888.22
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "li",
-   "start": 1892.54
+   "start": 1892.11
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "li",
-   "start": 1899.98
+   "start": 1899.56
   },
   {
    "sel": "[data-r=\"s2p49\"]",
    "tag": "p",
-   "start": 1907.65
+   "start": 1907.23
   },
   {
    "sel": "[data-r=\"s2p50\"]",
    "tag": "p",
-   "start": 1935.26
+   "start": 1934.83
   },
   {
    "sel": "[data-r=\"s2p51\"]",
    "tag": "p",
-   "start": 1981.57
+   "start": 1981.14
   },
   {
    "sel": "[data-r=\"s2p52\"]",
    "tag": "p",
-   "start": 2038.99
+   "start": 2038.56
   },
   {
    "sel": "[data-r=\"s2p53\"]",
    "tag": "p",
-   "start": 2046.68
+   "start": 2046.26
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 2068.88
+   "start": 2068.46
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2088.57,
+   "start": 2088.14,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2091.04
+   "start": 2090.61
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 2099.61
+   "start": 2099.18
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 2104.98
+   "start": 2104.55
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2120.49
+   "start": 2120.06
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2126.43
+   "start": 2126.01
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2133.63
+   "start": 2133.2
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 2150.74
+   "start": 2150.31
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2156.23
+   "start": 2155.81
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2161.95
+   "start": 2161.53
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2178.51
+   "start": 2178.09
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2185.51
+   "start": 2185.08
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2191.4
+   "start": 2190.98
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2209.59
+   "start": 2209.16
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2216.41
+   "start": 2215.98
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2222.25
+   "start": 2221.83
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2238.14
+   "start": 2237.71
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2244.73
+   "start": 2244.31
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2252.18
+   "start": 2251.75
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2264.44,
+   "start": 2264.02,
    "text": "Read It in Context: Hebrews 11:3 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2269.66
+   "start": 2269.24
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2288.55
+   "start": 2288.12
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2303.73
+   "start": 2303.31
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2315.99
+   "start": 2315.57
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2330.46
+   "start": 2330.03
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2346.84
+   "start": 2346.42
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "slug": "how-old-is-the-earth",
  "title": "How Old Is the Earth?",
- "duration": 1228.17,
+ "duration": 1229.67,
  "sections": [
   {
    "heading": null,
@@ -26,22 +26,22 @@
   {
    "heading": "The Young-Earth Critiques, and the Replies",
    "anchor": "[data-r=\"s4\"]",
-   "start": 779.69
+   "start": 781.19
   },
   {
    "heading": "Three Christian Views",
    "anchor": "[data-r=\"s5\"]",
-   "start": 1080.75
+   "start": 1082.25
   },
   {
    "heading": "What About Dinosaurs?",
    "anchor": "[data-r=\"s6\"]",
-   "start": 1145.09
+   "start": 1146.59
   },
   {
    "heading": "Where This Leaves Us",
    "anchor": "[data-r=\"s7\"]",
-   "start": 1184.33
+   "start": 1185.83
   }
  ],
  "marks": [
@@ -105,248 +105,248 @@
   {
    "sel": "[data-r=\"s3p6\"]",
    "tag": "p",
-   "start": 236.62
+   "start": 237.09
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 255.11
+   "start": 255.58
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 309.12
+   "start": 309.59
   },
   {
    "sel": "[data-r=\"s3p12\"]",
    "tag": "h3",
-   "start": 359.14,
+   "start": 359.62,
    "text": "The age of the universe: the Planck satellite and a model"
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 363.89
+   "start": 364.36
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 409.76
+   "start": 410.24
   },
   {
    "sel": "[data-r=\"s3p17\"]",
    "tag": "p",
-   "start": 423.55
+   "start": 424.03
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 443.14
+   "start": 443.61
   },
   {
    "sel": "[data-r=\"s3p21\"]",
    "tag": "p",
-   "start": 494.71
+   "start": 495.19
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "h3",
-   "start": 570.97,
+   "start": 571.44,
    "text": "Carbon-14 dating"
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 574.01
+   "start": 574.49
   },
   {
    "sel": "[data-r=\"s3p26\"]",
    "tag": "p",
-   "start": 619.71
+   "start": 620.19
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 625.98
+   "start": 626.46
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 633.28
+   "start": 633.75
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 667.13,
+   "start": 667.61,
    "text": "Counting layers: tree rings, ice and lake layers"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 671.85
+   "start": 672.33
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 727.28
+   "start": 728.78
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 737.62
+   "start": 739.12
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 746.49
+   "start": 747.99
   },
   {
    "sel": "[data-r=\"s4p0\"]",
    "tag": "p",
-   "start": 783.41
+   "start": 784.91
   },
   {
    "sel": "[data-r=\"s4p1\"]",
    "tag": "h3",
-   "start": 797.65,
+   "start": 799.15,
    "text": "Helium in zircons"
   },
   {
    "sel": "[data-r=\"s4p2\"]",
    "tag": "p",
-   "start": 800.62
+   "start": 802.12
   },
   {
    "sel": "[data-r=\"s4p3\"]",
    "tag": "p",
-   "start": 805.92
+   "start": 807.42
   },
   {
    "sel": "[data-r=\"s4p6\"]",
    "tag": "p",
-   "start": 831.96
+   "start": 833.46
   },
   {
    "sel": "[data-r=\"s4p8\"]",
    "tag": "h3",
-   "start": 861.54,
+   "start": 863.04,
    "text": "Carbon-14 found in coal and diamonds"
   },
   {
    "sel": "[data-r=\"s4p9\"]",
    "tag": "p",
-   "start": 865.84
+   "start": 867.34
   },
   {
    "sel": "[data-r=\"s4p10\"]",
    "tag": "p",
-   "start": 872.41
+   "start": 873.91
   },
   {
    "sel": "[data-r=\"s4p13\"]",
    "tag": "p",
-   "start": 891.55
+   "start": 893.05
   },
   {
    "sel": "[data-r=\"s4p15\"]",
    "tag": "h3",
-   "start": 922.91,
+   "start": 924.41,
    "text": "The starting assumptions (constant decay rate, known starting amount, closed system) cannot be proven, so the ages are not reliable."
   },
   {
    "sel": "[data-r=\"s4p16\"]",
    "tag": "p",
-   "start": 932.81
+   "start": 934.31
   },
   {
    "sel": "[data-r=\"s4p17\"]",
    "tag": "p",
-   "start": 937.25
+   "start": 938.75
   },
   {
    "sel": "[data-r=\"s4p20\"]",
    "tag": "p",
-   "start": 947.15
+   "start": 948.65
   },
   {
    "sel": "[data-r=\"s4p22\"]",
    "tag": "h3",
-   "start": 985.5,
+   "start": 987.0,
    "text": "Mount St. Helens"
   },
   {
    "sel": "[data-r=\"s4p24\"]",
    "tag": "p",
-   "start": 988.2
+   "start": 989.7
   },
   {
    "sel": "[data-r=\"s4p27\"]",
    "tag": "p",
-   "start": 1008.59
+   "start": 1010.09
   },
   {
    "sel": "[data-r=\"s4p29\"]",
    "tag": "h3",
-   "start": 1040.32,
+   "start": 1041.82,
    "text": "Ice core layers"
   },
   {
    "sel": "[data-r=\"s4p31\"]",
    "tag": "p",
-   "start": 1043.04
+   "start": 1044.54
   },
   {
    "sel": "[data-r=\"s4p34\"]",
    "tag": "p",
-   "start": 1056.18
+   "start": 1057.68
   },
   {
    "sel": "[data-r=\"s5p0\"]",
    "tag": "h3",
-   "start": 1083.64,
+   "start": 1085.14,
    "text": "Young-earth creation"
   },
   {
    "sel": "[data-r=\"s5p1\"]",
    "tag": "p",
-   "start": 1086.31
+   "start": 1087.81
   },
   {
    "sel": "[data-r=\"s5p3\"]",
    "tag": "h3",
-   "start": 1098.03,
+   "start": 1099.53,
    "text": "Old-earth creation (day-age)"
   },
   {
    "sel": "[data-r=\"s5p4\"]",
    "tag": "p",
-   "start": 1101.45
+   "start": 1102.95
   },
   {
    "sel": "[data-r=\"s5p6\"]",
    "tag": "h3",
-   "start": 1118.18,
+   "start": 1119.68,
    "text": "Genesis does not fix a date (evolutionary creation and related readings)"
   },
   {
    "sel": "[data-r=\"s5p7\"]",
    "tag": "p",
-   "start": 1124.58
+   "start": 1126.08
   },
   {
    "sel": "[data-r=\"s6p0\"]",
    "tag": "p",
-   "start": 1147.98
+   "start": 1149.48
   },
   {
    "sel": "[data-r=\"s7p0\"]",
    "tag": "p",
-   "start": 1187.13
+   "start": 1188.63
   },
   {
    "sel": "[data-r=\"s7p1\"]",
    "tag": "p",
-   "start": 1208.34
+   "start": 1209.84
   }
  ]
 }
