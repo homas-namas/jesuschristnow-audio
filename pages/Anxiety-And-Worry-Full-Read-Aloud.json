@@ -1,7 +1,7 @@
 {
  "slug": "anxiety-and-worry",
  "title": "Anxiety and Worry",
- "duration": 2346.64,
+ "duration": 2346.86,
  "sections": [
   {
    "heading": null,
@@ -21,7 +21,7 @@
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2084.32
+   "start": 2084.55
   }
  ],
  "marks": [
@@ -467,169 +467,169 @@
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1958.73
+   "start": 1958.96
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 1980.41
+   "start": 1980.63
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "p",
-   "start": 2006.87
+   "start": 2007.1
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "p",
-   "start": 2031.11
+   "start": 2031.33
   },
   {
    "sel": "[data-r=\"s2p49\"]",
    "tag": "p",
-   "start": 2050.85
+   "start": 2051.08
   },
   {
    "sel": "[data-r=\"s2p50\"]",
    "tag": "p",
-   "start": 2056.5
+   "start": 2056.72
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 2087.17
+   "start": 2087.39
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2107.03,
+   "start": 2107.25,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2109.5
+   "start": 2109.72
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 2114.97
+   "start": 2115.19
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 2119.91
+   "start": 2120.14
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2136.45
+   "start": 2136.67
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2142.09
+   "start": 2142.32
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2147.46
+   "start": 2147.69
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 2165.25
+   "start": 2165.47
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2171.09
+   "start": 2171.32
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2177.29
+   "start": 2177.51
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2192.4
+   "start": 2192.62
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2197.42
+   "start": 2197.64
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2202.69
+   "start": 2202.91
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2214.63
+   "start": 2214.85
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2222.1
+   "start": 2222.32
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2228.94
+   "start": 2229.17
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2243.8
+   "start": 2244.03
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2249.9
+   "start": 2250.12
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2255.59
+   "start": 2255.82
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2266.61,
+   "start": 2266.83,
    "text": "Read It in Context: 1 Peter 5:7 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2272.05
+   "start": 2272.28
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2286.94
+   "start": 2287.17
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2301.75
+   "start": 2301.98
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2309.39
+   "start": 2309.62
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2321.73
+   "start": 2321.96
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2331.25
+   "start": 2331.48
   }
  ]
 }

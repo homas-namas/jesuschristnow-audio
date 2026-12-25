@@ -1,7 +1,7 @@
 {
  "slug": "ufos-and-science",
  "title": "All UFOs, Myths and Miracles? Related",
- "duration": 3707.66,
+ "duration": 3708.93,
  "sections": [
   {
    "heading": null,
@@ -871,38 +871,38 @@
   {
    "sel": "[data-r=\"s5p32\"]",
    "tag": "h3",
-   "start": 3555.22,
+   "start": 3555.55,
    "text": "Read It in Context: John 20:30–31 (BSB)"
   },
   {
    "sel": "[data-r=\"s5p33\"]",
    "tag": "p",
-   "start": 3560.94
+   "start": 3561.27
   },
   {
    "sel": "[data-r=\"s5p35\"]",
    "tag": "p",
-   "start": 3588.48
+   "start": 3588.8
   },
   {
    "sel": "[data-r=\"s5p37\"]",
    "tag": "p",
-   "start": 3611.63
+   "start": 3611.95
   },
   {
    "sel": "[data-r=\"s5p39\"]",
    "tag": "p",
-   "start": 3633.16
+   "start": 3633.48
   },
   {
    "sel": "[data-r=\"s5p41\"]",
    "tag": "p",
-   "start": 3661.89
+   "start": 3663.16
   },
   {
    "sel": "[data-r=\"s5p42\"]",
    "tag": "p",
-   "start": 3690.57
+   "start": 3691.85
   }
  ]
 }

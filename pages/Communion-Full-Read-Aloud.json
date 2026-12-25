@@ -1,7 +1,7 @@
 {
  "slug": "communion",
  "title": "Communion",
- "duration": 2119.05,
+ "duration": 2120.22,
  "sections": [
   {
    "heading": null,
@@ -21,7 +21,7 @@
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1841.07
+   "start": 1842.24
   }
  ],
  "marks": [
@@ -355,251 +355,251 @@
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1453.23
+   "start": 1454.4
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1458.37
+   "start": 1459.55
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "h3",
-   "start": 1479.15,
+   "start": 1480.33,
    "text": "Communion Is a Family Meal That Unites Believers"
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1484.07
+   "start": 1485.25
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1487.04
+   "start": 1488.22
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1491.64
+   "start": 1492.81
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1514.74
+   "start": 1515.92
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1552.24
+   "start": 1553.41
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1581.09
+   "start": 1582.27
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1618.61
+   "start": 1619.78
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1631.8
+   "start": 1632.97
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1636.34
+   "start": 1637.52
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "h3",
-   "start": 1655.52,
+   "start": 1656.7,
    "text": "The Meal Points Beyond Itself to Jesus"
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1659.32
+   "start": 1660.49
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1662.34
+   "start": 1663.51
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1668.31
+   "start": 1669.48
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1707.44
+   "start": 1708.62
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1742.15
+   "start": 1743.33
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1763.64
+   "start": 1764.81
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1791.81
+   "start": 1792.98
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1813.17
+   "start": 1814.34
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 1817.91
+   "start": 1819.09
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1843.91
+   "start": 1845.09
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1862.85,
+   "start": 1864.02,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1865.32
+   "start": 1866.49
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1871.61
+   "start": 1872.79
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1878.18
+   "start": 1879.36
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1892.67
+   "start": 1893.85
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1898.52
+   "start": 1899.69
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1905.56
+   "start": 1906.74
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1923.22
+   "start": 1924.4
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1929.32
+   "start": 1930.49
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1935.86
+   "start": 1937.04
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1950.01
+   "start": 1951.18
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1957.48
+   "start": 1958.65
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1962.97
+   "start": 1964.15
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1975.34
+   "start": 1976.51
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1982.18
+   "start": 1983.36
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1986.83
+   "start": 1988.0
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2000.84
+   "start": 2002.01
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2007.31
+   "start": 2008.48
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2014.78
+   "start": 2015.95
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2028.44,
+   "start": 2029.62,
    "text": "Read It in Context: 1 Corinthians 11:26 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2034.49
+   "start": 2035.66
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2052.65
+   "start": 2053.83
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2062.92
+   "start": 2064.09
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2073.93
+   "start": 2075.11
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2092.55
+   "start": 2093.72
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2103.66
+   "start": 2104.84
   }
  ]
 }
