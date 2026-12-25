@@ -1,7 +1,7 @@
 {
  "slug": "jonah-and-the-great-fish",
  "title": "Jonah and the Great Fish",
- "duration": 2529.1,
+ "duration": 2529.85,
  "sections": [
   {
    "heading": null,
@@ -11,7 +11,7 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 754.72
+   "start": 755.17
   },
   {
    "heading": "Logic",
@@ -21,12 +21,12 @@
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 2116.41
+   "start": 2117.16
   },
   {
    "heading": "Also on This Site",
    "anchor": "[data-r=\"s4\"]",
-   "start": 2526.35
+   "start": 2527.1
   }
  ],
  "marks": [
@@ -79,18 +79,18 @@
   {
    "sel": "[data-r=\"s0p9\"]",
    "tag": "p",
-   "start": 610.33
+   "start": 610.78
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 756.71,
+   "start": 757.16,
    "text": "Yes, Jonah was swallowed by a great fish, because the Bible says God appointed it and Jesus treated it as history."
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 765.56
+   "start": 766.01
   },
   {
    "sel": "[data-r=\"s1p3\"]",
@@ -416,215 +416,215 @@
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1885.68
+   "start": 1886.43
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1910.33
+   "start": 1911.08
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1917.7
+   "start": 1918.45
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "h3",
-   "start": 1943.74,
+   "start": 1944.49,
    "text": "If God cared for wicked Nineveh, He cares for you, whatever you have run from."
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1949.71
+   "start": 1950.46
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1952.3
+   "start": 1953.05
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "li",
-   "start": 1958.45
+   "start": 1959.2
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "li",
-   "start": 1964.22
+   "start": 1964.97
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "li",
-   "start": 1971.01
+   "start": 1971.76
   },
   {
    "sel": "[data-r=\"s2p49\"]",
    "tag": "li",
-   "start": 1976.6
+   "start": 1977.35
   },
   {
    "sel": "[data-r=\"s2p50\"]",
    "tag": "p",
-   "start": 1982.57
+   "start": 1983.32
   },
   {
    "sel": "[data-r=\"s2p51\"]",
    "tag": "p",
-   "start": 2004.24
+   "start": 2004.99
   },
   {
    "sel": "[data-r=\"s2p52\"]",
    "tag": "p",
-   "start": 2051.79
+   "start": 2052.54
   },
   {
    "sel": "[data-r=\"s2p53\"]",
    "tag": "p",
-   "start": 2079.34
+   "start": 2080.09
   },
   {
    "sel": "[data-r=\"s2p54\"]",
    "tag": "p",
-   "start": 2087.83
+   "start": 2088.58
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 2119.26
+   "start": 2120.01
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 2140.19,
+   "start": 2140.94,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 2142.66
+   "start": 2143.41
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 2150.13
+   "start": 2150.88
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 2160.6
+   "start": 2161.35
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 2180.61
+   "start": 2181.36
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 2186.97
+   "start": 2187.72
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 2199.49
+   "start": 2200.24
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 2225.57
+   "start": 2226.32
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2231.02
+   "start": 2231.77
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2240.94
+   "start": 2241.69
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2259.77
+   "start": 2260.52
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2265.92
+   "start": 2266.67
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2276.26
+   "start": 2277.01
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2295.64
+   "start": 2296.39
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2301.11
+   "start": 2301.86
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2311.41
+   "start": 2312.16
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2336.46
+   "start": 2337.21
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2342.95
+   "start": 2343.7
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2354.27
+   "start": 2355.02
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2380.56,
+   "start": 2381.31,
    "text": "Read It in Context: Matthew 12:40 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2385.9
+   "start": 2386.65
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2406.14
+   "start": 2406.89
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2430.0
+   "start": 2430.75
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2451.78
+   "start": 2452.53
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2480.19
+   "start": 2480.94
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2508.77
+   "start": 2509.52
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "slug": "jesus-paid-it-all",
  "title": "Jesus Paid It All",
- "duration": 1755.0,
+ "duration": 1758.87,
  "sections": [
   {
    "heading": null,
@@ -16,12 +16,12 @@
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1008.48
+   "start": 1012.25
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1433.8
+   "start": 1437.57
   }
  ],
  "marks": [
@@ -141,502 +141,502 @@
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "h3",
-   "start": 524.39,
+   "start": 528.16,
    "text": "Why a Crucified Savior Was Hard to Accept"
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "p",
-   "start": 528.61
+   "start": 532.38
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 531.88
+   "start": 535.65
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 539.27
+   "start": 543.04
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 562.56
+   "start": 566.33
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 601.06
+   "start": 604.83
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 618.25
+   "start": 622.02
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 623.17
+   "start": 626.94
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "h3",
-   "start": 648.68,
+   "start": 652.45,
    "text": "Rome Mocked Christians for Worshiping a Crucified Man"
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 653.37
+   "start": 657.14
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 658.32
+   "start": 662.09
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 678.16
+   "start": 681.93
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 712.78
+   "start": 716.55
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 737.49
+   "start": 741.26
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 759.92
+   "start": 763.69
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 764.67
+   "start": 768.44
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "h3",
-   "start": 782.13,
+   "start": 785.9,
    "text": "Jesus Died at Passover as the True Lamb"
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 786.32
+   "start": 790.09
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 789.52
+   "start": 793.29
   },
   {
    "sel": "[data-r=\"s1p43\"]",
    "tag": "p",
-   "start": 800.54
+   "start": 804.31
   },
   {
    "sel": "[data-r=\"s1p44\"]",
    "tag": "p",
-   "start": 829.81
+   "start": 833.58
   },
   {
    "sel": "[data-r=\"s1p45\"]",
    "tag": "p",
-   "start": 860.67
+   "start": 864.44
   },
   {
    "sel": "[data-r=\"s1p46\"]",
    "tag": "p",
-   "start": 882.38
+   "start": 886.15
   },
   {
    "sel": "[data-r=\"s1p48\"]",
    "tag": "h3",
-   "start": 886.55,
+   "start": 890.32,
    "text": "“It Is Finished” Means the Work Is Complete"
   },
   {
    "sel": "[data-r=\"s1p49\"]",
    "tag": "p",
-   "start": 890.8
+   "start": 894.57
   },
   {
    "sel": "[data-r=\"s1p50\"]",
    "tag": "p",
-   "start": 893.84
+   "start": 897.61
   },
   {
    "sel": "[data-r=\"s1p51\"]",
    "tag": "p",
-   "start": 899.34
+   "start": 903.11
   },
   {
    "sel": "[data-r=\"s1p52\"]",
    "tag": "p",
-   "start": 923.2
+   "start": 926.97
   },
   {
    "sel": "[data-r=\"s1p53\"]",
    "tag": "p",
-   "start": 956.88
+   "start": 960.65
   },
   {
    "sel": "[data-r=\"s1p54\"]",
    "tag": "p",
-   "start": 979.18
+   "start": 982.95
   },
   {
    "sel": "[data-r=\"s1p55\"]",
    "tag": "p",
-   "start": 985.58
+   "start": 989.35
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1010.23,
+   "start": 1014.0,
    "text": "At the Cross, Justice and Mercy Are Both Kept"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1014.5
+   "start": 1018.27
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1017.79
+   "start": 1021.56
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1022.84
+   "start": 1026.61
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1028.58
+   "start": 1032.35
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1033.98
+   "start": 1037.75
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1046.65
+   "start": 1050.42
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1068.28
+   "start": 1072.05
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1086.09
+   "start": 1089.86
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1090.81
+   "start": 1094.58
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "h3",
-   "start": 1113.94,
+   "start": 1117.71,
    "text": "One Death Can Pay for All Because of Who Died"
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "p",
-   "start": 1118.06
+   "start": 1121.83
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1121.3
+   "start": 1125.07
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "li",
-   "start": 1126.97
+   "start": 1130.74
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "li",
-   "start": 1131.52
+   "start": 1135.29
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1141.89
+   "start": 1145.66
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1149.16
+   "start": 1152.93
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1166.89
+   "start": 1170.66
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1183.68
+   "start": 1187.45
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1190.97
+   "start": 1194.74
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "h3",
-   "start": 1212.65,
+   "start": 1216.42,
    "text": "Jesus Chose the Cross; It Was Not Forced on Him"
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1217.27
+   "start": 1221.04
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1220.62
+   "start": 1224.39
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "li",
-   "start": 1232.11
+   "start": 1235.88
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "li",
-   "start": 1240.08
+   "start": 1243.85
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "li",
-   "start": 1250.5
+   "start": 1254.27
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1257.32
+   "start": 1261.09
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1278.91
+   "start": 1282.68
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1300.06
+   "start": 1303.83
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1306.16
+   "start": 1309.93
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "h3",
-   "start": 1325.24,
+   "start": 1329.01,
    "text": "Christ's Sacrifice Was Once for All, With Nothing to Add"
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1330.23
+   "start": 1334.0
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1333.18
+   "start": 1336.95
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "li",
-   "start": 1338.77
+   "start": 1342.54
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "li",
-   "start": 1348.47
+   "start": 1352.24
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "li",
-   "start": 1357.14
+   "start": 1360.91
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1368.78
+   "start": 1372.55
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1391.44
+   "start": 1395.21
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1403.6
+   "start": 1407.37
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1409.24
+   "start": 1413.01
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1436.64
+   "start": 1440.41
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1456.9,
+   "start": 1460.67,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1459.37
+   "start": 1463.14
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1470.49
+   "start": 1474.26
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1478.48
+   "start": 1482.25
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1497.71
+   "start": 1501.48
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1505.18
+   "start": 1508.95
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1512.15
+   "start": 1515.92
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1530.64
+   "start": 1534.41
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1536.76
+   "start": 1540.53
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1542.33
+   "start": 1546.1
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1559.51
+   "start": 1563.28
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1565.23
+   "start": 1569.0
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1572.05
+   "start": 1575.82
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1586.84
+   "start": 1590.61
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1593.98
+   "start": 1597.75
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1599.73
+   "start": 1603.5
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1617.79
+   "start": 1621.68
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1624.73
+   "start": 1628.63
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1632.08
+   "start": 1635.97
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1650.71,
+   "start": 1654.61,
    "text": "Read It in Context: John 19:30 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1655.98
+   "start": 1659.88
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1675.09
+   "start": 1678.96
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1691.63
+   "start": 1695.5
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1705.29
+   "start": 1709.16
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1720.03
+   "start": 1723.9
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1739.62
+   "start": 1743.49
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "slug": "tithing",
  "title": "Tithing",
- "duration": 2119.0,
+ "duration": 2119.32,
  "sections": [
   {
    "heading": null,
@@ -16,12 +16,12 @@
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1158.34
+   "start": 1159.56
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1858.3
+   "start": 1857.57
   }
  ],
  "marks": [
@@ -253,338 +253,338 @@
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 1131.29
+   "start": 1132.51
   },
   {
    "sel": "[data-r=\"s1p43\"]",
    "tag": "p",
-   "start": 1135.26
+   "start": 1136.48
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1160.09,
+   "start": 1161.31,
    "text": "The New Testament Calls for Deeper Giving, Not Less"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1164.68
+   "start": 1165.9
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1167.55
+   "start": 1168.77
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1176.07
+   "start": 1177.29
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1203.24
+   "start": 1204.46
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1232.73
+   "start": 1233.95
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1267.33
+   "start": 1268.1
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1313.38
+   "start": 1314.15
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1318.68
+   "start": 1319.45
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "h3",
-   "start": 1342.73,
+   "start": 1343.5,
    "text": "Giving Frees Your Heart From Money"
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "p",
-   "start": 1346.17
+   "start": 1346.94
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1348.99
+   "start": 1349.76
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1357.13
+   "start": 1357.9
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1378.68
+   "start": 1379.45
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1413.73
+   "start": 1414.5
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1442.85
+   "start": 1443.09
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1459.33
+   "start": 1459.57
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1493.7
+   "start": 1493.95
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1497.7
+   "start": 1497.94
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "h3",
-   "start": 1523.8,
+   "start": 1524.04,
    "text": "Give First, Give Regularly, Grow Over Time"
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1528.19
+   "start": 1528.44
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1530.24
+   "start": 1530.48
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1535.16
+   "start": 1535.4
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1562.39
+   "start": 1562.63
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1599.78
+   "start": 1599.55
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1625.58
+   "start": 1625.35
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1656.86
+   "start": 1656.63
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1660.98
+   "start": 1660.75
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "h3",
-   "start": 1684.96,
+   "start": 1684.73,
    "text": "Everything We Have Already Belongs to God"
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1688.95
+   "start": 1688.72
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1691.95
+   "start": 1691.72
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1696.72
+   "start": 1696.49
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1737.66
+   "start": 1737.43
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1776.15
+   "start": 1775.42
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1808.44
+   "start": 1807.71
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1832.46
+   "start": 1831.73
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1838.22
+   "start": 1837.49
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1861.15
+   "start": 1860.42
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1879.91,
+   "start": 1879.18,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1882.38
+   "start": 1881.65
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1888.22
+   "start": 1887.49
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1895.17
+   "start": 1894.44
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1909.13
+   "start": 1908.4
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1915.13
+   "start": 1915.45
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1920.35
+   "start": 1920.67
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1933.89
+   "start": 1934.21
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1939.98
+   "start": 1940.3
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1946.93
+   "start": 1947.25
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1960.89
+   "start": 1961.21
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1969.46
+   "start": 1969.78
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1975.43
+   "start": 1975.75
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1985.85
+   "start": 1986.17
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1993.32
+   "start": 1993.64
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1998.46
+   "start": 1998.78
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2008.28
+   "start": 2008.6
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2014.22
+   "start": 2014.54
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2018.52
+   "start": 2018.84
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2032.33,
+   "start": 2032.65,
    "text": "Read It in Context: 2 Corinthians 9:7 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2038.17
+   "start": 2038.49
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2058.78
+   "start": 2059.1
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2068.47
+   "start": 2068.79
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2078.06
+   "start": 2078.38
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2092.18
+   "start": 2092.5
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2103.62
+   "start": 2103.94
   }
  ]
 }

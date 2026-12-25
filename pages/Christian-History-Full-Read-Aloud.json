@@ -1,7 +1,7 @@
 {
  "slug": "christian-history",
  "title": "All Christian History Related",
- "duration": 1604.03,
+ "duration": 1604.38,
  "sections": [
   {
    "heading": null,
@@ -16,22 +16,22 @@
   {
    "heading": "See the Chart Free",
    "anchor": "[data-r=\"s2\"]",
-   "start": 460.0
+   "start": 460.35
   },
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s3\"]",
-   "start": 467.49
+   "start": 467.84
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s4\"]",
-   "start": 886.61
+   "start": 886.96
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s5\"]",
-   "start": 1333.62
+   "start": 1333.97
   }
  ],
  "marks": [
@@ -144,502 +144,502 @@
   {
    "sel": "[data-r=\"s2p0\"]",
    "tag": "p",
-   "start": 462.62
+   "start": 462.97
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 469.48,
+   "start": 469.83,
    "text": "A Wall Chart 23 Feet Long"
   },
   {
    "sel": "[data-r=\"s3p2\"]",
    "tag": "p",
-   "start": 473.15
+   "start": 473.5
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 477.2
+   "start": 477.55
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 486.14
+   "start": 486.49
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 510.38
+   "start": 510.73
   },
   {
    "sel": "[data-r=\"s3p6\"]",
    "tag": "p",
-   "start": 530.68
+   "start": 531.03
   },
   {
    "sel": "[data-r=\"s3p7\"]",
    "tag": "p",
-   "start": 543.05
+   "start": 543.4
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 548.84
+   "start": 549.19
   },
   {
    "sel": "[data-r=\"s3p11\"]",
    "tag": "h3",
-   "start": 567.92,
+   "start": 568.27,
    "text": "An Oregon Pioneer Drew a Map of All History"
   },
   {
    "sel": "[data-r=\"s3p12\"]",
    "tag": "p",
-   "start": 572.37
+   "start": 572.72
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 575.39
+   "start": 575.74
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 581.71
+   "start": 582.06
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 605.39
+   "start": 605.74
   },
   {
    "sel": "[data-r=\"s3p16\"]",
    "tag": "p",
-   "start": 627.62
+   "start": 627.97
   },
   {
    "sel": "[data-r=\"s3p17\"]",
    "tag": "p",
-   "start": 641.01
+   "start": 641.36
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 645.68
+   "start": 646.03
   },
   {
    "sel": "[data-r=\"s3p21\"]",
    "tag": "h3",
-   "start": 668.73,
+   "start": 669.08,
    "text": "Ussher Added Up the Years of the Bible"
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "p",
-   "start": 672.53
+   "start": 672.88
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 675.4
+   "start": 675.75
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 689.39
+   "start": 689.74
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 715.77
+   "start": 716.12
   },
   {
    "sel": "[data-r=\"s3p26\"]",
    "tag": "p",
-   "start": 735.48
+   "start": 735.83
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "p",
-   "start": 754.47
+   "start": 754.82
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 758.94
+   "start": 759.29
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "h3",
-   "start": 782.67,
+   "start": 783.02,
    "text": "God Set the Times of Every Nation"
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "p",
-   "start": 786.49
+   "start": 786.84
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 791.86
+   "start": 792.21
   },
   {
    "sel": "[data-r=\"s3p34\"]",
    "tag": "p",
-   "start": 805.53
+   "start": 805.88
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 823.41
+   "start": 823.76
   },
   {
    "sel": "[data-r=\"s3p36\"]",
    "tag": "p",
-   "start": 846.25
+   "start": 846.6
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 859.81
+   "start": 860.16
   },
   {
    "sel": "[data-r=\"s3p38\"]",
    "tag": "p",
-   "start": 866.93
+   "start": 867.28
   },
   {
    "sel": "[data-r=\"s4p1\"]",
    "tag": "h3",
-   "start": 888.36,
+   "start": 888.71,
    "text": "One Clock for Every Nation"
   },
   {
    "sel": "[data-r=\"s4p2\"]",
    "tag": "p",
-   "start": 891.65
+   "start": 892.0
   },
   {
    "sel": "[data-r=\"s4p3\"]",
    "tag": "p",
-   "start": 895.0
+   "start": 895.35
   },
   {
    "sel": "[data-r=\"s4p4\"]",
    "tag": "li",
-   "start": 905.87
+   "start": 906.22
   },
   {
    "sel": "[data-r=\"s4p5\"]",
    "tag": "li",
-   "start": 913.39
+   "start": 913.74
   },
   {
    "sel": "[data-r=\"s4p6\"]",
    "tag": "li",
-   "start": 920.36
+   "start": 920.71
   },
   {
    "sel": "[data-r=\"s4p7\"]",
    "tag": "p",
-   "start": 927.33
+   "start": 927.68
   },
   {
    "sel": "[data-r=\"s4p8\"]",
    "tag": "p",
-   "start": 949.81
+   "start": 950.16
   },
   {
    "sel": "[data-r=\"s4p9\"]",
    "tag": "p",
-   "start": 966.97
+   "start": 967.32
   },
   {
    "sel": "[data-r=\"s4p10\"]",
    "tag": "p",
-   "start": 977.66
+   "start": 978.01
   },
   {
    "sel": "[data-r=\"s4p11\"]",
    "tag": "p",
-   "start": 983.38
+   "start": 983.73
   },
   {
    "sel": "[data-r=\"s4p14\"]",
    "tag": "h3",
-   "start": 1004.99,
+   "start": 1005.34,
    "text": "A Book That Names Kings Can Be Checked"
   },
   {
    "sel": "[data-r=\"s4p15\"]",
    "tag": "p",
-   "start": 1008.64
+   "start": 1008.99
   },
   {
    "sel": "[data-r=\"s4p16\"]",
    "tag": "p",
-   "start": 1012.13
+   "start": 1012.48
   },
   {
    "sel": "[data-r=\"s4p17\"]",
    "tag": "li",
-   "start": 1020.15
+   "start": 1020.5
   },
   {
    "sel": "[data-r=\"s4p18\"]",
    "tag": "li",
-   "start": 1026.37
+   "start": 1026.72
   },
   {
    "sel": "[data-r=\"s4p19\"]",
    "tag": "li",
-   "start": 1032.64
+   "start": 1032.99
   },
   {
    "sel": "[data-r=\"s4p20\"]",
    "tag": "p",
-   "start": 1039.61
+   "start": 1039.96
   },
   {
    "sel": "[data-r=\"s4p21\"]",
    "tag": "p",
-   "start": 1061.72
+   "start": 1062.07
   },
   {
    "sel": "[data-r=\"s4p22\"]",
    "tag": "p",
-   "start": 1078.4
+   "start": 1078.75
   },
   {
    "sel": "[data-r=\"s4p23\"]",
    "tag": "p",
-   "start": 1090.49
+   "start": 1090.84
   },
   {
    "sel": "[data-r=\"s4p24\"]",
    "tag": "p",
-   "start": 1095.69
+   "start": 1096.04
   },
   {
    "sel": "[data-r=\"s4p27\"]",
    "tag": "h3",
-   "start": 1113.27,
+   "start": 1113.62,
    "text": "A Chart That Shows Its Sources"
   },
   {
    "sel": "[data-r=\"s4p28\"]",
    "tag": "p",
-   "start": 1116.66
+   "start": 1117.01
   },
   {
    "sel": "[data-r=\"s4p29\"]",
    "tag": "p",
-   "start": 1119.31
+   "start": 1119.66
   },
   {
    "sel": "[data-r=\"s4p30\"]",
    "tag": "li",
-   "start": 1129.13
+   "start": 1129.48
   },
   {
    "sel": "[data-r=\"s4p31\"]",
    "tag": "li",
-   "start": 1134.22
+   "start": 1134.57
   },
   {
    "sel": "[data-r=\"s4p32\"]",
    "tag": "li",
-   "start": 1141.37
+   "start": 1141.72
   },
   {
    "sel": "[data-r=\"s4p33\"]",
    "tag": "p",
-   "start": 1147.09
+   "start": 1147.44
   },
   {
    "sel": "[data-r=\"s4p34\"]",
    "tag": "p",
-   "start": 1169.55
+   "start": 1169.9
   },
   {
    "sel": "[data-r=\"s4p35\"]",
    "tag": "p",
-   "start": 1180.44
+   "start": 1180.79
   },
   {
    "sel": "[data-r=\"s4p36\"]",
    "tag": "p",
-   "start": 1193.0
+   "start": 1193.35
   },
   {
    "sel": "[data-r=\"s4p37\"]",
    "tag": "p",
-   "start": 1198.42
+   "start": 1198.77
   },
   {
    "sel": "[data-r=\"s4p40\"]",
    "tag": "h3",
-   "start": 1216.2,
+   "start": 1216.55,
    "text": "The Same Pattern Runs Across the Whole Chart"
   },
   {
    "sel": "[data-r=\"s4p41\"]",
    "tag": "p",
-   "start": 1220.29
+   "start": 1220.64
   },
   {
    "sel": "[data-r=\"s4p42\"]",
    "tag": "p",
-   "start": 1223.71
+   "start": 1224.06
   },
   {
    "sel": "[data-r=\"s4p43\"]",
    "tag": "li",
-   "start": 1234.16
+   "start": 1234.51
   },
   {
    "sel": "[data-r=\"s4p44\"]",
    "tag": "li",
-   "start": 1240.53
+   "start": 1240.88
   },
   {
    "sel": "[data-r=\"s4p45\"]",
    "tag": "li",
-   "start": 1249.35
+   "start": 1249.7
   },
   {
    "sel": "[data-r=\"s4p46\"]",
    "tag": "p",
-   "start": 1255.49
+   "start": 1255.84
   },
   {
    "sel": "[data-r=\"s4p47\"]",
    "tag": "p",
-   "start": 1275.9
+   "start": 1276.25
   },
   {
    "sel": "[data-r=\"s4p48\"]",
    "tag": "p",
-   "start": 1294.96
+   "start": 1295.31
   },
   {
    "sel": "[data-r=\"s4p49\"]",
    "tag": "p",
-   "start": 1305.87
+   "start": 1306.22
   },
   {
    "sel": "[data-r=\"s4p50\"]",
    "tag": "p",
-   "start": 1312.66
+   "start": 1313.01
   },
   {
    "sel": "[data-r=\"s5p0\"]",
    "tag": "p",
-   "start": 1336.46
+   "start": 1336.81
   },
   {
    "sel": "[data-r=\"s5p1\"]",
    "tag": "h3",
-   "start": 1357.87,
+   "start": 1358.22,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s5p3\"]",
    "tag": "p",
-   "start": 1360.34
+   "start": 1360.69
   },
   {
    "sel": "[data-r=\"s5p4\"]",
    "tag": "p",
-   "start": 1367.21
+   "start": 1367.56
   },
   {
    "sel": "[data-r=\"s5p5\"]",
    "tag": "p",
-   "start": 1376.68
+   "start": 1377.03
   },
   {
    "sel": "[data-r=\"s5p8\"]",
    "tag": "p",
-   "start": 1394.72
+   "start": 1395.07
   },
   {
    "sel": "[data-r=\"s5p9\"]",
    "tag": "p",
-   "start": 1400.66
+   "start": 1401.01
   },
   {
    "sel": "[data-r=\"s5p10\"]",
    "tag": "p",
-   "start": 1407.98
+   "start": 1408.33
   },
   {
    "sel": "[data-r=\"s5p13\"]",
    "tag": "p",
-   "start": 1426.62
+   "start": 1426.97
   },
   {
    "sel": "[data-r=\"s5p14\"]",
    "tag": "p",
-   "start": 1432.46
+   "start": 1432.81
   },
   {
    "sel": "[data-r=\"s5p15\"]",
    "tag": "p",
-   "start": 1438.86
+   "start": 1439.21
   },
   {
    "sel": "[data-r=\"s5p18\"]",
    "tag": "p",
-   "start": 1460.92
+   "start": 1461.27
   },
   {
    "sel": "[data-r=\"s5p19\"]",
    "tag": "p",
-   "start": 1467.94
+   "start": 1468.29
   },
   {
    "sel": "[data-r=\"s5p20\"]",
    "tag": "p",
-   "start": 1477.36
+   "start": 1477.71
   },
   {
    "sel": "[data-r=\"s5p22\"]",
    "tag": "h3",
-   "start": 1495.62,
+   "start": 1495.97,
    "text": "Read It in Context: Acts 17:26 (BSB)"
   },
   {
    "sel": "[data-r=\"s5p23\"]",
    "tag": "p",
-   "start": 1501.21
+   "start": 1501.56
   },
   {
    "sel": "[data-r=\"s5p25\"]",
    "tag": "p",
-   "start": 1523.97
+   "start": 1524.32
   },
   {
    "sel": "[data-r=\"s5p27\"]",
    "tag": "p",
-   "start": 1537.16
+   "start": 1537.51
   },
   {
    "sel": "[data-r=\"s5p29\"]",
    "tag": "p",
-   "start": 1549.8
+   "start": 1550.15
   },
   {
    "sel": "[data-r=\"s5p31\"]",
    "tag": "p",
-   "start": 1569.66
+   "start": 1570.01
   },
   {
    "sel": "[data-r=\"s5p32\"]",
    "tag": "p",
-   "start": 1588.64
+   "start": 1588.99
   }
  ]
 }

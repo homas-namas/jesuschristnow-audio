@@ -1,7 +1,7 @@
 {
  "slug": "doubting-my-faith",
  "title": "Doubting My Faith",
- "duration": 1931.54,
+ "duration": 1933.87,
  "sections": [
   {
    "heading": null,
@@ -16,12 +16,12 @@
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1002.36
+   "start": 1004.53
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1684.56
+   "start": 1686.74
   }
  ],
  "marks": [
@@ -197,384 +197,384 @@
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 771.41
+   "start": 773.53
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 812.36
+   "start": 814.48
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 817.2
+   "start": 819.33
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "h3",
-   "start": 836.03,
+   "start": 838.16,
    "text": "C. S. Lewis Moved From Atheism to Faith"
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 840.25
+   "start": 842.38
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 843.3
+   "start": 845.42
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 848.59
+   "start": 850.72
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 875.82
+   "start": 877.94
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 911.41
+   "start": 913.54
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 946.28
+   "start": 948.45
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 973.41
+   "start": 975.58
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 978.05
+   "start": 980.23
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1004.1,
+   "start": 1006.28,
    "text": "Faith Rests on Events, Not Feelings"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1007.82
+   "start": 1010.0
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1011.22
+   "start": 1013.39
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1015.29
+   "start": 1017.46
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1035.07
+   "start": 1037.24
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1081.74
+   "start": 1083.91
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1113.29
+   "start": 1115.47
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1151.77
+   "start": 1153.95
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1156.02
+   "start": 1158.19
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "h3",
-   "start": 1179.17,
+   "start": 1181.34,
    "text": "Honest Questions Deserve Honest Study"
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "p",
-   "start": 1183.01
+   "start": 1185.19
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1185.63
+   "start": 1187.81
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1189.83
+   "start": 1192.0
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1216.3
+   "start": 1218.48
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1246.55
+   "start": 1248.73
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1282.56
+   "start": 1284.73
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1325.76
+   "start": 1327.93
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1330.88
+   "start": 1333.05
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "h3",
-   "start": 1349.11,
+   "start": 1351.28,
    "text": "God's Grip Is Stronger Than Your Doubt"
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1352.7
+   "start": 1354.88
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1355.55
+   "start": 1357.72
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1358.97
+   "start": 1361.14
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1382.02
+   "start": 1384.2
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1421.84
+   "start": 1424.02
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1443.7
+   "start": 1445.87
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1478.22
+   "start": 1480.39
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1483.11
+   "start": 1485.29
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "h3",
-   "start": 1504.17,
+   "start": 1506.34,
    "text": "Bringing Your Doubts to God Is Itself an Act of Faith"
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1508.94
+   "start": 1511.11
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1512.33
+   "start": 1514.51
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1517.98
+   "start": 1520.15
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1555.44
+   "start": 1557.61
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1606.53
+   "start": 1608.7
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1631.32
+   "start": 1633.5
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1658.54
+   "start": 1660.72
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1663.21
+   "start": 1665.39
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1687.41
+   "start": 1689.58
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1706.72,
+   "start": 1708.89,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1709.19
+   "start": 1711.36
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1715.03
+   "start": 1717.21
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1720.63
+   "start": 1722.8
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1733.59
+   "start": 1735.77
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1739.24
+   "start": 1741.41
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1744.73
+   "start": 1746.91
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1761.3
+   "start": 1763.47
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1767.39
+   "start": 1769.57
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1773.94
+   "start": 1776.11
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1786.08
+   "start": 1788.25
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1791.1
+   "start": 1793.27
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1796.02
+   "start": 1798.19
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1806.66
+   "start": 1808.83
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1812.13
+   "start": 1814.3
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1817.65
+   "start": 1819.82
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1827.64
+   "start": 1829.81
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1832.81
+   "start": 1834.98
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1837.95
+   "start": 1840.13
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1853.66,
+   "start": 1855.84,
    "text": "Read It in Context: Mark 9:24 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1858.81
+   "start": 1860.98
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1874.52
+   "start": 1876.85
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1883.14
+   "start": 1885.46
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1892.25
+   "start": 1894.58
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1904.99
+   "start": 1907.32
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1916.16
+   "start": 1918.48
   }
  ]
 }

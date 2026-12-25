@@ -1,7 +1,7 @@
 {
  "slug": "disrespectful-teens",
  "title": "Disrespectful Teens",
- "duration": 1898.61,
+ "duration": 1898.38,
  "sections": [
   {
    "heading": null,
@@ -16,12 +16,12 @@
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1001.14
+   "start": 1000.91
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1647.61
+   "start": 1647.39
   }
  ],
  "marks": [
@@ -95,486 +95,486 @@
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 391.62
+   "start": 391.47
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 430.21
+   "start": 430.06
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 458.33
+   "start": 458.18
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 490.4
+   "start": 490.25
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 497.09
+   "start": 496.94
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "h3",
-   "start": 520.64,
+   "start": 520.49,
    "text": "A Young King Chose Harshness and Lost a Kingdom"
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 525.04
+   "start": 524.89
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 528.01
+   "start": 527.86
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 532.63
+   "start": 532.48
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 557.25
+   "start": 557.1
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 602.92
+   "start": 602.77
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 624.14
+   "start": 623.99
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 669.38
+   "start": 669.23
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 674.27
+   "start": 674.12
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "h3",
-   "start": 692.68,
+   "start": 692.53,
    "text": "The Door Home Stays Open"
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 695.8
+   "start": 695.65
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 698.92
+   "start": 698.77
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 702.61
+   "start": 702.46
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 725.69
+   "start": 725.54
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 762.56
+   "start": 762.41
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 792.32
+   "start": 792.27
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 815.89
+   "start": 815.84
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 821.31
+   "start": 821.26
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "h3",
-   "start": 840.59,
+   "start": 840.54,
    "text": "Faith Is Passed On in Everyday Moments"
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 844.59
+   "start": 844.54
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 847.88
+   "start": 847.83
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 852.3
+   "start": 852.25
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 886.13
+   "start": 886.08
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 910.39
+   "start": 910.34
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 937.57
+   "start": 937.52
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 976.36
+   "start": 976.14
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 981.36
+   "start": 981.13
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1002.88,
+   "start": 1002.66,
    "text": "Listening Opens Doors That Lectures Close"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1007.1
+   "start": 1006.88
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1009.6
+   "start": 1009.37
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1013.27
+   "start": 1013.04
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1044.72
+   "start": 1044.5
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1081.81
+   "start": 1081.59
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1105.34
+   "start": 1105.11
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1138.47
+   "start": 1138.24
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1143.46
+   "start": 1143.24
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "h3",
-   "start": 1161.22,
+   "start": 1160.99,
    "text": "Choosing Your Battles Is Wisdom"
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "p",
-   "start": 1164.64
+   "start": 1164.41
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1167.66
+   "start": 1167.43
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1171.95
+   "start": 1171.73
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1200.0
+   "start": 1199.78
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1241.7
+   "start": 1241.47
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1273.32
+   "start": 1273.09
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1295.23
+   "start": 1295.0
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1300.2
+   "start": 1299.97
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "h3",
-   "start": 1317.8,
+   "start": 1317.58,
    "text": "A Parent's Apology Teaches More Than a Lecture"
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1322.0
+   "start": 1321.77
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1324.87
+   "start": 1324.64
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1328.74
+   "start": 1328.51
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1348.84
+   "start": 1348.62
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1383.84
+   "start": 1383.61
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1424.44
+   "start": 1424.22
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1448.57
+   "start": 1448.34
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1454.14
+   "start": 1453.91
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "h3",
-   "start": 1470.65,
+   "start": 1470.42,
    "text": "A Teen's Faith Must Become Their Own"
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1474.32
+   "start": 1474.09
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1477.74
+   "start": 1477.51
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1485.73
+   "start": 1485.51
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1517.45
+   "start": 1517.23
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1559.62
+   "start": 1559.4
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1594.11
+   "start": 1593.88
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1622.24
+   "start": 1622.01
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1627.56
+   "start": 1627.33
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1650.46
+   "start": 1650.23
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1671.14,
+   "start": 1670.92,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1673.61
+   "start": 1673.39
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1679.71
+   "start": 1679.48
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1685.6
+   "start": 1685.38
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1698.79
+   "start": 1698.56
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1704.63
+   "start": 1704.41
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1710.9
+   "start": 1710.68
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1725.86
+   "start": 1725.64
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1731.51
+   "start": 1731.28
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1736.73
+   "start": 1736.5
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1751.19
+   "start": 1750.97
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1756.21
+   "start": 1755.99
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1761.76
+   "start": 1761.53
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1776.17
+   "start": 1775.94
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1781.64
+   "start": 1781.41
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1787.56
+   "start": 1787.33
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1798.05
+   "start": 1797.82
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1804.59
+   "start": 1804.37
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1809.96
+   "start": 1809.74
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1822.65,
+   "start": 1822.42,
    "text": "Read It in Context: Proverbs 15:1 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1828.07
+   "start": 1827.84
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1843.98
+   "start": 1843.76
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1852.35
+   "start": 1852.12
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1862.36
+   "start": 1862.14
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1872.6
+   "start": 1872.38
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1883.22
+   "start": 1883.0
   }
  ]
 }
