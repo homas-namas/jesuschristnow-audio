@@ -1,7 +1,7 @@
 {
  "slug": "unanswered-prayer",
  "title": "Unanswered Prayer",
- "duration": 2103.07,
+ "duration": 2104.99,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 452.6
+   "start": 456.35
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1128.58
+   "start": 1132.33
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1834.96
+   "start": 1839.86
   }
  ],
  "marks": [
@@ -64,547 +64,547 @@
   {
    "sel": "[data-r=\"s0p7\"]",
    "tag": "p",
-   "start": 340.06
+   "start": 343.81
   },
   {
    "sel": "[data-r=\"s0p8\"]",
    "tag": "p",
-   "start": 400.58
+   "start": 404.33
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 454.6,
+   "start": 458.35,
    "text": "Even Jesus' Prayer Was Answered “No”"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 458.62
+   "start": 462.37
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 460.94
+   "start": 464.69
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 464.71
+   "start": 468.46
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 488.43
+   "start": 492.18
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 536.0
+   "start": 539.75
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 544.64
+   "start": 548.39
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 566.3
+   "start": 570.05
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 592.47
+   "start": 596.22
   },
   {
    "sel": "[data-r=\"s1p10\"]",
    "tag": "p",
-   "start": 596.82
+   "start": 600.57
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "h3",
-   "start": 616.72,
+   "start": 620.47,
    "text": "Paul Prayed Three Times and Received Grace Instead"
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 621.17
+   "start": 624.92
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 624.14
+   "start": 627.89
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 637.98
+   "start": 641.73
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 682.07
+   "start": 685.82
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 698.93
+   "start": 702.68
   },
   {
    "sel": "[data-r=\"s1p19\"]",
    "tag": "p",
-   "start": 718.59
+   "start": 722.34
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 747.31
+   "start": 751.06
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "p",
-   "start": 781.18
+   "start": 784.93
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 784.9
+   "start": 788.65
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "h3",
-   "start": 803.65,
+   "start": 807.4,
    "text": "A Mother Prayed for Years Before Her Son Came to Faith"
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 808.3
+   "start": 812.05
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 811.27
+   "start": 815.02
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 818.59
+   "start": 822.34
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 846.51
+   "start": 850.26
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 865.24
+   "start": 868.99
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 887.72
+   "start": 891.47
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 903.55
+   "start": 907.3
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 934.73
+   "start": 938.48
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 939.32
+   "start": 943.07
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "h3",
-   "start": 961.58,
+   "start": 965.33,
    "text": "The Bible Gives Some Reasons, but Not All"
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 965.55
+   "start": 969.3
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 968.27
+   "start": 972.02
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "p",
-   "start": 973.89
+   "start": 977.64
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 1008.39
+   "start": 1012.14
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "p",
-   "start": 1038.84
+   "start": 1042.59
   },
   {
    "sel": "[data-r=\"s1p43\"]",
    "tag": "p",
-   "start": 1058.06
+   "start": 1061.81
   },
   {
    "sel": "[data-r=\"s1p44\"]",
    "tag": "p",
-   "start": 1101.53
+   "start": 1105.28
   },
   {
    "sel": "[data-r=\"s1p45\"]",
    "tag": "p",
-   "start": 1107.45
+   "start": 1111.2
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1130.33,
+   "start": 1134.08,
    "text": "A Good Father Sometimes Says No"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1133.92
+   "start": 1137.67
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1136.52
+   "start": 1140.27
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1142.94
+   "start": 1146.69
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1166.49
+   "start": 1170.24
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1195.72
+   "start": 1199.47
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1223.3
+   "start": 1226.6
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1251.0
+   "start": 1254.3
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1276.1
+   "start": 1279.4
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1280.92
+   "start": 1284.22
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "h3",
-   "start": 1302.95,
+   "start": 1306.25,
    "text": "Sometimes the Answer Is “Wait”"
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1306.45
+   "start": 1309.75
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1308.82
+   "start": 1312.12
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1311.74
+   "start": 1315.04
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1361.45
+   "start": 1364.75
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1405.17
+   "start": 1411.67
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1422.77
+   "start": 1428.75
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1444.79
+   "start": 1450.77
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1449.41
+   "start": 1455.39
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "h3",
-   "start": 1470.62,
+   "start": 1476.59,
    "text": "Prayer Brings Peace Even Before the Answer"
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1474.76
+   "start": 1480.74
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1477.46
+   "start": 1483.43
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1490.33
+   "start": 1496.3
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1514.21
+   "start": 1520.18
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1542.21
+   "start": 1548.18
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1572.36
+   "start": 1577.86
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1588.34
+   "start": 1593.84
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1613.94
+   "start": 1619.44
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1618.29
+   "start": 1623.79
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "h3",
-   "start": 1642.71,
+   "start": 1648.21,
    "text": "Prayer Is About Knowing God, Not Only Getting Answers"
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1647.83
+   "start": 1653.33
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1650.65
+   "start": 1656.15
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1658.32
+   "start": 1663.82
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1699.6
+   "start": 1705.1
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1734.05
+   "start": 1739.55
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1763.13
+   "start": 1768.03
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1781.48
+   "start": 1786.38
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1803.47
+   "start": 1808.37
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1810.31
+   "start": 1815.21
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1837.81
+   "start": 1842.71
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1856.39,
+   "start": 1861.29,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1858.86
+   "start": 1863.76
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1864.53
+   "start": 1869.43
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1870.08
+   "start": 1874.98
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1885.14
+   "start": 1890.04
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1890.79
+   "start": 1895.69
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1896.78
+   "start": 1901.68
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1909.3
+   "start": 1914.2
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1915.39
+   "start": 1920.29
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1921.69
+   "start": 1926.59
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1933.08
+   "start": 1937.98
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1939.82
+   "start": 1944.72
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1947.07
+   "start": 1951.97
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1957.33
+   "start": 1962.23
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1966.08
+   "start": 1970.98
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1972.6
+   "start": 1977.5
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1983.89
+   "start": 1988.79
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1990.73
+   "start": 1995.63
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1995.48
+   "start": 2000.38
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2010.97,
+   "start": 2015.87,
    "text": "Read It in Context: Matthew 26:39 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2016.84
+   "start": 2021.74
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2038.42
+   "start": 2040.35
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2051.31
+   "start": 2053.24
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2062.13
+   "start": 2064.05
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2075.99
+   "start": 2077.92
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2087.68
+   "start": 2089.61
   }
  ]
 }

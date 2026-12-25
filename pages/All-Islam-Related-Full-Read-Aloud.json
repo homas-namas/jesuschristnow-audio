@@ -1,7 +1,7 @@
 {
  "slug": "all-islam-related",
  "title": "All Islam Related",
- "duration": 1397.53,
+ "duration": 1395.9,
  "sections": [
   {
    "heading": null,
@@ -11,22 +11,22 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 233.2
+   "start": 232.95
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 688.48
+   "start": 689.13
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1042.32
+   "start": 1040.15
   },
   {
    "heading": "Questions",
    "anchor": "[data-r=\"s4\"]",
-   "start": 1395.33
+   "start": 1393.71
   }
  ],
  "marks": [
@@ -69,471 +69,471 @@
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 235.2,
+   "start": 234.95,
    "text": "The Crucifixion Stands in the First-Century Record"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 239.77
+   "start": 239.52
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 243.49
+   "start": 243.24
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 247.96
+   "start": 247.71
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 272.94
+   "start": 272.69
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 301.53
+   "start": 301.28
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 308.72
+   "start": 308.47
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 321.33
+   "start": 321.08
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "h3",
-   "start": 354.65,
-   "text": "Complete Bibles From Before Muhammad Still Survive"
+   "start": 354.4,
+   "text": "Nearly Complete Bibles From Before Muhammad Still Survive"
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 359.52
+   "start": 359.75
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 363.39
+   "start": 363.62
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 370.14
+   "start": 370.36
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 392.02
+   "start": 392.67
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 410.51
+   "start": 411.16
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 420.0
+   "start": 420.65
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 428.39
+   "start": 429.04
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 460.93,
+   "start": 461.58,
    "text": "Islam's Paradise Described in Its Own Words"
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 465.23
+   "start": 465.88
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 472.57
+   "start": 473.22
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 477.92
+   "start": 478.57
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 498.66
+   "start": 499.31
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 522.84
+   "start": 523.49
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 532.96
+   "start": 533.61
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 539.13
+   "start": 539.78
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "h3",
-   "start": 568.13,
+   "start": 568.78,
    "text": "Two Founders Described Themselves Differently"
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 572.3
+   "start": 572.95
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 578.57
+   "start": 579.22
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 584.57
+   "start": 585.22
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 603.48
+   "start": 604.13
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 635.0
+   "start": 635.65
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 643.57
+   "start": 644.22
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 651.74
+   "start": 652.39
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 690.23,
+   "start": 690.88,
    "text": "One God, but What Kind of God?"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 693.67
+   "start": 694.32
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 696.77
+   "start": 697.42
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 701.41
+   "start": 702.06
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 706.36
+   "start": 707.01
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 712.03
+   "start": 712.68
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 717.27
+   "start": 717.92
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 730.61
+   "start": 731.26
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 749.02
+   "start": 749.67
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 755.59
+   "start": 756.24
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 762.61
+   "start": 763.26
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 798.31,
+   "start": 798.96,
    "text": "A Later Claim Cannot Erase an Earlier Public Record"
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 803.26
+   "start": 803.91
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 807.03
+   "start": 807.68
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 813.65
+   "start": 814.3
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 821.91
+   "start": 822.56
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 826.78
+   "start": 827.43
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 833.15
+   "start": 833.8
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 845.59
+   "start": 846.24
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 872.12
+   "start": 872.77
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 877.99
+   "start": 878.64
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 887.4
+   "start": 888.05
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 924.53,
+   "start": 922.36,
    "text": "A Scale Can Never Pronounce You Clean"
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 928.4
+   "start": 926.23
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 932.12
+   "start": 929.95
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 937.29
+   "start": 935.12
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 944.61
+   "start": 942.44
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 951.88
+   "start": 949.7
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 957.7
+   "start": 955.52
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 976.38
+   "start": 974.21
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 998.84
+   "start": 996.66
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1005.93
+   "start": 1003.75
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1012.9
+   "start": 1010.72
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1045.17
+   "start": 1042.99
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1064.95,
+   "start": 1062.78,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1067.42
+   "start": 1065.25
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1072.92
+   "start": 1070.74
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1081.71
+   "start": 1079.54
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1106.05
+   "start": 1103.87
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1112.54
+   "start": 1110.37
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1119.84
+   "start": 1117.66
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1146.72
+   "start": 1144.54
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1154.19
+   "start": 1152.01
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1158.76
+   "start": 1156.58
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1185.74
+   "start": 1183.57
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1191.19
+   "start": 1189.01
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1198.08
+   "start": 1195.91
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1216.82
+   "start": 1215.19
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1225.39
+   "start": 1223.76
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1231.73
+   "start": 1230.11
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1250.2
+   "start": 1248.57
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1257.24
+   "start": 1255.62
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1263.41
+   "start": 1261.79
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1282.9,
+   "start": 1281.27,
    "text": "Read It in Context: John 1:14 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1287.94
+   "start": 1286.32
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1309.38
+   "start": 1307.75
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1327.58
+   "start": 1325.96
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1343.72
+   "start": 1342.09
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1362.11
+   "start": 1360.48
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1379.35
+   "start": 1377.72
   }
  ]
 }

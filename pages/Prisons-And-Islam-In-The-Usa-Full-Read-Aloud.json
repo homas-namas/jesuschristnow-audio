@@ -1,7 +1,7 @@
 {
  "slug": "prisons-and-islam-in-the-usa",
  "title": "Prisons and Islam in the USA",
- "duration": 2362.88,
+ "duration": 2362.86,
  "sections": [
   {
    "heading": null,
@@ -11,22 +11,22 @@
   {
    "heading": "Inside the Walls: Numbers, Converts, and the Unanswered Half",
    "anchor": "[data-r=\"s1\"]",
-   "start": 405.28
+   "start": 404.93
   },
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1391.18
+   "start": 1391.16
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1787.61
+   "start": 1787.59
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s4\"]",
-   "start": 2072.58
+   "start": 2072.56
   }
  ],
  "marks": [
@@ -44,733 +44,733 @@
   {
    "sel": "[data-r=\"s0p2\"]",
    "tag": "p",
-   "start": 69.32
+   "start": 68.97
   },
   {
    "sel": "[data-r=\"s0p3\"]",
    "tag": "p",
-   "start": 174.62
+   "start": 174.27
   },
   {
    "sel": "[data-r=\"s0p4\"]",
    "tag": "p",
-   "start": 299.77
+   "start": 299.42
   },
   {
    "sel": "[data-r=\"s1p0\"]",
    "tag": "p",
-   "start": 410.63
+   "start": 410.28
   },
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 432.54,
+   "start": 432.19,
    "text": "A. The Numbers"
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 435.14
+   "start": 434.79
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 437.96
+   "start": 437.61
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 452.7
+   "start": 452.35
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 458.34
+   "start": 457.99
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 461.26
+   "start": 460.91
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 468.51
+   "start": 468.16
   },
   {
    "sel": "[data-r=\"s1p9\"]",
    "tag": "p",
-   "start": 472.0
+   "start": 471.65
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "p",
-   "start": 483.17
+   "start": 482.82
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 486.07
+   "start": 485.72
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 494.69
+   "start": 494.34
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 497.91
+   "start": 497.56
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 511.9
+   "start": 511.55
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 517.57
+   "start": 517.22
   },
   {
    "sel": "[data-r=\"s1p20\"]",
    "tag": "p",
-   "start": 528.87
+   "start": 528.52
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 557.18,
+   "start": 556.83,
    "text": "B. Who Converts: by Race, as Far as Anyone Knows"
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 562.05
+   "start": 561.7
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 599.21
+   "start": 598.86
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "h3",
-   "start": 669.53,
+   "start": 669.18,
    "text": "C. Why They Convert: the Lure, Researched"
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 673.42
+   "start": 673.07
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "h3",
-   "start": 764.4,
+   "start": 764.05,
    "text": "D. What Is Preached Inside"
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 767.55
+   "start": 767.2
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 799.26
+   "start": 798.91
   },
   {
    "sel": "[data-r=\"s1p29\"]",
    "tag": "p",
-   "start": 828.62
+   "start": 828.27
   },
   {
    "sel": "[data-r=\"s1p30\"]",
    "tag": "p",
-   "start": 852.63
+   "start": 852.28
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "p",
-   "start": 877.52
+   "start": 877.17
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 900.46
+   "start": 900.11
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 923.35
+   "start": 923.0
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 959.36
+   "start": 959.01
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "h3",
-   "start": 992.95,
+   "start": 992.6,
    "text": "E. Radicalization: Real, Documented, and Rare"
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 997.8
+   "start": 997.45
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "h3",
-   "start": 1079.19,
+   "start": 1079.16,
    "text": "F. After the Gate: Do They Stay Muslim? Do They Stay Free?"
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1085.63
+   "start": 1085.6
   },
   {
    "sel": "[data-r=\"s1p39\"]",
    "tag": "p",
-   "start": 1145.5
+   "start": 1145.47
   },
   {
    "sel": "[data-r=\"s1p40\"]",
    "tag": "h3",
-   "start": 1220.21,
+   "start": 1220.18,
    "text": "G. More Questions Worth Asking"
   },
   {
    "sel": "[data-r=\"s1p41\"]",
    "tag": "p",
-   "start": 1223.55
+   "start": 1223.53
   },
   {
    "sel": "[data-r=\"s1p42\"]",
    "tag": "li",
-   "start": 1235.14
+   "start": 1235.11
   },
   {
    "sel": "[data-r=\"s1p43\"]",
    "tag": "li",
-   "start": 1247.66
+   "start": 1247.63
   },
   {
    "sel": "[data-r=\"s1p44\"]",
    "tag": "li",
-   "start": 1259.75
+   "start": 1259.73
   },
   {
    "sel": "[data-r=\"s1p45\"]",
    "tag": "li",
-   "start": 1269.4
+   "start": 1269.37
   },
   {
    "sel": "[data-r=\"s1p46\"]",
    "tag": "li",
-   "start": 1285.31
+   "start": 1285.29
   },
   {
    "sel": "[data-r=\"s1p47\"]",
    "tag": "li",
-   "start": 1303.78
+   "start": 1303.75
   },
   {
    "sel": "[data-r=\"s1p48\"]",
    "tag": "li",
-   "start": 1315.37
+   "start": 1315.35
   },
   {
    "sel": "[data-r=\"s1p49\"]",
    "tag": "li",
-   "start": 1327.61
+   "start": 1327.59
   },
   {
    "sel": "[data-r=\"s1p50\"]",
    "tag": "p",
-   "start": 1344.02
+   "start": 1344.0
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1393.18,
+   "start": 1393.15,
    "text": "Two Separate Counts Land on About Nine Percent"
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1397.6
+   "start": 1397.57
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1402.62
+   "start": 1402.59
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "p",
-   "start": 1411.94
+   "start": 1411.91
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "p",
-   "start": 1430.85
+   "start": 1430.82
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "p",
-   "start": 1450.28
+   "start": 1450.26
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1463.7
+   "start": 1463.67
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1469.99
+   "start": 1469.97
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "h3",
-   "start": 1495.95,
+   "start": 1495.92,
    "text": "The Federal Prison Count Was 11,073"
   },
   {
    "sel": "[data-r=\"s2p12\"]",
    "tag": "p",
-   "start": 1501.09
+   "start": 1501.07
   },
   {
    "sel": "[data-r=\"s2p13\"]",
    "tag": "p",
-   "start": 1505.01
+   "start": 1504.99
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "p",
-   "start": 1509.06
+   "start": 1509.03
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1529.62
+   "start": 1529.6
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1550.68
+   "start": 1550.66
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "p",
-   "start": 1562.55
+   "start": 1562.53
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "p",
-   "start": 1568.07
+   "start": 1568.05
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "p",
-   "start": 1578.12
+   "start": 1578.09
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "h3",
-   "start": 1605.25,
+   "start": 1605.22,
    "text": "Most Prison Converts Hamm Met Were Searching"
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1609.47
+   "start": 1609.44
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1614.31
+   "start": 1614.29
   },
   {
    "sel": "[data-r=\"s2p25\"]",
    "tag": "p",
-   "start": 1619.86
+   "start": 1619.83
   },
   {
    "sel": "[data-r=\"s2p26\"]",
    "tag": "p",
-   "start": 1636.8
+   "start": 1636.77
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "p",
-   "start": 1653.94
+   "start": 1653.91
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1662.38
+   "start": 1662.36
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1672.25
+   "start": 1672.22
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1679.89
+   "start": 1679.86
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "h3",
-   "start": 1702.16,
+   "start": 1702.14,
    "text": "A Black Muslim Inmate Opened the Federal Courts"
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1706.46
+   "start": 1706.43
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1711.6
+   "start": 1711.57
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1718.32
+   "start": 1718.29
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1734.9
+   "start": 1734.88
   },
   {
    "sel": "[data-r=\"s2p38\"]",
    "tag": "p",
-   "start": 1751.11
+   "start": 1751.09
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "p",
-   "start": 1760.78
+   "start": 1760.76
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1766.63
+   "start": 1766.6
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1789.36,
+   "start": 1789.33,
    "text": "A High Share Inside Does Not Prove a Plot"
   },
   {
    "sel": "[data-r=\"s3p2\"]",
    "tag": "p",
-   "start": 1793.45
+   "start": 1793.43
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1797.1
+   "start": 1797.07
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "li",
-   "start": 1803.04
+   "start": 1803.02
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "li",
-   "start": 1808.61
+   "start": 1808.59
   },
   {
    "sel": "[data-r=\"s3p6\"]",
    "tag": "li",
-   "start": 1814.71
+   "start": 1814.68
   },
   {
    "sel": "[data-r=\"s3p7\"]",
    "tag": "p",
-   "start": 1821.55
+   "start": 1821.53
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1839.94
+   "start": 1839.92
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1848.79
+   "start": 1848.76
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1854.08
+   "start": 1854.06
   },
   {
    "sel": "[data-r=\"s3p11\"]",
    "tag": "p",
-   "start": 1860.4
+   "start": 1860.38
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "h3",
-   "start": 1876.26,
+   "start": 1876.24,
    "text": "Discipline Is Not the Same as Deliverance"
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1880.33
+   "start": 1880.31
   },
   {
    "sel": "[data-r=\"s3p16\"]",
    "tag": "p",
-   "start": 1883.53
+   "start": 1883.5
   },
   {
    "sel": "[data-r=\"s3p17\"]",
    "tag": "li",
-   "start": 1888.57
+   "start": 1888.55
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "li",
-   "start": 1892.67
+   "start": 1892.64
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "li",
-   "start": 1898.61
+   "start": 1898.59
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1904.68
+   "start": 1904.66
   },
   {
    "sel": "[data-r=\"s3p21\"]",
    "tag": "p",
-   "start": 1916.17
+   "start": 1916.15
   },
   {
    "sel": "[data-r=\"s3p22\"]",
    "tag": "p",
-   "start": 1940.95
+   "start": 1940.93
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1946.37
+   "start": 1946.35
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1953.99
+   "start": 1953.96
   },
   {
    "sel": "[data-r=\"s3p27\"]",
    "tag": "h3",
-   "start": 1979.69,
+   "start": 1979.67,
    "text": "Where the Data Run Out, Both Sides Should Stop"
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1983.71
+   "start": 1983.69
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1986.53
+   "start": 1986.51
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "li",
-   "start": 1990.45
+   "start": 1990.43
   },
   {
    "sel": "[data-r=\"s3p31\"]",
    "tag": "li",
-   "start": 1996.6
+   "start": 1996.57
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "li",
-   "start": 2001.12
+   "start": 2001.09
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2007.01
+   "start": 2006.99
   },
   {
    "sel": "[data-r=\"s3p34\"]",
    "tag": "p",
-   "start": 2019.02
+   "start": 2019.0
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2035.81
+   "start": 2035.79
   },
   {
    "sel": "[data-r=\"s3p36\"]",
    "tag": "p",
-   "start": 2044.16
+   "start": 2044.13
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2048.85
+   "start": 2048.83
   },
   {
    "sel": "[data-r=\"s4p0\"]",
    "tag": "p",
-   "start": 2075.43
+   "start": 2075.4
   },
   {
    "sel": "[data-r=\"s4p1\"]",
    "tag": "h3",
-   "start": 2096.11,
+   "start": 2096.09,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s4p3\"]",
    "tag": "p",
-   "start": 2098.58
+   "start": 2098.56
   },
   {
    "sel": "[data-r=\"s4p4\"]",
    "tag": "p",
-   "start": 2104.68
+   "start": 2104.65
   },
   {
    "sel": "[data-r=\"s4p5\"]",
    "tag": "p",
-   "start": 2112.77
+   "start": 2112.75
   },
   {
    "sel": "[data-r=\"s4p8\"]",
    "tag": "p",
-   "start": 2128.16
+   "start": 2128.13
   },
   {
    "sel": "[data-r=\"s4p9\"]",
    "tag": "p",
-   "start": 2134.65
+   "start": 2134.63
   },
   {
    "sel": "[data-r=\"s4p10\"]",
    "tag": "p",
-   "start": 2143.47
+   "start": 2143.45
   },
   {
    "sel": "[data-r=\"s4p13\"]",
    "tag": "p",
-   "start": 2159.99
+   "start": 2159.96
   },
   {
    "sel": "[data-r=\"s4p14\"]",
    "tag": "p",
-   "start": 2167.46
+   "start": 2167.43
   },
   {
    "sel": "[data-r=\"s4p15\"]",
    "tag": "p",
-   "start": 2174.13
+   "start": 2174.1
   },
   {
    "sel": "[data-r=\"s4p18\"]",
    "tag": "p",
-   "start": 2188.07
+   "start": 2188.04
   },
   {
    "sel": "[data-r=\"s4p19\"]",
    "tag": "p",
-   "start": 2194.31
+   "start": 2194.29
   },
   {
    "sel": "[data-r=\"s4p20\"]",
    "tag": "p",
-   "start": 2201.98
+   "start": 2201.96
   },
   {
    "sel": "[data-r=\"s4p23\"]",
    "tag": "p",
-   "start": 2215.11
+   "start": 2215.09
   },
   {
    "sel": "[data-r=\"s4p24\"]",
    "tag": "p",
-   "start": 2220.96
+   "start": 2220.93
   },
   {
    "sel": "[data-r=\"s4p25\"]",
    "tag": "p",
-   "start": 2227.3
+   "start": 2227.28
   },
   {
    "sel": "[data-r=\"s4p28\"]",
    "tag": "p",
-   "start": 2239.12
+   "start": 2239.09
   },
   {
    "sel": "[data-r=\"s4p29\"]",
    "tag": "p",
-   "start": 2246.16
+   "start": 2246.14
   },
   {
    "sel": "[data-r=\"s4p30\"]",
    "tag": "p",
-   "start": 2253.36
+   "start": 2253.33
   },
   {
    "sel": "[data-r=\"s4p32\"]",
    "tag": "h3",
-   "start": 2266.6,
+   "start": 2266.57,
    "text": "Read It in Context: Hebrews 13:3 (BSB)"
   },
   {
    "sel": "[data-r=\"s4p33\"]",
    "tag": "p",
-   "start": 2271.99
+   "start": 2271.97
   },
   {
    "sel": "[data-r=\"s4p35\"]",
    "tag": "p",
-   "start": 2290.01
+   "start": 2289.98
   },
   {
    "sel": "[data-r=\"s4p37\"]",
    "tag": "p",
-   "start": 2301.7
+   "start": 2301.67
   },
   {
    "sel": "[data-r=\"s4p39\"]",
    "tag": "p",
-   "start": 2315.04
+   "start": 2315.01
   },
   {
    "sel": "[data-r=\"s4p41\"]",
    "tag": "p",
-   "start": 2332.73
+   "start": 2332.7
   },
   {
    "sel": "[data-r=\"s4p42\"]",
    "tag": "p",
-   "start": 2347.49
+   "start": 2347.47
   }
  ]
 }

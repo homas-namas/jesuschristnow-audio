@@ -1,7 +1,7 @@
 {
  "slug": "what-is-shinto",
  "title": "What is Shinto?",
- "duration": 2314.09,
+ "duration": 2314.16,
  "sections": [
   {
    "heading": null,
@@ -11,17 +11,17 @@
   {
    "heading": "Evidence",
    "anchor": "[data-r=\"s1\"]",
-   "start": 626.72
+   "start": 626.79
   },
   {
    "heading": "Logic",
    "anchor": "[data-r=\"s2\"]",
-   "start": 1243.99
+   "start": 1244.07
   },
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1885.1
+   "start": 1885.18
   }
  ],
  "marks": [
@@ -74,527 +74,527 @@
   {
    "sel": "[data-r=\"s1p1\"]",
    "tag": "h3",
-   "start": 628.71,
+   "start": 628.79,
    "text": "Shinto is Japan's way of honoring the kami, and the Bible honors its sense of wonder while naming the one Creator behind it."
   },
   {
    "sel": "[data-r=\"s1p2\"]",
    "tag": "p",
-   "start": 638.31
+   "start": 638.38
   },
   {
    "sel": "[data-r=\"s1p3\"]",
    "tag": "p",
-   "start": 642.85
+   "start": 642.93
   },
   {
    "sel": "[data-r=\"s1p4\"]",
    "tag": "p",
-   "start": 647.17
+   "start": 647.25
   },
   {
    "sel": "[data-r=\"s1p5\"]",
    "tag": "p",
-   "start": 676.8
+   "start": 676.88
   },
   {
    "sel": "[data-r=\"s1p6\"]",
    "tag": "p",
-   "start": 713.29
+   "start": 713.37
   },
   {
    "sel": "[data-r=\"s1p7\"]",
    "tag": "p",
-   "start": 735.8
+   "start": 735.87
   },
   {
    "sel": "[data-r=\"s1p8\"]",
    "tag": "p",
-   "start": 743.79
+   "start": 743.86
   },
   {
    "sel": "[data-r=\"s1p11\"]",
    "tag": "h3",
-   "start": 775.07,
+   "start": 775.14,
    "text": "Shinto's oldest stories were written down at the imperial court in 712 AD and 720 AD."
   },
   {
    "sel": "[data-r=\"s1p12\"]",
    "tag": "p",
-   "start": 784.56
+   "start": 784.64
   },
   {
    "sel": "[data-r=\"s1p13\"]",
    "tag": "p",
-   "start": 788.08
+   "start": 788.16
   },
   {
    "sel": "[data-r=\"s1p14\"]",
    "tag": "p",
-   "start": 800.75
+   "start": 800.83
   },
   {
    "sel": "[data-r=\"s1p15\"]",
    "tag": "p",
-   "start": 827.18
+   "start": 827.26
   },
   {
    "sel": "[data-r=\"s1p16\"]",
    "tag": "p",
-   "start": 865.68
+   "start": 865.75
   },
   {
    "sel": "[data-r=\"s1p17\"]",
    "tag": "p",
-   "start": 886.39
+   "start": 886.47
   },
   {
    "sel": "[data-r=\"s1p18\"]",
    "tag": "p",
-   "start": 893.31
+   "start": 893.39
   },
   {
    "sel": "[data-r=\"s1p21\"]",
    "tag": "h3",
-   "start": 928.04,
+   "start": 928.11,
    "text": "Japan's roughly 100,000 shrines make Shinto a religion of sacred places."
   },
   {
    "sel": "[data-r=\"s1p22\"]",
    "tag": "p",
-   "start": 935.31
+   "start": 935.38
   },
   {
    "sel": "[data-r=\"s1p23\"]",
    "tag": "p",
-   "start": 939.48
+   "start": 939.55
   },
   {
    "sel": "[data-r=\"s1p24\"]",
    "tag": "p",
-   "start": 944.07
+   "start": 944.15
   },
   {
    "sel": "[data-r=\"s1p25\"]",
    "tag": "p",
-   "start": 978.1
+   "start": 978.17
   },
   {
    "sel": "[data-r=\"s1p26\"]",
    "tag": "p",
-   "start": 1013.95
+   "start": 1014.02
   },
   {
    "sel": "[data-r=\"s1p27\"]",
    "tag": "p",
-   "start": 1043.43
+   "start": 1043.5
   },
   {
    "sel": "[data-r=\"s1p28\"]",
    "tag": "p",
-   "start": 1052.14
+   "start": 1052.22
   },
   {
    "sel": "[data-r=\"s1p31\"]",
    "tag": "h3",
-   "start": 1085.07,
+   "start": 1085.14,
    "text": "State Shinto tied shrine worship to the emperor until the Shinto Directive ended state support in 1945."
   },
   {
    "sel": "[data-r=\"s1p32\"]",
    "tag": "p",
-   "start": 1094.21
+   "start": 1094.29
   },
   {
    "sel": "[data-r=\"s1p33\"]",
    "tag": "p",
-   "start": 1099.36
+   "start": 1099.43
   },
   {
    "sel": "[data-r=\"s1p34\"]",
    "tag": "p",
-   "start": 1110.93
+   "start": 1111.0
   },
   {
    "sel": "[data-r=\"s1p35\"]",
    "tag": "p",
-   "start": 1153.83
+   "start": 1153.9
   },
   {
    "sel": "[data-r=\"s1p36\"]",
    "tag": "p",
-   "start": 1183.51
+   "start": 1183.59
   },
   {
    "sel": "[data-r=\"s1p37\"]",
    "tag": "p",
-   "start": 1203.3
+   "start": 1203.37
   },
   {
    "sel": "[data-r=\"s1p38\"]",
    "tag": "p",
-   "start": 1210.74
+   "start": 1210.81
   },
   {
    "sel": "[data-r=\"s2p1\"]",
    "tag": "h3",
-   "start": 1245.74,
+   "start": 1245.81,
    "text": "Yes, Shinto is a way of reverence, but reverence needs to know whom it honors."
   },
   {
    "sel": "[data-r=\"s2p2\"]",
    "tag": "p",
-   "start": 1252.03
+   "start": 1252.11
   },
   {
    "sel": "[data-r=\"s2p3\"]",
    "tag": "p",
-   "start": 1255.6
+   "start": 1255.68
   },
   {
    "sel": "[data-r=\"s2p4\"]",
    "tag": "li",
-   "start": 1259.85
+   "start": 1259.92
   },
   {
    "sel": "[data-r=\"s2p5\"]",
    "tag": "li",
-   "start": 1265.89
+   "start": 1265.97
   },
   {
    "sel": "[data-r=\"s2p6\"]",
    "tag": "li",
-   "start": 1275.63
+   "start": 1275.71
   },
   {
    "sel": "[data-r=\"s2p7\"]",
    "tag": "p",
-   "start": 1287.63
+   "start": 1287.7
   },
   {
    "sel": "[data-r=\"s2p8\"]",
    "tag": "p",
-   "start": 1309.5
+   "start": 1309.58
   },
   {
    "sel": "[data-r=\"s2p9\"]",
    "tag": "p",
-   "start": 1349.02
+   "start": 1349.1
   },
   {
    "sel": "[data-r=\"s2p10\"]",
    "tag": "p",
-   "start": 1361.26
+   "start": 1361.34
   },
   {
    "sel": "[data-r=\"s2p11\"]",
    "tag": "p",
-   "start": 1367.26
+   "start": 1367.33
   },
   {
    "sel": "[data-r=\"s2p14\"]",
    "tag": "h3",
-   "start": 1397.38,
+   "start": 1397.46,
    "text": "A practice with no written word cannot test itself, but a word from God can."
   },
   {
    "sel": "[data-r=\"s2p15\"]",
    "tag": "p",
-   "start": 1403.88
+   "start": 1403.95
   },
   {
    "sel": "[data-r=\"s2p16\"]",
    "tag": "p",
-   "start": 1408.15
+   "start": 1408.22
   },
   {
    "sel": "[data-r=\"s2p17\"]",
    "tag": "li",
-   "start": 1414.57
+   "start": 1414.64
   },
   {
    "sel": "[data-r=\"s2p18\"]",
    "tag": "li",
-   "start": 1420.11
+   "start": 1420.19
   },
   {
    "sel": "[data-r=\"s2p19\"]",
    "tag": "li",
-   "start": 1429.48
+   "start": 1429.56
   },
   {
    "sel": "[data-r=\"s2p20\"]",
    "tag": "p",
-   "start": 1441.43
+   "start": 1441.5
   },
   {
    "sel": "[data-r=\"s2p21\"]",
    "tag": "p",
-   "start": 1462.28
+   "start": 1462.36
   },
   {
    "sel": "[data-r=\"s2p22\"]",
    "tag": "p",
-   "start": 1502.8
+   "start": 1502.88
   },
   {
    "sel": "[data-r=\"s2p23\"]",
    "tag": "p",
-   "start": 1522.66
+   "start": 1522.74
   },
   {
    "sel": "[data-r=\"s2p24\"]",
    "tag": "p",
-   "start": 1529.33
+   "start": 1529.41
   },
   {
    "sel": "[data-r=\"s2p27\"]",
    "tag": "h3",
-   "start": 1554.98,
+   "start": 1555.05,
    "text": "Washing at a shrine shows we know we must be clean, but only God can clean the heart."
   },
   {
    "sel": "[data-r=\"s2p28\"]",
    "tag": "p",
-   "start": 1561.8
+   "start": 1561.87
   },
   {
    "sel": "[data-r=\"s2p29\"]",
    "tag": "p",
-   "start": 1565.12
+   "start": 1565.19
   },
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "li",
-   "start": 1571.98
+   "start": 1572.06
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "li",
-   "start": 1580.63
+   "start": 1580.7
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "li",
-   "start": 1592.69
+   "start": 1592.77
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1605.58
+   "start": 1605.66
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1631.81
+   "start": 1631.89
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1676.16
+   "start": 1676.23
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1685.37
+   "start": 1685.45
   },
   {
    "sel": "[data-r=\"s2p37\"]",
    "tag": "p",
-   "start": 1691.97
+   "start": 1692.04
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "h3",
-   "start": 1726.06,
+   "start": 1726.14,
    "text": "Kami that come into being cannot be the first cause of everything."
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1731.38
+   "start": 1731.46
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1735.05
+   "start": 1735.13
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "li",
-   "start": 1741.2
+   "start": 1741.27
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "li",
-   "start": 1747.69
+   "start": 1747.77
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "li",
-   "start": 1755.19
+   "start": 1755.26
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 1768.36
+   "start": 1768.43
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "p",
-   "start": 1796.65
+   "start": 1796.73
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "p",
-   "start": 1830.82
+   "start": 1830.89
   },
   {
    "sel": "[data-r=\"s2p49\"]",
    "tag": "p",
-   "start": 1844.86
+   "start": 1844.93
   },
   {
    "sel": "[data-r=\"s2p50\"]",
    "tag": "p",
-   "start": 1852.63
+   "start": 1852.7
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1887.95
+   "start": 1888.02
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1907.21,
+   "start": 1907.28,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1909.68
+   "start": 1909.75
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1915.77
+   "start": 1915.85
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1924.74
+   "start": 1924.81
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1951.64
+   "start": 1951.72
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1958.66
+   "start": 1958.74
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1969.47
+   "start": 1969.55
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1997.4
+   "start": 1997.48
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 2002.9
+   "start": 2002.97
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 2012.26
+   "start": 2012.34
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 2040.84
+   "start": 2040.92
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 2047.14
+   "start": 2047.21
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 2055.73
+   "start": 2055.8
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2081.33
+   "start": 2081.41
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2088.08
+   "start": 2088.15
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2097.09
+   "start": 2097.17
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2124.6
+   "start": 2124.67
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2133.17
+   "start": 2133.24
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2145.6
+   "start": 2145.68
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2169.16,
+   "start": 2169.23,
    "text": "Read It in Context: Psalm 19:1 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2174.03
+   "start": 2174.1
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2190.29
+   "start": 2190.37
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2210.46
+   "start": 2210.54
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2240.04
+   "start": 2240.12
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2273.04
+   "start": 2273.12
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2298.7
+   "start": 2298.77
   }
  ]
 }

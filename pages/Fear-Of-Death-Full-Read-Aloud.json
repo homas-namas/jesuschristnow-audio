@@ -1,7 +1,7 @@
 {
  "slug": "fear-of-death",
  "title": "Fear of Death",
- "duration": 2069.47,
+ "duration": 2069.52,
  "sections": [
   {
    "heading": null,
@@ -21,7 +21,7 @@
   {
    "heading": "Apologetics Terms",
    "anchor": "[data-r=\"s3\"]",
-   "start": 1795.79
+   "start": 1795.84
   }
  ],
  "marks": [
@@ -431,225 +431,225 @@
   {
    "sel": "[data-r=\"s2p30\"]",
    "tag": "p",
-   "start": 1462.13
+   "start": 1462.18
   },
   {
    "sel": "[data-r=\"s2p31\"]",
    "tag": "p",
-   "start": 1482.5
+   "start": 1482.55
   },
   {
    "sel": "[data-r=\"s2p32\"]",
    "tag": "p",
-   "start": 1501.08
+   "start": 1501.13
   },
   {
    "sel": "[data-r=\"s2p33\"]",
    "tag": "p",
-   "start": 1534.47
+   "start": 1534.52
   },
   {
    "sel": "[data-r=\"s2p34\"]",
    "tag": "p",
-   "start": 1562.24
+   "start": 1562.29
   },
   {
    "sel": "[data-r=\"s2p35\"]",
    "tag": "p",
-   "start": 1582.23
+   "start": 1582.28
   },
   {
    "sel": "[data-r=\"s2p36\"]",
    "tag": "p",
-   "start": 1589.07
+   "start": 1589.12
   },
   {
    "sel": "[data-r=\"s2p39\"]",
    "tag": "h3",
-   "start": 1608.37,
+   "start": 1608.42,
    "text": "Jesus Holds the Keys, So Death Opens Onto a Friend"
   },
   {
    "sel": "[data-r=\"s2p40\"]",
    "tag": "p",
-   "start": 1613.64
+   "start": 1613.69
   },
   {
    "sel": "[data-r=\"s2p41\"]",
    "tag": "p",
-   "start": 1616.39
+   "start": 1616.44
   },
   {
    "sel": "[data-r=\"s2p42\"]",
    "tag": "p",
-   "start": 1623.08
+   "start": 1623.13
   },
   {
    "sel": "[data-r=\"s2p43\"]",
    "tag": "p",
-   "start": 1639.59
+   "start": 1639.64
   },
   {
    "sel": "[data-r=\"s2p44\"]",
    "tag": "p",
-   "start": 1684.83
+   "start": 1684.88
   },
   {
    "sel": "[data-r=\"s2p45\"]",
    "tag": "p",
-   "start": 1712.7
+   "start": 1712.75
   },
   {
    "sel": "[data-r=\"s2p46\"]",
    "tag": "p",
-   "start": 1730.95
+   "start": 1731.0
   },
   {
    "sel": "[data-r=\"s2p47\"]",
    "tag": "p",
-   "start": 1767.4
+   "start": 1767.45
   },
   {
    "sel": "[data-r=\"s2p48\"]",
    "tag": "p",
-   "start": 1771.44
+   "start": 1771.49
   },
   {
    "sel": "[data-r=\"s3p0\"]",
    "tag": "p",
-   "start": 1798.64
+   "start": 1798.69
   },
   {
    "sel": "[data-r=\"s3p1\"]",
    "tag": "h3",
-   "start": 1817.87,
+   "start": 1817.92,
    "text": "Spot the Mistake"
   },
   {
    "sel": "[data-r=\"s3p3\"]",
    "tag": "p",
-   "start": 1820.34
+   "start": 1820.39
   },
   {
    "sel": "[data-r=\"s3p4\"]",
    "tag": "p",
-   "start": 1825.99
+   "start": 1826.04
   },
   {
    "sel": "[data-r=\"s3p5\"]",
    "tag": "p",
-   "start": 1832.06
+   "start": 1832.11
   },
   {
    "sel": "[data-r=\"s3p8\"]",
    "tag": "p",
-   "start": 1846.49
+   "start": 1846.54
   },
   {
    "sel": "[data-r=\"s3p9\"]",
    "tag": "p",
-   "start": 1855.24
+   "start": 1855.29
   },
   {
    "sel": "[data-r=\"s3p10\"]",
    "tag": "p",
-   "start": 1860.28
+   "start": 1860.33
   },
   {
    "sel": "[data-r=\"s3p13\"]",
    "tag": "p",
-   "start": 1876.22
+   "start": 1876.27
   },
   {
    "sel": "[data-r=\"s3p14\"]",
    "tag": "p",
-   "start": 1881.24
+   "start": 1881.29
   },
   {
    "sel": "[data-r=\"s3p15\"]",
    "tag": "p",
-   "start": 1886.23
+   "start": 1886.28
   },
   {
    "sel": "[data-r=\"s3p18\"]",
    "tag": "p",
-   "start": 1900.82
+   "start": 1900.87
   },
   {
    "sel": "[data-r=\"s3p19\"]",
    "tag": "p",
-   "start": 1906.66
+   "start": 1906.71
   },
   {
    "sel": "[data-r=\"s3p20\"]",
    "tag": "p",
-   "start": 1912.53
+   "start": 1912.58
   },
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 1927.22
+   "start": 1927.27
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1933.32
+   "start": 1933.37
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1939.51
+   "start": 1939.56
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1951.58
+   "start": 1951.63
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1956.75
+   "start": 1956.8
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1961.52
+   "start": 1961.57
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1971.86,
+   "start": 1971.91,
    "text": "Read It in Context: John 11:25–26 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1978.28
+   "start": 1978.33
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2005.48
+   "start": 2005.53
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2015.89
+   "start": 2015.94
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2026.33
+   "start": 2026.38
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2039.25
+   "start": 2039.3
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2054.09
+   "start": 2054.14
   }
  ]
 }
