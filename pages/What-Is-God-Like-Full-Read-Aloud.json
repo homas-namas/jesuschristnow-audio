@@ -1,7 +1,7 @@
 {
  "slug": "what-is-god-like",
  "title": "What is God like?",
- "duration": 2204.67,
+ "duration": 2205.72,
  "sections": [
   {
    "heading": null,
@@ -589,48 +589,48 @@
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2076.45
+   "start": 2077.5
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2083.34
+   "start": 2084.39
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2095.63,
+   "start": 2096.68,
    "text": "Read It in Context: Exodus 34:6 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2101.03
+   "start": 2102.08
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2120.22
+   "start": 2121.27
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2134.71
+   "start": 2135.76
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2150.39
+   "start": 2151.44
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2170.95
+   "start": 2172.0
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2189.28
+   "start": 2190.33
   }
  ]
 }

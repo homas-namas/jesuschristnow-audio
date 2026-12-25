@@ -1,7 +1,7 @@
 {
  "slug": "salvation-faith-alone-or-works",
  "title": "Salvation: Faith alone or works?",
- "duration": 1975.67,
+ "duration": 1976.72,
  "sections": [
   {
    "heading": null,
@@ -568,48 +568,48 @@
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1857.45
+   "start": 1858.5
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1863.62
+   "start": 1864.67
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1879.11,
+   "start": 1880.16,
    "text": "Read It in Context: Ephesians 2:8–9 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1884.98
+   "start": 1886.03
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1905.19
+   "start": 1906.24
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1919.28
+   "start": 1920.33
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1930.22
+   "start": 1931.27
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1947.25
+   "start": 1948.3
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1960.29
+   "start": 1961.34
   }
  ]
 }

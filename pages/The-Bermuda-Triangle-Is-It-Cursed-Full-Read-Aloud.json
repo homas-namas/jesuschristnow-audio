@@ -1,7 +1,7 @@
 {
  "slug": "the-bermuda-triangle-is-it-cursed",
  "title": "The Bermuda Triangle: Is it cursed?",
- "duration": 2661.91,
+ "duration": 2662.82,
  "sections": [
   {
    "heading": null,
@@ -26,7 +26,7 @@
   {
    "heading": "Also on This Site",
    "anchor": "[data-r=\"s4\"]",
-   "start": 2659.17
+   "start": 2660.07
   }
  ],
  "marks": [
@@ -563,68 +563,68 @@
   {
    "sel": "[data-r=\"s3p23\"]",
    "tag": "p",
-   "start": 2431.69
+   "start": 2432.59
   },
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2438.19
+   "start": 2439.09
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2450.05
+   "start": 2450.95
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2473.79
+   "start": 2474.69
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2479.23
+   "start": 2480.13
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2491.28
+   "start": 2492.18
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2517.48,
+   "start": 2518.38,
    "text": "Read It in Context: Proverbs 26:2 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2523.0
+   "start": 2523.9
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2539.81
+   "start": 2540.71
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2558.29
+   "start": 2559.19
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 2587.79
+   "start": 2588.69
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2613.97
+   "start": 2614.87
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2640.86
+   "start": 2641.76
   }
  ]
 }

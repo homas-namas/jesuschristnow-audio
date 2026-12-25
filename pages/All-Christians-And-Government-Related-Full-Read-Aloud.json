@@ -1,7 +1,7 @@
 {
  "slug": "all-christians-and-government-related",
  "title": "All Christians and Government Related",
- "duration": 1788.58,
+ "duration": 1788.38,
  "sections": [
   {
    "heading": null,
@@ -607,68 +607,68 @@
   {
    "sel": "[data-r=\"s5p7\"]",
    "tag": "h3",
-   "start": 1509.9,
+   "start": 1510.42,
    "text": "4. Blind Justice: Leviticus 19"
   },
   {
    "sel": "[data-r=\"s5p8\"]",
    "tag": "p",
-   "start": 1515.56
+   "start": 1516.09
   },
   {
    "sel": "[data-r=\"s5p9\"]",
    "tag": "h3",
-   "start": 1560.57,
+   "start": 1560.47,
    "text": "5. The Declaration Ends in a Prayer"
   },
   {
    "sel": "[data-r=\"s5p10\"]",
    "tag": "p",
-   "start": 1565.68
+   "start": 1565.58
   },
   {
    "sel": "[data-r=\"s5p11\"]",
    "tag": "h3",
-   "start": 1596.26,
+   "start": 1596.16,
    "text": "6. Deuteronomy: the Most Quoted Book"
   },
   {
    "sel": "[data-r=\"s5p12\"]",
    "tag": "p",
-   "start": 1600.9
+   "start": 1600.8
   },
   {
    "sel": "[data-r=\"s5p13\"]",
    "tag": "h3",
-   "start": 1630.79,
+   "start": 1630.54,
    "text": "7. John Adams: Only for a Moral and Religious People"
   },
   {
    "sel": "[data-r=\"s5p14\"]",
    "tag": "p",
-   "start": 1637.18
+   "start": 1636.93
   },
   {
    "sel": "[data-r=\"s5p15\"]",
    "tag": "h3",
-   "start": 1662.99,
+   "start": 1662.74,
    "text": "8. The First Amendment's Two Clauses"
   },
   {
    "sel": "[data-r=\"s5p16\"]",
    "tag": "p",
-   "start": 1667.98
+   "start": 1667.73
   },
   {
    "sel": "[data-r=\"s5p17\"]",
    "tag": "h3",
-   "start": 1723.65,
+   "start": 1723.45,
    "text": "9. No Neutral Morality, and Leviticus on the Liberty Bell"
   },
   {
    "sel": "[data-r=\"s5p18\"]",
    "tag": "p",
-   "start": 1730.47
+   "start": 1730.27
   }
  ]
 }

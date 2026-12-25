@@ -1,7 +1,7 @@
 {
  "slug": "is-the-self-really-an-illusion",
  "title": "Is the self really an illusion?",
- "duration": 2052.18,
+ "duration": 2053.23,
  "sections": [
   {
    "heading": null,
@@ -553,63 +553,63 @@
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 1848.81
+   "start": 1849.86
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 1856.05
+   "start": 1857.1
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 1882.88
+   "start": 1883.93
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1889.88
+   "start": 1890.93
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1897.8
+   "start": 1898.85
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1924.18,
+   "start": 1925.23,
    "text": "Read It in Context: Psalm 139:13–14 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1931.45
+   "start": 1932.5
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1957.91
+   "start": 1958.96
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1975.19
+   "start": 1976.24
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1994.4
+   "start": 1995.45
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 2014.96
+   "start": 2016.01
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 2034.62
+   "start": 2035.67
   }
  ]
 }

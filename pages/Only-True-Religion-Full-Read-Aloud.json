@@ -1,7 +1,7 @@
 {
  "slug": "only-true-religion",
  "title": "Christianity: The Only True Religion",
- "duration": 3091.85,
+ "duration": 3092.9,
  "sections": [
   {
    "heading": null,
@@ -26,7 +26,7 @@
   {
    "heading": "Your Next Step",
    "anchor": "[data-r=\"s4\"]",
-   "start": 3072.29
+   "start": 3073.34
   }
  ],
  "marks": [
@@ -563,68 +563,68 @@
   {
    "sel": "[data-r=\"s3p24\"]",
    "tag": "p",
-   "start": 2840.5
+   "start": 2841.55
   },
   {
    "sel": "[data-r=\"s3p25\"]",
    "tag": "p",
-   "start": 2851.2
+   "start": 2852.25
   },
   {
    "sel": "[data-r=\"s3p28\"]",
    "tag": "p",
-   "start": 2878.77
+   "start": 2879.82
   },
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 2884.22
+   "start": 2885.27
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 2896.31
+   "start": 2897.36
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 2924.52,
+   "start": 2925.57,
    "text": "Read It in Context: John 14:6 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 2929.49
+   "start": 2930.54
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 2946.72
+   "start": 2947.77
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 2974.47
+   "start": 2975.52
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 3000.27
+   "start": 3001.32
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 3028.22
+   "start": 3029.27
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 3054.8
+   "start": 3055.85
   },
   {
    "sel": "[data-r=\"s4p0\"]",
    "tag": "p",
-   "start": 3074.61
+   "start": 3075.66
   }
  ]
 }

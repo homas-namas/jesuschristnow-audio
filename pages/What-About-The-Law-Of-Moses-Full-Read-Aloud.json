@@ -1,7 +1,7 @@
 {
  "slug": "what-about-the-law-of-moses",
  "title": "What about the law of Moses?",
- "duration": 2003.15,
+ "duration": 2004.2,
  "sections": [
   {
    "heading": null,
@@ -553,48 +553,48 @@
   {
    "sel": "[data-r=\"s3p29\"]",
    "tag": "p",
-   "start": 1862.65
+   "start": 1863.7
   },
   {
    "sel": "[data-r=\"s3p30\"]",
    "tag": "p",
-   "start": 1869.64
+   "start": 1870.69
   },
   {
    "sel": "[data-r=\"s3p32\"]",
    "tag": "h3",
-   "start": 1889.28,
+   "start": 1890.33,
    "text": "Read It in Context: Matthew 5:17 (BSB)"
   },
   {
    "sel": "[data-r=\"s3p33\"]",
    "tag": "p",
-   "start": 1894.72
+   "start": 1895.77
   },
   {
    "sel": "[data-r=\"s3p35\"]",
    "tag": "p",
-   "start": 1914.18
+   "start": 1915.23
   },
   {
    "sel": "[data-r=\"s3p37\"]",
    "tag": "p",
-   "start": 1930.09
+   "start": 1931.14
   },
   {
    "sel": "[data-r=\"s3p39\"]",
    "tag": "p",
-   "start": 1949.97
+   "start": 1951.02
   },
   {
    "sel": "[data-r=\"s3p41\"]",
    "tag": "p",
-   "start": 1969.66
+   "start": 1970.71
   },
   {
    "sel": "[data-r=\"s3p42\"]",
    "tag": "p",
-   "start": 1987.77
+   "start": 1988.82
   }
  ]
 }
