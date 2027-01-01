@@ -55,6 +55,7 @@
   "links": {
    "Bluesky": "https://bsky.app/profile/jesuschristnow-org.bsky.social/post/3n62p6vd6p62k",
    "Facebook": "https://www.facebook.com/reel/3893401564144643/",
+   "Instagram": "https://www.instagram.com/reel/DhqVQbZSsx5/",
    "TikTok": "https://tiktok.com/@jesuschristnow_/video/7725889391633255694",
    "Tumblr": "https://www.tumblr.com/jesuschristnow-org/837627535829401600",
    "YouTube": "https://www.youtube.com/shorts/JTCoaSIAJ1g"
@@ -95,5 +96,53 @@
     "ref": "Matthew 28:6"
    }
   ]
+ },
+ "guilt-and-shame-over-past-sin": {
+  "name": "Guilt and Shame",
+  "story": "Peter denied Jesus, wept, and was forgiven",
+  "links": {
+   "Bluesky": "https://bsky.app/profile/jesuschristnow-org.bsky.social/post/3n62yfmfdvv2o",
+   "Facebook": "https://www.facebook.com/reel/1778453857208110/",
+   "Instagram": "https://www.instagram.com/reel/DhqnJZ8hnUc/",
+   "TikTok": "https://tiktok.com/@jesuschristnow_/video/7725931619445509390",
+   "YouTube": "https://www.youtube.com/shorts/b5Nj5bkuJk0"
+  },
+  "pics": [
+   {
+    "src": "Servant-Girl-Points-At-Peter-By-The-Fire.webp",
+    "focus": "50% 40%",
+    "alt": "A servant girl points at Peter by the fire"
+   },
+   {
+    "src": "Peter-Denies-Knowing-Jesus.webp",
+    "focus": "50% 22%",
+    "alt": "Peter holds up his hands and says he does not know Jesus"
+   },
+   {
+    "src": "Peter-Weeps-After-The-Rooster-Crows.webp",
+    "focus": "50% 25%",
+    "alt": "Peter weeps with his hand over his face"
+   },
+   {
+    "src": "Jesus-Forgives-Peter-On-The-Shore.webp",
+    "focus": "50% 25%",
+    "alt": "Jesus puts his hand on Peter's shoulder"
+   }
+  ],
+  "say": [
+   {
+    "text": "He swore he never knew Jesus.",
+    "ref": "Luke 22:57–60"
+   },
+   {
+    "text": "He wept bitterly.",
+    "ref": "Luke 22:62"
+   },
+   {
+    "text": "And Jesus forgave him.",
+    "ref": "John 21:15–17"
+   }
+  ],
+  "post": 247
  }
 }
