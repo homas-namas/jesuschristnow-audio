@@ -47,5 +47,53 @@
     "ref": "Matthew 4:1–4"
    }
   ]
+ },
+ "was-jesus-a-real-historical-person": {
+  "name": "Real Jesus",
+  "story": "a stone with Pilate's name was found, and the tomb of Jesus is empty",
+  "post": 123,
+  "links": {
+   "Bluesky": "https://bsky.app/profile/jesuschristnow-org.bsky.social/post/3n62p6vd6p62k",
+   "Facebook": "https://www.facebook.com/reel/3893401564144643/",
+   "TikTok": "https://tiktok.com/@jesuschristnow_/video/7725889391633255694",
+   "Tumblr": "https://www.tumblr.com/jesuschristnow-org/837627535829401600",
+   "YouTube": "https://www.youtube.com/shorts/JTCoaSIAJ1g"
+  },
+  "pics": [
+   {
+    "src": "Digger-Finds-A-Carved-Stone.webp",
+    "alt": "A digger brushes dirt off an old carved stone",
+    "focus": "50% 25%"
+   },
+   {
+    "src": "Pontius-Pilate-In-A-White-Toga.webp",
+    "alt": "Pontius Pilate in a white toga",
+    "focus": "50% 25%"
+   },
+   {
+    "src": "Pilate-Washes-His-Hands.webp",
+    "alt": "Pilate washes his hands in front of the crowd",
+    "focus": "45% 25%"
+   },
+   {
+    "src": "Jesus-Alive-At-The-Empty-Tomb.webp",
+    "alt": "Jesus alive in front of the empty tomb",
+    "focus": "50% 28%"
+   }
+  ],
+  "say": [
+   {
+    "text": "A stone with Pilate’s name.",
+    "ref": "Found in 1961"
+   },
+   {
+    "text": "He washed his hands of Jesus.",
+    "ref": "Matthew 27:24"
+   },
+   {
+    "text": "But the tomb is empty.",
+    "ref": "Matthew 28:6"
+   }
+  ]
  }
 }
