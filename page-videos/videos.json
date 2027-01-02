@@ -194,5 +194,54 @@
     "ref": "Mark 4:39"
    }
   ]
+ },
+ "what-is-the-evidence-for-the-resurrection": {
+  "name": "Empty Tomb",
+  "story": "Peter and John run to the tomb and find only the cloths",
+  "post": 125,
+  "links": {
+   "Bluesky": "https://bsky.app/profile/jesuschristnow-org.bsky.social/post/3n64ppyzjsa2c",
+   "Facebook": "https://www.facebook.com/reel/4845651005720747/",
+   "Instagram": "https://www.instagram.com/reel/DhsYjORNUfC/",
+   "TikTok": "https://tiktok.com/@jesuschristnow_/video/7726186600551419149",
+   "Tumblr": "https://www.tumblr.com/jesuschristnow-org/837700192612515840",
+   "YouTube": "https://www.youtube.com/shorts/vX1MdVtcgk4"
+  },
+  "pics": [
+   {
+    "src": "Women-Amazed-At-The-Empty-Tomb.webp",
+    "alt": "Three women amazed at the empty tomb",
+    "focus": "50% 30%"
+   },
+   {
+    "src": "Peter-And-John-Run-To-The-Tomb.webp",
+    "alt": "John and Peter run to the tomb",
+    "focus": "40% 30%"
+   },
+   {
+    "src": "Rolled-Up-Cloth-In-The-Empty-Tomb.webp",
+    "alt": "A rolled up cloth lies in the empty tomb",
+    "focus": "50% 50%"
+   },
+   {
+    "src": "John-Looks-Up-And-Believes.webp",
+    "alt": "John looks up with his hand on his chest and believes",
+    "focus": "50% 25%"
+   }
+  ],
+  "say": [
+   {
+    "text": "They ran to the tomb.",
+    "ref": "John 20:4"
+   },
+   {
+    "text": "Only the cloths were there.",
+    "ref": "John 20:5–7"
+   },
+   {
+    "text": "He saw and believed.",
+    "ref": "John 20:8"
+   }
+  ]
  }
 }
