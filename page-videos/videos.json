@@ -145,5 +145,54 @@
    }
   ],
   "post": 247
+ },
+ "anxiety-and-worry": {
+  "name": "Worry and Fear",
+  "story": "Jesus sleeps in a storm, then makes it calm",
+  "post": 124,
+  "links": {
+   "Bluesky": "https://bsky.app/profile/jesuschristnow-org.bsky.social/post/3n63hiiuydy2o",
+   "Facebook": "https://www.facebook.com/reel/1209995405017575/",
+   "Instagram": "https://www.instagram.com/reel/DhrGBAJt3mJ/",
+   "TikTok": "https://tiktok.com/@jesuschristnow_/video/7726001112397942046",
+   "Tumblr": "https://www.tumblr.com/jesuschristnow-org/837654873568935936",
+   "YouTube": "https://www.youtube.com/shorts/HArySY7cdck"
+  },
+  "pics": [
+   {
+    "src": "Disciples-Bail-Water-In-The-Storm.webp",
+    "alt": "Frightened disciples bail water out of the boat",
+    "focus": "50% 30%"
+   },
+   {
+    "src": "Jesus-Asleep-In-The-Boat.webp",
+    "alt": "Jesus sleeps on a cushion in the storm",
+    "focus": "55% 42%"
+   },
+   {
+    "src": "Jesus-Calms-The-Storm.webp",
+    "alt": "Jesus lifts His hand and calms the storm",
+    "focus": "45% 25%"
+   },
+   {
+    "src": "Jesus-Under-The-Stars-On-Calm-Water.webp",
+    "alt": "Jesus looks at you, with calm water behind Him",
+    "focus": "50% 25%"
+   }
+  ],
+  "say": [
+   {
+    "text": "The boat was filling up.",
+    "ref": "Mark 4:37"
+   },
+   {
+    "text": "He got up and spoke.",
+    "ref": "Mark 4:39"
+   },
+   {
+    "text": "“Be still!”",
+    "ref": "Mark 4:39"
+   }
+  ]
  }
 }
